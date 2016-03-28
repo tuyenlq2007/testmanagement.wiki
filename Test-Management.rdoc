@@ -1,0 +1,74 @@
+Test management is the art of planning and directing a test assignment
+to success.
+
+The test management documentation comprises:
+= = = = = = = Test policy
+= = = = = = = Test strategy
+Test strategy identifier
+
+1. Introduction
+
+2. Standards to use
+
+3. Risks to be addressed
+
+4. Levels of testing and their relationships
+
+For each level, as appropriate
+4.1 Entry criteria
+
+4.2 Exit criteria
+
+4.3 Degree of independence
+
+4.4 Techniques to use
+
+4.5 Extent of reuse
+
+4.6 Environments
+
+4.7 Automation
+
+4.8 Measurements
+
+4.9 Confirmation and regression testing
+
+5. Incident management
+
+6. Configuration management of testware
+
+7. Test process improvement activities
+
+= = = = = = = Project test plan
+The master test plan should be produced by the
+person responsible for testing on the project, ideally a test manager. The level
+test plans should be produced by the stakeholder(s) carrying the appropriate
+responsibility. This could be anybody from a developer planning a component
+test to the test manager planning the system or acceptance test.
+
+== == == == == == == Stakeholder Information
+=== === === === === === === All 
+Test object = scope of the test for each level
+Involvement in the testing activities
+Contribution to the testing activities
+Relevant testing deliverables (get/produce)
+=== === === === === === === Management
+Business justification and value of testing
+Budget and schedule
+Test quantity and quality
+=== === === === === === === Development
+Expectation concerning delivery times
+Entry criteria for deliverables
+=== === === === === === === Test team
+Test levels
+Schedule
+Test execution cycles
+Suspension criteria and exit criteria
+=== === === === === === === Customer 
+Test quantity and quality
+
+= = = = = = = Level test plan
+A level test plan documents a detailed approach to a specific test level, for
+example a component test or acceptance test. The level test plan describes
+the implementation of the master test plan for the specific level in even more
+precise detail
