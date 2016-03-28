@@ -6,8 +6,7 @@ The test management documentation comprises:
 = = = = = = = Test strategy
 Test strategy identifier
 
-((*The overall test strategy may be chosen among the following possible approaches*))
-((*to the testing:*))
+= = = = = = = = The overall test strategy may be chosen among the following possible approaches to the testing:
 
  Analytical—Using for example a risk analysis as the basis
 
@@ -65,7 +64,7 @@ The levels can for example be:
  Acceptance testing
 
 
-((*For each level, as appropriate*))
+==== For each level, as appropriate
 
 ===== 4.1 Entry criteria
 
