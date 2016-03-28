@@ -1,9 +1,9 @@
 
-### 13 Test Estimation
+### 1 Test Estimation
 
 Estimation is a prediction of how much time it takes to perform an activity.
 
-#### 13.1 The Estimation Process
+#### 1.1 The Estimation Process
 
 1. Define the purpose of the estimation—Is this estimation the first
 approach, for a proposal, or for detailed planning?
@@ -28,7 +28,7 @@ the purpose.
 and control of how the work that we have estimated is actually going.
 
 
-#### 13.2 Estimation Techniques
+#### 1.2 Estimation Techniques
 
 The following estimation techniques are the most used and an expression of
 the best practice within estimation.
@@ -51,7 +51,7 @@ the best practice within estimation.
 
  Percentage distribution
 
-##### 13.2.1 Estimation; Delphi Technique
+##### 1.2.1 Estimation; Delphi Technique
 
  Each member of the group gives an estimate.
 
@@ -67,7 +67,7 @@ the provided arguments for the “extreme” estimates into account.
  This may continue two, three, four, or more times until the variation
 in the estimates is sufficiently small.
 
-##### 13.2.2 Estimation; Three-Point Estimation
+##### 1.2.2 Estimation; Three-Point Estimation
 
 Vo = most optimistic; Vs = most likely; Vp = most pessimistic; and Vm = mean
 
