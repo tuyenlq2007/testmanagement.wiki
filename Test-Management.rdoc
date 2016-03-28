@@ -6,17 +6,63 @@ The test management documentation comprises:
 = = = = = = = Test strategy
 Test strategy identifier
 
+The overall test strategy may be chosen among the following possible approaches
+to the testing:
+
+ Analytical—Using for example a risk analysis as the basis
+
+ Model-based—Using for example statistical models for usage
+
+ Consultative—Using technology guidance or domain experts
+
+ Methodical—Using for example checklists or experience
+
+ Heuristic—Using exploratory techniques
+
+ Standard-compliant—Using given standards or processes
+
+ Regression-averse—Using automation and reuse of scripts
+
 1. Introduction(scope, risks, and objectives)
 
-Early planning has a number of advantages. It provides, for example, time to do a proper planning job, adequate time to include the stakeholders, early visibility of potential problems, and means of influencing the development plan (e.g., to develop in a sequence that expedites testing). The test planning activities must first of all aim at setting the scene for the testing assignment for the actors in accordance with the framework. The test planning for a test level must verify the mission and define the objectives— that is the goal or purpose, for the testing assignment. Based on this the more detailed planning can take place.
+Purpose of the document
+
+Scope of the strategy
+
+References to other plans, standards, contracts, and so forth
+
+Readers' guide
 
 2. Standards to use
 
+IEEE 829, Test Documentation.
+“Test-Nice”—the company standard for test specifications.
+
 3. Risks to be addressed
+
+The basis for the strategy can be the product risks to mitigate by the testing.
+
+3.1 Risks and contingencies
+
+3.1.1 Risk Estimation
+
+3.1.1.1 Project Risks estimation:
+
+See kinds of risks in https://en.wikipedia.org/wiki/Risk-based_testing
 
 4. Levels of testing and their relationships
 
-For each level, as appropriate
+Component testing
+
+Integration testing (both for components and systems)
+
+System testing
+
+Acceptance testing
+
+
+((*For each level, as appropriate*))
+
 4.1 Entry criteria
 
 4.2 Exit criteria
