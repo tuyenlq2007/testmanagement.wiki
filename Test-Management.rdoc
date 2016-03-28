@@ -6,7 +6,9 @@ The test management documentation comprises:
 = = = = = = = Test strategy
 Test strategy identifier
 
-1. Introduction
+1. Introduction(scope, risks, and objectives)
+
+Early planning has a number of advantages. It provides, for example, time to do a proper planning job, adequate time to include the stakeholders, early visibility of potential problems, and means of influencing the development plan (e.g., to develop in a sequence that expedites testing). The test planning activities must first of all aim at setting the scene for the testing assignment for the actors in accordance with the framework. The test planning for a test level must verify the mission and define the objectives— that is the goal or purpose, for the testing assignment. Based on this the more detailed planning can take place.
 
 2. Standards to use
 
