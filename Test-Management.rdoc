@@ -52,24 +52,91 @@ See kinds of risks in https://en.wikipedia.org/wiki/Risk-based_testing
 
 ==== 4. Levels of testing and their relationships
 
-Component testing
+The levels can for example be:
 
-Integration testing (both for components and systems)
+ Component testing
 
-System testing
+ Component integration testing
 
-Acceptance testing
+ System testing
+
+ System integration testing
+
+ Acceptance testing
 
 
 ((*For each level, as appropriate*))
 
 ===== 4.1 Entry criteria
 
+An entry criterion for the system test could be that the system requirements
+specification has passed the first review.
+
+The strictness of the entry criteria depends on the risk: The higher the risk
+the stricter the criteria
+
 ===== 4.2 Exit criteria
+
+The testing exit or completion criteria are a specification of what needs to be
+achieved by the test. It is a guideline for when to stop the testing—for when
+it is “good enough.” It is a description of what needs to be in place before the
+work in the test level can be said to be finished.
+
+Component testing
+
+ 100% statement coverage
+
+ 95% decision coverage
+
+ No known faults
+
+Integration testing (both for components and systems)
+
+ 90% parameter coverage
+
+ 60% interface coverage
+
+ No known faults
+
+System testing
+
+ 90% requirement coverage
+
+ 100% equivalence class coverage for specific requirements
+
+ No known failures of criticality 1 or 2
+
+ Stable number of failures per test hour for more than 20 test hours
+
+Acceptance testing
+
+ 100% business procedure coverage
+
+ No known failures of criticality 1
+
 
 ===== 4.3 Degree of independence
 
+The degree of independence increases with the “distance” between the
+producer and the tester. These degrees of independence in testing have been
+defined:
+
+1. The producer tests his or her own product
+
+2. Tests are designed by another nontester team member
+
+3. Tests are designed by a tester who is a member of the development
+team
+
+4. Tests are designed by independent testers in the same organization
+
+5. Tests are designed by organizationally independent testers (consultants)
+
+6. Tests are design by external testers (third-party testing)
+
 ===== 4.4 Techniques to use
+
+
 
 ===== 4.5 Extent of reuse
 
