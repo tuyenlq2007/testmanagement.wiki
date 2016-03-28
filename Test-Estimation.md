@@ -1,34 +1,34 @@
 
-### 1 Test Estimation
+### Test Estimation
 
 Estimation is a prediction of how much time it takes to perform an activity.
 
-#### 1.1 The Estimation Process
+#### 1 The Estimation Process
 
-1. Define the purpose of the estimation—Is this estimation the first
+1.1. Define the purpose of the estimation—Is this estimation the first
 approach, for a proposal, or for detailed planning?
 
-2. Plan the estimating task—Estimation is not a two-minute task; set
+1.2. Plan the estimating task—Estimation is not a two-minute task; set
 sufficient time aside for it.
 
-3. Write down the basis for the estimation—Here the scope and the
+1.3. Write down the basis for the estimation—Here the scope and the
 size of the work are determined, and all factors that may influence
 the estimates are registered. This includes factors related to the
 nature of the processes we are working by, the nature of the project
 we are working in, the people we are working with, and any risks
 we are facing.
 
-4. Break down the work—This is the work breakdown (i.e., the listing
+1.4. Break down the work—This is the work breakdown (i.e., the listing
 of all the tasks to estimate). Do this as well as possible in relation to
 the purpose.
 
-5. Estimate—Use more than one technique as appropriate.
+1.5. Estimate—Use more than one technique as appropriate.
 
-6. Compare with reality and reestimate—This is the ongoing monitoring
+1.6. Compare with reality and reestimate—This is the ongoing monitoring
 and control of how the work that we have estimated is actually going.
 
 
-#### 1.2 Estimation Techniques
+#### 2 Estimation Techniques
 
 The following estimation techniques are the most used and an expression of
 the best practice within estimation.
@@ -51,7 +51,7 @@ the best practice within estimation.
 
  Percentage distribution
 
-##### 1.2.1 Estimation; Delphi Technique
+##### 2.1 Estimation; Delphi Technique
 
  Each member of the group gives an estimate.
 
@@ -67,7 +67,7 @@ the provided arguments for the “extreme” estimates into account.
  This may continue two, three, four, or more times until the variation
 in the estimates is sufficiently small.
 
-##### 1.2.2 Estimation; Three-Point Estimation
+##### 2.2 Estimation; Three-Point Estimation
 
 Vo = most optimistic; Vs = most likely; Vp = most pessimistic; and Vm = mean
 
