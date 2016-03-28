@@ -6,8 +6,8 @@ The test management documentation comprises:
 = = = = = = = Test strategy
 Test strategy identifier
 
-The overall test strategy may be chosen among the following possible approaches
-to the testing:
+((*The overall test strategy may be chosen among the following possible approaches*))
+((*to the testing:*))
 
  Analytical—Using for example a risk analysis as the basis
 
@@ -23,7 +23,7 @@ to the testing:
 
  Regression-averse—Using automation and reuse of scripts
 
-1. Introduction(scope, risks, and objectives)
+==== 1. Introduction(scope, risks, and objectives)
 
 Purpose of the document
 
@@ -33,16 +33,16 @@ References to other plans, standards, contracts, and so forth
 
 Readers' guide
 
-2. Standards to use
+==== 2. Standards to use
 
 IEEE 829, Test Documentation.
 “Test-Nice”—the company standard for test specifications.
 
-3. Risks to be addressed
+==== 3. Risks to be addressed
 
 The basis for the strategy can be the product risks to mitigate by the testing.
 
-3.1 Risks and contingencies
+===== 3.1 Risks and contingencies
 
 3.1.1 Risk Estimation
 
@@ -50,7 +50,7 @@ The basis for the strategy can be the product risks to mitigate by the testing.
 
 See kinds of risks in https://en.wikipedia.org/wiki/Risk-based_testing
 
-4. Levels of testing and their relationships
+==== 4. Levels of testing and their relationships
 
 Component testing
 
@@ -63,29 +63,29 @@ Acceptance testing
 
 ((*For each level, as appropriate*))
 
-4.1 Entry criteria
+===== 4.1 Entry criteria
 
-4.2 Exit criteria
+===== 4.2 Exit criteria
 
-4.3 Degree of independence
+===== 4.3 Degree of independence
 
-4.4 Techniques to use
+===== 4.4 Techniques to use
 
-4.5 Extent of reuse
+===== 4.5 Extent of reuse
 
-4.6 Environments
+===== 4.6 Environments
 
-4.7 Automation
+===== 4.7 Automation
 
-4.8 Measurements
+===== 4.8 Measurements
 
-4.9 Confirmation and regression testing
+===== 4.9 Confirmation and regression testing
 
-5. Incident management
+==== 5. Incident management
 
-6. Configuration management of testware
+==== 6. Configuration management of testware
 
-7. Test process improvement activities
+==== 7. Test process improvement activities
 
 = = = = = = = Project test plan
 The master test plan should be produced by the
