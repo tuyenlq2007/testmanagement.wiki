@@ -205,3 +205,6 @@ A level test plan documents a detailed approach to a specific test level, for
 example a component test or acceptance test. The level test plan describes
 the implementation of the master test plan for the specific level in even more
 precise detail
+
+
+https://github.com/tuyenlq2007/java/wiki/TestManagement_PlanTest
