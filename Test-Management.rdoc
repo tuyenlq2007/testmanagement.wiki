@@ -23,7 +23,7 @@ Test strategy identifier
 
  Regression-averse—Using automation and reuse of scripts
 
-==== 1. Introduction(scope, risks, and objectives)
+==== 1. Introduction
 
 Purpose of the document
 
