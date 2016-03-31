@@ -10,17 +10,64 @@ Test strategy identifier
 
  Analytical—Using for example a risk analysis as the basis
 
+In analytical strategies, such as risk-based testing, the test team analyzes a test basis to identify the test
+conditions. The results of the analysis form the basis of the test effort. Analytical test strategies tend to be
+thorough, excellent for quality risk management, and good at finding bugs. Analytical test strategies are
+primarily preventive and require significant early-project time and effort.
+
  Model-based—Using for example statistical models for usage
+
+In model-based strategies, such as those relying on operational profiles, you design, implement, and execute
+your tests based on models of system behavior. If the models capture the system's essential elements, your
+tests will be good. So model-based strategies rely on the ability of the tester to develop good models. These
+strategies fail when the models, or the testers building the models, fail to capture the essential or risky aspects
+of the system.
 
  Consultative—Using technology guidance or domain experts
 
+In consultative strategies, such as those where users or programmers determine what is to be tested, the test
+manager trusts that some other group of people knows best what should be tested. The test manager asks them
+for the test conditions to cover and covers those conditions. The other group also acts as the primary test oracle,
+in that we'll ask them to determine the expected results. This strategy can be appropriate when the test team is
+brought in primarily to serve as the hands and eyes of another group, such as with some types of outsourced
+testing, but generally, it is a poor substitute for professional testing.
+
  Methodical—Using for example checklists or experience
+
+In methodical strategies, such as those that follow checklists of quality characteristics, you follow some standard
+catalog of test objectives. Methodical strategies are lightweight and effective for stable systems and for systems
+that are similar to ones you've tested previously. However, significant changes will make these strategies
+ineffective, at least unless some adjustment to the catalog of test objectives occurs
 
  Heuristic—Using exploratory techniques
 
+In dynamic or heuristic strategies, such as those based on bug taxonomies or software attacks, you use general
+rules about how software fails; lists of important software areas, features, and behaviors; or lists of common
+software data structures and operations to make educated guesses to focus the testing. These test strategies will
+minimize structure, maximize flexibility, and, typically, focus on finding bugs (rather than building confidence or
+reducing risk). The lack of structure and documentation means that they lack detailed coverage information and
+do not systematically reduce quality risks or incorporate any preventive elements. These weaknesses aside,
+using a purely dynamic strategy is better than not testing at all. Better yet, you can blend dynamic strategies
+with analytical strategies, providing a good way to check for gaps in the analytically designed tests.
+
  Standard-compliant—Using given standards or processes
 
+In process- or standard-compliant strategies, such as those based on IEEE 829, you follow some process or
+standard promulgated by a standards committee or group of wise people somewhere. These strategies can save
+you the time and energy of devising your own methodologies. However, if the overall mission of testing that you
+have is different from the ones that the creators of the standard know, or if the test problems you are struggling
+with are not those that the creators of the standard have resolved, then you'll find that this borrowed approach
+fits about as a well as a borrowed tuxedo.
+
  Regression-averse—Using automation and reuse of scripts
+
+Finally, in regression testing strategies, such as those that rely on extensive functional test automation, we focus
+on test repetition and smart test selection to try to minimize the risk of breaking something that already works.
+For stable systems that are changing only slowly, these strategies can make sense. However, there is always the
+risk that new features will be poorly tested and, should the rate of change accelerate, the test coverage for
+recently added features will be left behind. In addition, even given a good approach for test automation, a rapidly
+increasing automated regression test set can overwhelm the abilities of the test team to run and analyze all the
+test results.
 
 ==== 1. Introduction
 
