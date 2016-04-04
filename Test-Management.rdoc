@@ -219,7 +219,7 @@ team
 
 ==== 7. Test process improvement activities
 
-= = = = = = = Project test plan
+= = = = = = = Project test plan (or Master test plan or test approach)
 The master test plan should be produced by the
 person responsible for testing on the project, ideally a test manager. The level
 test plans should be produced by the stakeholder(s) carrying the appropriate
