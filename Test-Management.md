@@ -266,26 +266,6 @@ test plans should be produced by the stakeholder(s) carrying the appropriate
 responsibility. This could be anybody from a developer planning a component
 test to the test manager planning the system or acceptance test.
 
-## Stakeholder Information
-### All 
-Test object = scope of the test for each level
-Involvement in the testing activities
-Contribution to the testing activities
-Relevant testing deliverables (get/produce)
-### Management
-Business justification and value of testing
-Budget and schedule
-Test quantity and quality
-### Development
-Expectation concerning delivery times
-Entry criteria for deliverables
-### Test team
-Test levels
-Schedule
-Test execution cycles
-Suspension criteria and exit criteria
-### Customer 
-Test quantity and quality
 
 # Level test plan
 A level test plan documents a detailed approach to a specific test level, for
