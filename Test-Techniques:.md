@@ -18,6 +18,11 @@
 
 +Overnight, overday
 
+### Errorguessing
+###  Checklist-based
+###  Exploratory testing
+###  Attacks
+
 # How to perform a unit test of your PL/SQL code
 
 Using temporary table and the insert to the table is automatically generated in PL/SQL code.
