@@ -1,12 +1,51 @@
 Test management is the art of planning and directing a test assignment
 to success.
 
+# What is Test Management?
+Test management, process of managing the tests. A test management is also performed using tools to manage both types of tests, automated and manual, that have been previously specified by a test procedure.
+Test management tools allow automatic generation of the requirement test matrix (RTM), which is an indication of functional coverage of the application under test (SUT).
+Test Management tool often has multifunctional capabilities such as testware management, test scheduling, the logging of results, test tracking, incident management and test reporting.
+
+# Test Management Responsibilities:
+
+•	Test Management has a clear set of roles and responsibilities for improving the quality of the product.
+
+•	Test management helps the development and maintenance of product metrics during the course of project.
+
+# Test Manager Responsibilities:
+
+•	The test manager's role in performing risk management (risk assessment workshops and risk mitigation management), reviews, assessments, quality gate evaluation, quality assurance and audits are covered in detail. How to report test results and how to interpret results by evaluation of exit criteria is elaborated upon. The metrics are described which are presented in a Key Performance Indicator (KPI) dashboard and play a crucial role in the management of the test process.
+
+•	The expert test manager is expected to select or create, evaluate and improve the most appropriate approach for a given situation, which implies that several right approaches can occur simultaneously, of which no individual approach stands out significantly. It is up to the expert test manager to find a suitable approach or combination of approaches which fit the organization in order to meet or exceed the given objectives.
+Test Manager Tasks:
+
+•	Lead the test management within an organization, project or program to identify and manage critical success factors with management commitment at CEO/Board level
+
+•	Take appropriate business-driven decisions on a test management strategy and implement organization wide commitment and compliance based on quality KPIs
+
+•	Assess the current status of the test management, propose step-wise improvements and show how these are linked to achieving business goals within the organizational context of test management (organization or project/program)
+
+•	Set up a strategic policy for improving the test management and the testing, and implement that policy in an organization
+
+•	Analyze specific problems with the test management and its alignment with other roles or management areas in the project/organization, and propose effective solutions
+
+•	Create a master test plan with matching governance dashboard to meet or exceed the business objectives of the organization or a project/program
+
+•	Develop innovative concepts for test management (project) organizations which include required roles, skills, methodologies (tools) and organizational structure
+
+•	Establish a standard process for implementing test management in an organization (project/program) with standardized delivery based on quality KPIs
+
+•	Lead an organization to improve the test management process and manage the introduction of changes
+
+•	Understand and effectively manage the human issues associated with test-project management and implement necessary changes
+
+
 The test management documentation comprises:
-= = = = = = = Test policy
-= = = = = = = Test strategy
+#  Test policy
+#  Test strategy
 Test strategy identifier
 
-= = = = = = = = The overall test strategy may be chosen among the following possible approaches to the testing:
+## The overall test strategy may be chosen among the following possible approaches to the testing:
 
  Analytical—Using for example a risk analysis as the basis
 
@@ -69,7 +108,7 @@ recently added features will be left behind. In addition, even given a good appr
 increasing automated regression test set can overwhelm the abilities of the test team to run and analyze all the
 test results.
 
-==== 1. Introduction
+#### 1. Introduction
 
 Purpose of the document
 
@@ -79,16 +118,16 @@ References to other plans, standards, contracts, and so forth
 
 Readers' guide
 
-==== 2. Standards to use
+#### 2. Standards to use
 
 IEEE 829, Test Documentation.
 “Test-Nice”—the company standard for test specifications.
 
-==== 3. Risks to be addressed
+#### 3. Risks to be addressed
 
 The basis for the strategy can be the product risks to mitigate by the testing.
 
-===== 3.1 Risks and contingencies
+##### 3.1 Risks and contingencies
 
 3.1.1 Risk Estimation
 
@@ -96,7 +135,7 @@ The basis for the strategy can be the product risks to mitigate by the testing.
 
 See kinds of risks in https://en.wikipedia.org/wiki/Risk-based_testing
 
-==== 4. Levels of testing and their relationships
+#### 4. Levels of testing and their relationships
 
 The levels can for example be:
 
@@ -111,9 +150,9 @@ The levels can for example be:
  Acceptance testing
 
 
-==== For each level, as appropriate
+#### For each level, as appropriate
 
-===== 4.1 Entry criteria
+##### 4.1 Entry criteria
 
 An entry criterion for the system test could be that the system requirements
 specification has passed the first review.
@@ -140,7 +179,7 @@ There are many more—and just as many questions to be posed!
 4.1.2  Features not to be tested
 
 
-===== 4.2 Exit criteria
+##### 4.2 Exit criteria
 
 The testing exit or completion criteria are a specification of what needs to be
 achieved by the test. It is a guideline for when to stop the testing—for when
@@ -180,7 +219,7 @@ Acceptance testing
  No known failures of criticality 1
 
 
-===== 4.3 Degree of independence
+##### 4.3 Degree of independence
 
 The degree of independence increases with the “distance” between the
 producer and the tester. These degrees of independence in testing have been
@@ -199,55 +238,56 @@ team
 
 6. Tests are design by external testers (third-party testing)
 
-===== 4.4 Techniques to use
+##### 4.4 Techniques to use
 
 
 
-===== 4.5 Extent of reuse
+##### 4.5 Extent of reuse
 
-===== 4.6 Environments
+##### 4.6 Environments
 
-===== 4.7 Automation
+##### 4.7 Automation
 
-===== 4.8 Measurements
+##### 4.8 Measurements
 
-===== 4.9 Confirmation and regression testing
+##### 4.9 Confirmation and regression testing
 
-==== 5. Incident management
+#### 5. Incident management
 
-==== 6. Configuration management of testware
+#### 6. Configuration management of testware
 
-==== 7. Test process improvement activities
+#### 7. Test process improvement activities
 
-= = = = = = = Project test plan (or Master test plan or test approach)
+# Project test plan (or Master test plan or test approach)
+
 The master test plan should be produced by the
 person responsible for testing on the project, ideally a test manager. The level
 test plans should be produced by the stakeholder(s) carrying the appropriate
 responsibility. This could be anybody from a developer planning a component
 test to the test manager planning the system or acceptance test.
 
-== == == == == == == Stakeholder Information
-=== === === === === === === All 
+## Stakeholder Information
+### All 
 Test object = scope of the test for each level
 Involvement in the testing activities
 Contribution to the testing activities
 Relevant testing deliverables (get/produce)
-=== === === === === === === Management
+### Management
 Business justification and value of testing
 Budget and schedule
 Test quantity and quality
-=== === === === === === === Development
+### Development
 Expectation concerning delivery times
 Entry criteria for deliverables
-=== === === === === === === Test team
+### Test team
 Test levels
 Schedule
 Test execution cycles
 Suspension criteria and exit criteria
-=== === === === === === === Customer 
+### Customer 
 Test quantity and quality
 
-= = = = = = = Level test plan
+# Level test plan
 A level test plan documents a detailed approach to a specific test level, for
 example a component test or acceptance test. The level test plan describes
 the implementation of the master test plan for the specific level in even more
