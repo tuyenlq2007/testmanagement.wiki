@@ -199,3 +199,14 @@ Use cases are a way to document a specific type of requirement – called “Fun
 ### Usecase -> 4-6 scenarios
 ### Scenario -> 4-6 Test-Case
 ### TestCase -> 1…n Dataset
+
+
+#Work break down
+Depending on the size of a project we break it down into one or more features. A feature is a piece of functionality that can be shipped in isolation without dependency on other features that may be worked on or that may be planned for the future.
+
+For each feature we break down the steps into what we call "stories". There is a lot to say about stories so for simplicity reasons let me define them as a piece of functionality that is required to deliver the feature. However a single story often cannot be shipped in isolation. Some stories may be "technical stories" which are not even visible to the end user, e.g. "Refactor/extend the upgrade process".
+###•	Stakeholder needs (In terms of Vision, or as Epics) – Organization/Capability level
+###•	-> Features (Objectives, high level goals) – System level
+###•	- >>Sub-features (optional, if possible to breakdown)
+###•	->>>User Stories(User level goals) – Business user level
+###•	->>>>Tasks – Development team level
