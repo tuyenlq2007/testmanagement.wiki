@@ -1,5 +1,15 @@
 # Spec-Based Testing
 
+## Equivalence partitioning and boundary value analysis
+## (Domain analysis—not part of the ISTQB syllabus)
+## Decision tables
+##  Cause-effect graph
+## State transition testing
+## Classification tree method
+## Pairwise testing
+## Use case testing
+## (Syntax testing—not part of the ISTQB syllabus)
+
 # Experienced-Based Testing
 
 +long-time, most complex, including many filters. Doing all steps, functions => decrease level
