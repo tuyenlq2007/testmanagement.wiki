@@ -1,14 +1,14 @@
 # Spec-Based Testing
 
-### Equivalence partitioning and boundary value analysis
-### (Domain analysis—not part of the ISTQB syllabus)
-### Decision tables
-###  Cause-effect graph
-### State transition testing
-### Classification tree method
-### Pairwise testing
-### Use case testing
-### (Syntax testing—not part of the ISTQB syllabus)
+###  Equivalence partitioning and boundary value analysis
+###  (Domain analysis—not part of the ISTQB syllabus)
+###  Decision tables
+###  Cause-effect graph
+###  State transition testing
+###  Classification tree method
+###  Pairwise testing
+###  Use case testing
+###  (Syntax testing—not part of the ISTQB syllabus)
 
 # Experienced-Based Testing
 
@@ -18,7 +18,7 @@
 
 +Overnight, overday
 
-### Errorguessing
+###  Errorguessing
 ###  Checklist-based
 ###  Exploratory testing
 ###  Attacks
