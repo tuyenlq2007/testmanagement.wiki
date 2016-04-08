@@ -63,3 +63,20 @@ actually happen.
 
 ### Coverage analysis
 ### Performance analysis
+All too many products have no or insufficient performance requirements and
+turn out to be unable to cope with real-life volumes and loads. Performance
+analysis aims at measuring the performance of a product under the controlled
+circumstances before the product is released.
+
+It is much better to get these aspects tested before the product breaks
+down when the first set of users starts using it. Tools may be used to measure
+what the performance is under given circumstances.
+
+The performance testing tools can provide very useful reports based on
+collected information, often in graphical form. The tools can provide information
+about “bottle neck” areas relatively inexpensively before the product hits the
+real world.
+
+Some companies have specialized in performance testing and will test
+products using these tools. This is a very useful alternative to investing in the
+tools yourself.
