@@ -1,6 +1,6 @@
 
 	
-What the test leader is responsible for:
+What the Head of Testing is responsible for:
 
 	
 # I)Lead the test management within an organization
