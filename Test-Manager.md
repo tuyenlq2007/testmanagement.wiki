@@ -1,6 +1,6 @@
 
 	
-What the test manager is responsible for:
+What the test leader is responsible for:
 
 	
 # I)Lead the test management within an organization
@@ -26,7 +26,9 @@ What the test manager is responsible for:
 
 					2.3.2.2) Dev can quicly fix defects by review the results through web
 
-	3)Carry out continuous test process improvement with the help of metrics
+	3)Enforce the adherence to the company's Quality processes and procedures
+
+        4)Carry out continuous test process improvement with the help of metrics
 	
 # II)Take appropriate decisions on a test management strategy
 
@@ -35,7 +37,9 @@ What the test manager is responsible for:
 
 	2)A test manager has to take very important decisions regarding the testing environment that is required.
 
-## II.2)Develop innovative concepts for test management (project) organizations which include required roles, skills, methodologies (tools) and organizational structure
+        3)Estimate for testing projects.
+
+## II.2)Allocate resource to projects . Develop innovative concepts for test management (project) organizations which include required roles, skills, methodologies (tools) and organizational structure
 
 	1.1) Planning, deploying and managing the testing effort for any given engagement/release.
 
@@ -66,14 +70,17 @@ What the test manager is responsible for:
 
 	1)Check the quality of requirements, how well they are defined
 
-	2)Implementing and evolving appropriate measurements and metrics.
+	2)Implementing and evolving appropriate measurements and metrics. Immediate notification/escalation of problems to the upper Manager 
 
 	3)Updating project manager regularly about the progress of testing activities
 
-	4)Since the test manager represents the team he is responsible for all interdepartmental meetings.
+	4)Inter group co-ordination between various departments. Since the test manager represents the team he is responsible for all interdepartmental meetings. Attend weekly meeting of projects and provide inputs from the Testers' perspective
 
-	5)Trace test procedures with the help of test traceability matrix.
+	5)Trace test procedures with the help of test traceability matrix. Continuous monitoring and mentoring of Testing team members
 	
+        6)Escalate Testers' issues
+
+        7)Review weekly Testers' status reports and take necessary actions
 
 # IV)Required Interactions with customers
 
