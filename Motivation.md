@@ -4,4 +4,4 @@
 
 3) Let working independently
 
-# Current technical issues / Process issues => pls finding the solution
+# Current technical issues / Process issues => pls find the solution
