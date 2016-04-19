@@ -1,4 +1,90 @@
 #Questions
+
+1. What is the development life cycle and the product life cycle? 
+
+2. What are the building blocks in software development models? 
+
+3. What are the basic development model types? 
+
+
+4. What is the difference between a waterfall development model and a
+V-model? 
+
+5. What are the advantages of a W-model? 
+
+6. What is the main difference between iterative development and
+incremental development? 
+
+7. What are the characteristics of projects following an iterative model? 
+
+8. What does RAD stand for? 
+
+9. What is the principle in Boehm’s spiral model? 
+
+10. What are the value principles for agile development? 
+
+11. What is the most interesting aspect of XP from a testing point of view? 
+
+12. What is the standard V-model that everybody should follow? 
+
+13. What is the test object in component testing? 
+
+14. What are stubs and drivers used for? 
+
+15. When should an individual component test stop? 
+
+16. What are the test objects in integration testing? 
+
+17. Which integration strategies exist? 
+
+18. Which techniques could be used in system testing? 
+
+19. How is acceptance testing different from the other test levels? 
+
+20. What are the supporting processes discussed in this book? 
+
+21. What are the four quality-assurance activities? 
+
+22. What is validation? 
+
+23. Why is gold-plating dangerous? 
+
+24. What is verification? 
+
+25. What are the five project management activities? 
+
+26. What are the four configuration management activities? 
+
+27. What are the purposes of each of them? 
+
+28. What can be placed under configuration management from a testing
+point of view? 
+
+29. What is the interface between testing and technical writers? 
+
+30. What is a system of systems? 
+
+31. What should be considered when testing a system of systems? 
+
+32. What are the value categories in safety critical systems? 
+
+33. What is a SIL? 
+
+34. How can standards guide the testing of a safety-critical system? 
+
+35. What is the difference between a direct and an indirect measurement? 
+
+36. Why can subjective measurements be useful? 
+
+37. What are the groups for which testers can collect information? 
+
+38. When should measuring take place? 
+
+39. How should measurements be used? 
+
+40. What is the
+
+#Questions
 1. How does testing provide business value? 
 
 2. What is the purpose of testing? 
