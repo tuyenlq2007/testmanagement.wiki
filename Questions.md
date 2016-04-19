@@ -2,26 +2,81 @@
 
 1. What is the development life cycle and the product life cycle? 
 
+
+The time from the initial idea for a product untill it is delivered is the development
+life cycle.
+
+When the product is delivered, its real life begins. The product is in use
+or deployed until it is disposed of. The time from the initial idea for a product
+until it is disposed of is called the product life cycle, or software life cycle, if
+we focus on software products.
+
 2. What are the building blocks in software development models? 
 
+In software development we call the building blocks “stages,” “steps,”
+“phases,” “levels,” or “processes.”
+
 3. What are the basic development model types? 
+The reason for using a software development model is to produce better
+quality software faster. That goal is equal for all models. Using any model is better
+than not using a model.
 
+ Sequential model: the waterfall model, V model, W model
 
+ Iterative and Incremental: These models can be seen as a number of mini W-models; testing is and must be incorporated in every iteration within the development life cycle. The iterative/incremental model matches situations in which the customers say: “I can’t tell you what I want, but I’ll know it when I see it”—
+
+
 4. What is the difference between a waterfall development model and a
 V-model? 
 
+The V-model is an expansion of the pure waterfall model introducing more
+test levels, and the concept of testing not only being performed at the end of
+the development life cycle.
+
+
+
+
 5. What are the advantages of a W-model? 
+
+A W-model has been developed to show that the test work, that is, the
+production of testing work products, starts as soon as the basis for the testing
+has been produced. Testing includes early planning and specification and test
+execution when the objects to test are ready. The idea in the V-model and the
+W-model is the same; they are just drawn differently.
 
 6. What is the main difference between iterative development and
 incremental development? 
+
+In iterative development the product is not released to the customer
+until all the planned iterations have been completed.
+ In incremental development a (sub)product is released to the customer
+after each iteration.
 
 7. What are the characteristics of projects following an iterative model? 
 
 8. What does RAD stand for? 
 
+Rapid Application Development
+
 9. What is the principle in Boehm’s spiral model? 
 
+This model aims at
+accommodating both the waterfall and the iterative model. The model consists
+of a set of full cycles of development, which successively refines the
+knowledge about the future product. Each cycle is risk driven and uses prototypes
+and simulations to evaluate alternatives and resolve risks while producing
+work products. Each cycle concludes with reviews and approvals of fully
+elaborated documents before the next cycle is initiated.
+
 10. What are the value principles for agile development? 
+
+Individuals and interactions are valued over processes and tools
+
+Working software is valued over comprehensive documentation
+
+Customer collaboration is valued over contract negotiation
+
+Responding to change is valued over following a plan
 
 11. What is the most interesting aspect of XP from a testing point of view? 
 
