@@ -79,9 +79,24 @@ Individuals and interactions are valued over processes and tools
 
 12. What is the standard V-model that everybody should follow? 
 
+Acceptance testing—based on and testing the fulfillment of the user
+requirements;
+
+System testing—based on and testing the fulfillment of the (software)
+system requirements;
+
+Component integration testing—based on and testing the implementation
+of the architectural design;
+
+Component testing—based on and testing the implementation of the
+detailed design.
+
 13. What is the test object in component testing? 
 
+
+
 14. What are stubs and drivers used for? 
+
 
 15. When should an individual component test stop? 
 
