@@ -2,7 +2,6 @@
 
 1. What is the development life cycle and the product life cycle? 
 
-
 The time from the initial idea for a product untill it is delivered is the development
 life cycle.
 
