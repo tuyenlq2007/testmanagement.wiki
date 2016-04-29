@@ -64,6 +64,38 @@ If testable requirements are not available or are only partially available, usef
 'Agile' approaches require close interaction and cooperation between development teams and stakeholders/customers/end-users to iteratively develop requirements, user stories, etc. In the XP 'test first' approach developers create automated unit testing code before the application code, and these automated unit tests could essentially embody requirements. 
 
 
+#What can be done if requirements are changing continuously? 
+ Although changing requirements are considered an acceptable, or even expected, aspect of agile software development processes, this is a common problem for organizations where there are expectations that requirements can be pre-determined and remain stable. If these expectations are within a project context where they are reasonable, here are some approaches: 
+
+•Work with the project's stakeholders early on to understand how requirements might change so that alternate test plans and strategies can be worked out in advance, if possible.
+
+•It's helpful if the application's initial design allows for some adaptability so that later changes do not require redoing the application from scratch.
+
+•If the code is well-commented and well-documented this makes changes easier for the developers.
+
+•Use some type of rapid prototyping whenever possible to help customers feel sure of their requirements and minimize changes.
+
+•The project's initial schedule should allow for some extra time commensurate with the possibility of changes.
+
+•Try to move new requirements to a 'Phase 2' version of an application, while using the original requirements for the 'Phase 1' version.
+
+•Negotiate to allow only easily-implemented new requirements into the project, while moving more difficult new requirements into future versions of the application.
+
+•Be sure that customers and management understand the scheduling impacts, inherent risks, and costs of significant requirements changes. Then let management or the customers (not the developers or testers) decide if the changes are warranted - after all, that's their job.
+
+•Balance the effort put into setting up automated testing with the expected effort required to refactor them to deal with changes.
+
+•Try to design some flexibility into automated test scripts.
+
+•Focus initial automated testing on application aspects that are most likely to remain unchanged.
+
+•Devote appropriate effort to risk analysis of changes to minimize regression testing needs.
+
+•Design some flexibility into test cases (this is not easily done; the best bet might be to minimize the detail in the test cases, or set up only higher-level generic-type test plans)
+
+•Focus less on detailed test plans and test cases and more on ad hoc testing (with an understanding of the added risk that this entails).
+
+If this is a continuing problem, and the expectation that requirements can be pre-determined and remain stable is NOT reasonable, it may be a good idea to figure out why the expectations are not aligned with reality, and to refactor an organization's or project's software development process to take this into account. It may be appropriate to consider agile development approaches (or to refactor the existing agile development approach). 
 
 
 # What's a 'test plan'? 
