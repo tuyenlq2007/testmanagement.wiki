@@ -1,31 +1,31 @@
 Lists of risks
 
 #### A Generic Risk List
-- Complex: anything disproportionately large, intricate, or convoluted.
+**- Complex: anything disproportionately large, intricate, or convoluted.**
 
-- New: anything that has no history in the product.
+**- New: anything that has no history in the product.**
 
-- Changed: anything that has been tampered with or "improved".
+**- Changed: anything that has been tampered with or "improved".**
 
-- Upstream Dependency: anything whose failure will cause cascading failure in the rest of the system.
+**- Upstream Dependency: anything whose failure will cause cascading failure in the rest of the system.**
 
-- Downstream Dependency: anything that is especially sensitive to failures in the rest of the system.
+**- Downstream Dependency: anything that is especially sensitive to failures in the rest of the system.**
 
-- Critical: anything whose failure could cause substantial damage.
+**- Critical: anything whose failure could cause substantial damage.**
 
-- Precise: anything that must meet its requirements exactly.
+**- Precise: anything that must meet its requirements exactly.**
 
-- Popular: anything that will be used a lot.
+**- Popular: anything that will be used a lot.**
 
-- Strategic: anything that has special importance to your business, such as a feature that sets you apart from the competition.
+**- Strategic: anything that has special importance to your business, such as a feature that sets you apart from the competition.**
 
-- Third-party: anything used in the product, but developed outside the project.
+**- Third-party: anything used in the product, but developed outside the project.**
 
-- Distributed: anything spread out in time or space, yet who elements must work together.
+**- Distributed: anything spread out in time or space, yet who elements must work together.**
 
-- Buggy: anything known to have a lot of problems.
+**- Buggy: anything known to have a lot of problems.**
 
-- Recent failure: anything with a recent history of failure.
+**- Recent failure: anything with a recent history of failure.**
 
 ####A Risk Catalogue for installation
 
