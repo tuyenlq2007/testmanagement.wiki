@@ -1,29 +1,3 @@
-#TEST PROCESS
-
-##OneNotes
-
-####1. Start here
-	Quick link: App, Env, Reg...
-
-	
-####2. Team: Responsibility, Process
-
-####3. Active Projects
-
-####4. Team Development: Reference, Knowledge Transfer
-
-####5. Production
-
-####6. QA Environment
-
-####7.Project#1
-	Work break down
-####8. Project#2
-
-####9.Project#3
-
-
-
 #TEST AUTOMATION
 http://www.softwareqatest.com/qatweb1.html
 
@@ -91,7 +65,33 @@ more:
 
 •Get info of DA model, tables, batch sql, conditions, loop…Clarifying requirement and batch techniques. Raise problem in ISSUE report
 
+### TEST PROCESS example
+
+###OneNotes
+
+####1. Start here
+	Quick link: App, Env, Reg...
+
+	
+####2. Team: Responsibility, Process
+
+####3. Active Projects
+
+####4. Team Development: Reference, Knowledge Transfer
+
+####5. Production
+
+####6. QA Environment
+
+####7.Project#1
+	Work break down
+####8. Project#2
+
+####9.Project#3
+
+
 ###Test Approach
+
 •	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
 
 •	Determine test environment requirements (hardware, software, configuration, versions, communications, etc.)
