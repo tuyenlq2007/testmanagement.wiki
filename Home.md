@@ -291,17 +291,17 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
  UAT in ATG env	
 
-#Presenting the Measurements
+# Presenting the Measurements
 
 
-##Measurements about progress
+##  Measurements about progress
 
-####Of test planning and monitoring:
+Of test planning and monitoring:
 Tasks commenced
 
 Task completed
 
-####Of test development:
+Of test development:
 
 Number of specified and approved test procedures
 
@@ -310,7 +310,7 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
 Other tasks completed
 
-####Of test execution and reporting:
+Of test execution and reporting:
 
 Number of executed test procedures (or initiated test
 procedures)
@@ -323,7 +323,7 @@ procedures)
 
 Other tasks completed
 
-####Of test closure:
+Of test closure:
 
 Tasks completed
 
@@ -334,11 +334,11 @@ For each of these groups we can collect measurements for:
 
 Cost both from time spent and from direct cost, such as license fees
 
-##Measurements about coverage:
+##  Measurements about coverage:
 
  Number of coverage elements covered by the executed test procedures code structures covered by the test
 
-##Measurements about incidents:
+##  Measurements about incidents:
 
  Number of reported incidents
 
@@ -348,6 +348,6 @@ For each of these groups we can collect measurements for:
 
  Number of closed incident reports
 
-##Measurements about confidence:
+##  Measurements about confidence:
 
  Subjective statements about confidence from different stakeholders
