@@ -90,7 +90,7 @@ more:
 ####9.Project#3
 
 
-###Test Approach
+#Test Approach
 
 •	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
 
@@ -124,7 +124,7 @@ more:
 
 •	Repeat test-cycle
 
-###Walkthrough Requirement expression
+#Walkthrough Requirement expression
 For agile projects, which may be more amenable to changing requirements, detailed documented requirements may not be needed. However some type of documented specfications are still important, in the form of user stories or something similar.
 
 Considerations can include:
@@ -234,7 +234,7 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
 • Hire Senior DBA, Senior Dev in QA
 
-Assign task
+**Assign task**
 
  Request breaking down many small tasks
 
@@ -244,7 +244,7 @@ Assign task
 
  Double check report
 
-Clarifying Process with PM
+**Clarifying Process with PM**
 
  MUST HAVE UNIT TEST
 
@@ -254,7 +254,7 @@ Clarifying Process with PM
 
  MANAGE CHANGE REQUEST
 
-Clarifying technical logic with DEV/ ONSORE QA and PM
+**Clarifying technical logic with DEV/ ONSORE QA and PM**
 
  Clarify with DEV/BA all clear requirement
 
@@ -262,7 +262,7 @@ Clarifying technical logic with DEV/ ONSORE QA and PM
 
  CLARIFY WITH PM about UNCLEAR REQUIREMENT
 
-REVIEW
+**REVIEW**
 
  TM/DEV/PM must have meeting to review knowledge of QA before testing
 
@@ -272,7 +272,7 @@ REVIEW
 
  After 1 round testing , all teams will review testresults of that team
 
-TestPlan and Estimation
+**TestPlan and Estimation**
  Clarifying all cases to test 1scenario = 4 usecase, 1 usecase = 4 testcases.
 
  For Change Request, make sure Regression testcases cover all cases not affected by CR
@@ -281,7 +281,7 @@ TestPlan and Estimation
 
  If can’t test some cases in TestENV must create ENV for test this cases, or DO TESTING IN PRODUCTION FIND DEFECTS BEFORE USER FOUND BUT MUST COVER 30% (ALL CRITICAL DEFECTS) IN QA ENV
 
-Increase testing cycle and rotate resources
+**Increase testing cycle and rotate resources**
 
  Increase testing cycle: from 4 rounds to 10 rounds before golive.
 
@@ -291,17 +291,17 @@ Increase testing cycle and rotate resources
 
  UAT in ATG env	
 
-##Presenting the Measurements
+#Presenting the Measurements
 
 
-#Measurements about progress
+##Measurements about progress
 
-##Of test planning and monitoring:
+####Of test planning and monitoring:
 Tasks commenced
 
 Task completed
 
-##Of test development:
+####Of test development:
 
 Number of specified and approved test procedures
 
@@ -310,7 +310,7 @@ Increase testing cycle and rotate resources
 
 Other tasks completed
 
-##Of test execution and reporting:
+####Of test execution and reporting:
 
 Number of executed test procedures (or initiated test
 procedures)
@@ -323,21 +323,22 @@ procedures)
 
 Other tasks completed
 
-##Of test closure:
+####Of test closure:
 
 Tasks completed
 
 For each of these groups we can collect measurements for:
 
+
 Time spent on specific tasks both in actual working hours and elapsed time
 
 Cost both from time spent and from direct cost, such as license fees
 
-#Measurements about coverage:
+##Measurements about coverage:
 
  Number of coverage elements covered by the executed test procedures code structures covered by the test
 
-#Measurements about incidents:
+##Measurements about incidents:
 
  Number of reported incidents
 
@@ -347,6 +348,6 @@ For each of these groups we can collect measurements for:
 
  Number of closed incident reports
 
-#Measurements about confidence:
+##Measurements about confidence:
 
  Subjective statements about confidence from different stakeholders
