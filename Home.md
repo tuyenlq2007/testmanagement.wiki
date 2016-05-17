@@ -196,6 +196,157 @@ Considerations can include:
 +Overnight, overday
 
 
+#Test Progress Monitoring and Control
+
+Control Requirement/Change Requirement
+
+Transfer and Back Transfer
+
+Many rounds test (> 13 cycles)
+
+Rotate test resources in very functions for new round
+
+Get feedback face to face meeting from junior members
+
+Fire process
+
+Peer working on job
+
+Break down and Priority ALL functional and ALL non-functional: Priority the risks => Detail the plan, design priority testcases, detail testcases (In agile: should not detail testcases just concentrate to Experience Based Testing) 50% defects relating to Tester not clear about functions
+
+• Clarifying meaning every functions: Trace matrix, request training, meeting minutes..
+
+• Consult tester to be senior and weekly reviewing their Test Techniques
+
+• Raise all issue: No data found, different behaviour
+
+• Expected Users work in QA env
+
+• All members are testers
+
+• Priority of Prepare TestData
+
+• Pilot manual and Importance of prepare stable automation regression test
+
+• Re-produce wrong behavior from analyzing automation results
+
+• 13 testing round
+
+• Hire Senior DBA, Senior Dev in QA
+
+Assign task
+
+ Request breaking down many small tasks
+
+ Request estimation
+
+ Request solution
+
+ Double check report
+
+Clarifying Process with PM
+
+ MUST HAVE UNIT TEST
+
+ QA MUST JOIN IN ALL MEETING WITH PM/DEV/CUSTOMER
+
+ MUST REVIEW REQUIREMENT (PROTOTYPE APPROVED BY USERS)
+
+ MANAGE CHANGE REQUEST
+
+Clarifying technical logic with DEV/ ONSORE QA and PM
+
+ Clarify with DEV/BA all clear requirement
+
+ Clarify with DEV/BA all unclear requirement
+
+ CLARIFY WITH PM about UNCLEAR REQUIREMENT
+
+REVIEW
+
+ TM/DEV/PM must have meeting to review knowledge of QA before testing
+
+ All teams review Requirement and testcases of one team (Review meeting)
+
+ Team working in project must present requirement and testplan/testcases for all teams reviewing
+
+ After 1 round testing , all teams will review testresults of that team
+
+TestPlan and Estimation
+ Clarifying all cases to test 1scenario = 4 usecase, 1 usecase = 4 testcases.
+
+ For Change Request, make sure Regression testcases cover all cases not affected by CR
+
+ Raise all cases to test to PM and also cases can test and can’t test before lack of Replica Production ENV for test
+
+ If can’t test some cases in TestENV must create ENV for test this cases, or DO TESTING IN PRODUCTION FIND DEFECTS BEFORE USER FOUND BUT MUST COVER 30% (ALL CRITICAL DEFECTS) IN QA ENV
+
+Increase testing cycle and rotate resources
+
+ Increase testing cycle: from 4 rounds to 10 rounds before golive.
+
+ Rotate resources every cycle.
+
+ Automation test in many days, in month, quarterly with Replica Real Database, with many different condition, cases Conduct 1 or 2 UAT after every Iteration
+
+ UAT in ATG env	
+
+##Presenting the Measurements
 
 
-	
+#Measurements about progress
+
+##Of test planning and monitoring:
+Tasks commenced
+
+Task completed
+
+##Of test development:
+
+Number of specified and approved test procedures
+
+Relevant coverages achieved in the specification, for example,
+ for code structures, requirements, risks, business processes
+
+Other tasks completed
+
+##Of test execution and reporting:
+
+Number of executed test procedures (or initiated test
+procedures)
+
+Number of passed test procedures
+
+Number of passed confirmation tests
+
+Number of test procedures run as regression testing
+
+Other tasks completed
+
+##Of test closure:
+
+Tasks completed
+
+For each of these groups we can collect measurements for:
+
+Time spent on specific tasks both in actual working hours and elapsed time
+
+Cost both from time spent and from direct cost, such as license fees
+
+#Measurements about coverage:
+
+ Number of coverage elements covered by the executed test procedures code structures covered by the test
+
+#Measurements about incidents:
+
+ Number of reported incidents
+
+ Number of incidents of different classes, for example, faults, misunderstandings, and enhancement requests
+
+ Number of defects reported to have been corrected
+
+ Number of closed incident reports
+
+#Measurements about confidence:
+
+ Subjective statements about confidence from different stakeholders
