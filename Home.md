@@ -296,21 +296,21 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
 ##  Measurements about progress
 
-Of test planning and monitoring:
-Tasks commenced
+####    Of test planning and monitoring:
+
+Tasks commenced
 
 Task completed
 
-Of test development:
+####    Of test development:
 
 Number of specified and approved test procedures
 
-Relevant coverages achieved in the specification, for example,
- for code structures, requirements, risks, business processes
+Relevant coverages achieved in the specification, for example, for code structures, requirements, risks, business processes
 
 Other tasks completed
 
-Of test execution and reporting:
+####    Of test execution and reporting:
 
 Number of executed test procedures (or initiated test
 procedures)
@@ -323,7 +323,7 @@ procedures)
 
 Other tasks completed
 
-Of test closure:
+####    Of test closure:
 
 Tasks completed
 
