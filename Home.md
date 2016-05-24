@@ -187,12 +187,14 @@ Considerations can include:
 
 •	Recent failure: anything with a recent history of failure.
 
-###Experienced-Based Testing
-
+###Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
+####Step 1. Spec-Based: Equipvelance Class and Boundary
+####Step 2. Risked-Based: Find the high intensive and high effect scenario
+####Step 3. UserStory-Based: Find the user story with high intensive and high effect depending on history using of users: for example from production app
+####Step 4. Experienced-Based: high-prioprity testing
++high intensive, hign effect 
 +long-time, most complex, including many filters. Doing all steps, functions => decrease level
-
 +Real-time, concurrent actions in many machines or repeat actions
-
 +Overnight, overday
 
 
