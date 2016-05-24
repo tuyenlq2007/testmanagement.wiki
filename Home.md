@@ -192,9 +192,13 @@ Considerations can include:
 ####Step 2. Risked-Based: Find the high intensive and high effect scenario
 ####Step 3. UserStory-Based: Find the user story with high intensive and high effect depending on history using of users: for example from production app
 ####Step 4. Experienced-Based: high-prioprity testing
+
 +high intensive, hign effect 
+
 +long-time, most complex, including many filters. Doing all steps, functions => decrease level
+
 +Real-time, concurrent actions in many machines or repeat actions
+
 +Overnight, overday
 
 
