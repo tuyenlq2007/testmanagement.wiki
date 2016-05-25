@@ -50,7 +50,7 @@ more:
 
 4)	Test process
 
-##4) Test process
+##2.4) Test process
 
 ###Work breakdown.
 •Obtain user stories, requirements, functional design, internal design specifications, or other available/necessary information
