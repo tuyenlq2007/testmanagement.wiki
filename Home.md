@@ -400,9 +400,51 @@ Detailed security could be concerning:
 
  Data privacy: Protection of data against unauthorized access
 
-###7.1.2 Quality Attributes for Technical Test Analysts
+###7.1.2 Quality Attributes for Technical (nonfunctional ) Test Analysts
+
+standard for nonfunctional quality attributes
+
+memory management, performance/
+stress, procedure, reliability, security,
+interoperability, usability, portability,
+compatibility, maintainability, recovery,
+installability, configuration, disaster
+recovery, conversion
+
+**The testing of the nonfunctional quality attributes must be executed in a realistic environment reflecting the specified circumstances**
+
+This can be in terms of, for example, hardware, network, other systems, timing, place, load
+patterns, and operational profiles.
+An operational profile is a description of:
+
+ How many
+
+ Of which user groups
+
+ Will use what parts of the system
+
+ When
+
+ How much and/or how often
 
 
+**Technical Security Testing**
+
+Detailed security attributes may be:
+
+ Activity auditability: Log facilities for activities, actors, and so on
+
+ Accessability: Access control mechanisms
+
+ Self-protectiveness: Ability to resist deliberate attempts to violate access control mechanisms
+
+ Confinement: Ability to avoid accidental unauthorized access to facilities outside the application
+
+ Protectiveness: Ability to resist deliberate attempts to access unauthorized facilities outside the application
+
+ Data integrity: Protection against deliberate damage of data
+
+ Data privacy: Protection of data against unauthorized access
 
 ##7.2  Measurements about progress
 
