@@ -446,6 +446,21 @@ Detailed security attributes may be:
 
  Data privacy: Protection of data against unauthorized access
 
+technical security testing is about finding out if the system is able to withstand threads to the data.
+Data can be jeopardized in a number of ways, typically:
+
+ Read to obtain other valuables (e.g., credit card numbers or sensitive data)
+
+ Copied for use without paying (e.g., music or entire products)
+
+ Added for harmful effects (e.g., viruses or access requests)
+
+ Changed (e.g., sensitive information or code instructions)
+
+ Deleted (e.g., data)
+
+
+
 ##7.2  Measurements about progress
 
 ####    Of test planning and monitoring:
