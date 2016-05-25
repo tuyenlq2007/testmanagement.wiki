@@ -460,6 +460,36 @@ Data can be jeopardized in a number of ways, typically:
  Deleted (e.g., data)
 
 
+###7.1.3 Measurements about Reliability Testing
+
+Maturity is the frequency of failures as a result of faults in the software.
+A product’s expected maturity is often expressed in terms of
+
+ Mean time between failures (MTBF)
+
+ Failures per test hour
+
+ Failures per production time (typically months)
+
+ Failures per number of transactions
+
+_**For testing completion criteria we may have reliability goals like:**_
+_**The testing can stop when less than one failure of severity 1 has been found**_
+_**during 20 hours of testing on average over at least two weeks of testing.**_
+
+
+Way to present reliability data is in an S-curve. Here the total number of failures found over time is plotted against time.
+
+The figure shows an S-curve for the total number of failures for each test
+week. The expected number of failures after 10 weeks’ testing is 100. So far it
+looks as if the pattern of failures found follows the expectations.
+
+S-curves are often used to determine when to stop the test. They are also
+useful for predicting when a reliability level will be reached. Furthermore,
+S-curves may be used to demonstrate the impact on reliability of a decision to
+deliver the software NOW!
+
+
 
 ##7.2  Measurements about progress
 
