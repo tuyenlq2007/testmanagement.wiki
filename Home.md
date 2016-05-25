@@ -1,4 +1,4 @@
-#TEST AUTOMATION
+#1. TEST AUTOMATION
 http://www.softwareqatest.com/qatweb1.html
 
 http://www.hcmc-stc.org/blog/lesson-learn-for-selenium	
@@ -40,7 +40,7 @@ more:
 
         Robot
 	
-#1. Test policy
+#2. Test policy
 
 1)	Training about test approach and test process
 
@@ -90,7 +90,7 @@ more:
 ####9.Project#3
 
 
-#2. Test Approach
+#3. Test Approach
 
 •	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
 
@@ -124,7 +124,7 @@ more:
 
 •	Repeat test-cycle
 
-#Walkthrough Requirement expression
+#4. Walkthrough Requirement expression
 For agile projects, which may be more amenable to changing requirements, detailed documented requirements may not be needed. However some type of documented specfications are still important, in the form of user stories or something similar.
 
 Considerations can include:
@@ -187,7 +187,7 @@ Considerations can include:
 
 •	Recent failure: anything with a recent history of failure.
 
-###Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
+#5. Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
 ####Step 1. Spec-Based: Equipvelance Class and Boundary
 ####Step 2. Risked-Based: Find the high intensive and high effect scenario: from history data 
 ####Step 3. UserStory-Based: Find the user story with high intensive and high effect depending on history using of users: for example from production app
@@ -204,7 +204,7 @@ Considerations can include:
 +Overnight, overday
 
 
-#Test Progress Monitoring and Control
+#6. Test Progress Monitoring and Control
 
 Control Requirement/Change Requirement
 
@@ -299,9 +299,9 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
  UAT in ATG env	
 
-#3. Presenting the Measurements
+#7. Presenting the Measurements
 
-##3.1  Measurements about progress
+##7.1  Measurements about progress
 
 A standard definition of the quality of a product is the degree
 to which the product fulfills the expectations the customers
@@ -313,7 +313,7 @@ specifications are, the easier it is for the developers to produce a
 satisfactory product and the easier it is for testers to test it. This
 applies both for sequential, iterative, and agile development.
 
-###3.1.1 Quality Attributes for Test Analysts
+###7.1.1 Quality Attributes for Test Analysts
 
 breaks the functionality attribute into the following subattributes:
 
@@ -400,11 +400,11 @@ Detailed security could be concerning:
 
  Data privacy: Protection of data against unauthorized access
 
-###3.1.2 Quality Attributes for Technical Test Analysts
+###7.1.2 Quality Attributes for Technical Test Analysts
 
 
 
-##3.2  Measurements about progress
+##7.2  Measurements about progress
 
 ####    Of test planning and monitoring:
 
