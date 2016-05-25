@@ -40,7 +40,7 @@ more:
 
         Robot
 	
-#Test policy
+#1. Test policy
 
 1)	Training about test approach and test process
 
@@ -90,7 +90,7 @@ more:
 ####9.Project#3
 
 
-#Test Approach
+#2. Test Approach
 
 •	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
 
@@ -299,10 +299,112 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
  UAT in ATG env	
 
-# Presenting the Measurements
+#3. Presenting the Measurements
+
+##3.1  Measurements about progress
+
+A standard definition of the quality of a product is the degree
+to which the product fulfills the expectations the customers
+and users have for it.
+
+The better the requirements, expectations, and implied needs
+are known, understood, and documented, and the better these
+specifications are, the easier it is for the developers to produce a
+satisfactory product and the easier it is for testers to test it. This
+applies both for sequential, iterative, and agile development.
+
+###3.1.1 Quality Attributes for Test Analysts
+
+breaks the functionality attribute into the following subattributes:
+
+** Suitability**
+
+In suitability testing we test the requirements or needs concerned with the
+presence and appropriateness of a set of functions for specified tasks and user
+objectives. In other words we determine whether the software is suitable for
+helping the user execute his or her intended tasks.
+
+**The very short story about what detailed suitability could concern is:**
+
+ Data availability (i.e., how do we get data, both in terms of background
+or reference data and/or data from other system information
+and in terms of data input and change facilities and the associated
+levels of data validations)
+
+ Data handling (i.e., what is data used for, for example, as event-driven
+interrupts or signals and—not least: calculations, actions, and so forth
+based on data and other input)
+
+ Result presentation (i.e., output facilities, for example, in terms of
+windows and reports)
+
+** Accuracy**
+
+In accuracy testing we test the requirements or needs concerned with the
+product’s ability to provide the right or agreed upon results or effects.
+
+A more detailed accuracy specification could concern:
+
+ Algorithmic accuracy: Calculation of a value from other values and
+the correctness of function representation
+
+ Calculation precision: Precision of calculated values
+
+ Time accuracy: Accuracy of time related functionality
+
+ Time precision: Precision of time related functionality
+
+Accuracy requirements are often implied. _**If in doubt about these attributes**_
+_**during testing it is better to ask, rather than to assume**_, especially if you
+are not an absolute domain expert.
 
 
-##  Measurements about progress
+** Interoperability**
+
+In interoperability testing we test the requirements or needs concerned with
+the ability of our software system to interact with other specified systems.
+No software system stands alone; it will always have to interact with other
+systems in the intended deployment environment, such as hardware, other
+software systems like operating systems, database systems, browsers, and bespoken
+systems, external data repositories, and network facilities.
+
+The interoperability attributes are concerned with the specifications of all
+the interfaces the software system has to the external world at the time of
+deployment.
+
+Detailed interoperability could concern:
+
+ Inbound interoperability: Ability to use output from standard, third party, or in-house products as input
+
+ Outbound interoperability: Ability to produce output in the format used by standard, third-party, or in-house products
+
+ Spawnability: Ability to activate other products
+
+ Activatability: Ability to be activated by other products
+
+** Security**
+
+Detailed security could be concerning:
+
+ Activity auditability: Log facilities for activities, actors, and so forth
+
+ Accessability: Access control mechanisms
+
+ Self-protectiveness: Ability to resist deliberate attempts to violate access control mechanisms
+
+ Confinement: Ability to avoid accidental unauthorized access to facilities outside the application
+
+ Protectiveness: Ability to resist deliberate attempts to access unauthorized facilities outside the application
+
+ Data integrity: Protection against deliberate damage of data
+
+ Data privacy: Protection of data against unauthorized access
+
+###3.1.2 Quality Attributes for Technical Test Analysts
+
+
+
+##3.2  Measurements about progress
 
 ####    Of test planning and monitoring:
 
