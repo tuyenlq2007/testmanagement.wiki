@@ -301,7 +301,7 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
 #7. Presenting the Measurements
 
-##7.1  Measurements about progress
+##7.1  Measurements about Quality
 
 A standard definition of the quality of a product is the degree
 to which the product fulfills the expectations the customers
