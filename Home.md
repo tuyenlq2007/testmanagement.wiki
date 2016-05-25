@@ -189,8 +189,8 @@ Considerations can include:
 
 #5. Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
 ####Step 1. Spec-Based: Equipvelance Class and Boundary
-####Step 2. Risked-Based: Find the high intensive and high effect scenario: from history data 
-####Step 3. UserStory-Based: Find the user story with high intensive and high effect depending on history using of users: for example from production app
+####Step 2. Risked-BasedFind the high intensive and high effect scenario
+####Step 3. UserStory-Based: **Find the user story with high intensive and high effect depending on history using of users: for example from production app, from history data , from production DB data, from history defect**
 ####Step 4. Experienced-Based: high-priority testing
 
 +error guessing based on history defects
