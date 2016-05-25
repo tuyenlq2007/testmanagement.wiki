@@ -189,11 +189,13 @@ Considerations can include:
 
 ###Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
 ####Step 1. Spec-Based: Equipvelance Class and Boundary
-####Step 2. Risked-Based: Find the high intensive and high effect scenario
+####Step 2. Risked-Based: Find the high intensive and high effect scenario: from history data 
 ####Step 3. UserStory-Based: Find the user story with high intensive and high effect depending on history using of users: for example from production app
-####Step 4. Experienced-Based: high-prioprity testing
+####Step 4. Experienced-Based: high-priority testing
 
-+high intensive, hign effect 
++error guessing based on history defects
+
++high intensive, high effect 
 
 +long-time, most complex, including many filters. Doing all steps, functions => decrease level
 
