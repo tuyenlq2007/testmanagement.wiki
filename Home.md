@@ -61,7 +61,7 @@ Uphold the abstract designs, assumptions, concepts and tools inside frameworks t
 
 As the the ambassador of testing, the ... is the link between the test team and the development team and between the test team and higher management, all testing activities has been done in close cooperation with project manager, release managers, board of directors and the most important with users.
 
-The ... has been doing the actions of planning and directing the test assignment to success. 
+The ... is doing the actions of planning and directing the test assignment to success. 
 
 
 
