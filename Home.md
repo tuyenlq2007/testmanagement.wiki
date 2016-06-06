@@ -75,11 +75,36 @@ To train and to coach test team from ... to ... new test case design techniques 
 
 3)	Peer working
 
-4)	Test process
+4)	Test process model
 
-##2.4) Test process
+TEST Policy example
 
-###Work breakdown.
+OneNotes
+
+1. Start here
+	Quick link: App, Env, Reg...
+
+	
+2. Team: Responsibility, Process
+
+3. Active Projects
+
+4. Team Development: Reference, Knowledge Transfer
+
+5. Production
+
+6. QA Environment
+
+7.Project#1
+	Work break down
+8. Project#2
+
+9.Project#3
+
+
+##2.2) Test planning process
+
+###2.2.1) Work breakdown.
 •Obtain user stories, requirements, functional design, internal design specifications, or other available/necessary information
 
 •Obtain budget and schedule requirements
@@ -92,66 +117,8 @@ To train and to coach test team from ... to ... new test case design techniques 
 
 •Get info of DA model, tables, batch sql, conditions, loop…Clarifying requirement and batch techniques. Raise problem in ISSUE report
 
-### TEST PROCESS example
 
-###OneNotes
-
-####1. Start here
-	Quick link: App, Env, Reg...
-
-	
-####2. Team: Responsibility, Process
-
-####3. Active Projects
-
-####4. Team Development: Reference, Knowledge Transfer
-
-####5. Production
-
-####6. QA Environment
-
-####7.Project#1
-	Work break down
-####8. Project#2
-
-####9.Project#3
-
-
-#3. Test Approach
-
-•	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
-
-•	Determine test environment requirements (hardware, software, configuration, versions, communications, etc.)
-
-•	Determine testware requirements (automation tools, coverage analyzers, test tracking, problem/bug tracking, etc.)
-
-•	Determine test input data requirements
-
-•	Identify tasks, those responsible for tasks, and labor requirements
-
-•	Set initial schedule estimates, timelines, milestones where feasible.
-
-•	Determine, where appropriate, input equivalence classes, boundary value analyses, error classes
-
-•	Prepare test plan document(s) and have needed reviews/approvals
-
-•	Write test cases or test scenarios as needed.
-
-•	Have needed reviews/inspections/approvals of test cases/scenarios/approaches.
-
-•	Obtain/install/configure software releases
-
-•	Perform tests
-
-•	Evaluate and report results
-
-•	Track problems/bugs and fixes
-
-•	Retest as needed
-
-•	Repeat test-cycle
-
-#4. Walkthrough Requirement expression
+###2.2.1.1). Walkthrough Requirement expression
 For agile projects, which may be more amenable to changing requirements, detailed documented requirements may not be needed. However some type of documented specfications are still important, in the form of user stories or something similar.
 
 Considerations can include:
@@ -214,7 +181,43 @@ Considerations can include:
 
 •	Recent failure: anything with a recent history of failure.
 
-#5. Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
+###2.2.2) Define Test Approach
+
+•	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
+
+•	Determine test environment requirements (hardware, software, configuration, versions, communications, etc.)
+
+•	Determine testware requirements (automation tools, coverage analyzers, test tracking, problem/bug tracking, etc.)
+
+•	Determine test input data requirements
+
+•	Identify tasks, those responsible for tasks, and labor requirements
+
+•	Set initial schedule estimates, timelines, milestones where feasible.
+
+•	Determine, where appropriate, input equivalence classes, boundary value analyses, error classes
+
+•	Prepare test plan document(s) and have needed reviews/approvals
+
+•	Write test cases or test scenarios as needed.
+
+•	Have needed reviews/inspections/approvals of test cases/scenarios/approaches.
+
+•	Obtain/install/configure software releases
+
+•	Perform tests
+
+•	Evaluate and report results
+
+•	Track problems/bugs and fixes
+
+•	Retest as needed
+
+•	Repeat test-cycle
+
+
+
+###2.2.3). Define Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
 ####Step 1. Spec-Based: Equipvelance Class and Boundary
 ####Step 2. Risked-BasedFind the high intensive and high effect scenario
 ####Step 3. UserStory-Based: **Find the user story with high intensive and high effect depending on history using of users: for example from production app, from history data , from production DB data, from history defect**
@@ -231,7 +234,7 @@ Considerations can include:
 +Overnight, overday
 
 
-#6. Test Progress Monitoring and Control
+##2.3. Test Progress Monitoring and Control
 
 Control Requirement/Change Requirement
 
@@ -326,7 +329,7 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
 
  UAT in ATG env	
 
-#7. Presenting the Measurements
+###2.3.1. Presenting the Measurements
 
 ##7.1  Measurements about Quality
 
