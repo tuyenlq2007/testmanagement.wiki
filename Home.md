@@ -51,6 +51,9 @@ Also enable PMs, Analysts review TestCases and Add or Update Testcases.  THAT IN
 
 They also have been integrated into Continuous Integration tool (GIT, CruiseControl…) and All tests are auto-executed every night, So Test team does not have to manually start or execute tests, which releases significant time resources.
 
+Uphold the abstract designs, assumptions, concepts and tools inside frameworks to overreach the low cost for maintenance. If there is change to any test case then only the test case file needs to be updated and the driver Script and startup script will remain the same. Ideally, there is no need to update the scripts in case of changes to the application.
+
+
 
 
 	
