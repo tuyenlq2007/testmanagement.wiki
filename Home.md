@@ -8,7 +8,7 @@ http://java-source.net/open-source/testing-tools
 
 http://www.opensourcetesting.org/functional.php
 
-###2.1 JAVA
+###1.1 JAVA
 
 	Fitnesse
 
@@ -37,7 +37,7 @@ more:
 	http://spockframework.github.io/spock/docs/1.0/index.html	
 	
 	
-### 2.2 PYTHON
+### 1.2 PYTHON
 
         Robot
 	
