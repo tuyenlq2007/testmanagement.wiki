@@ -1,4 +1,5 @@
-#1. TEST AUTOMATION
+#1. TEST AUTOMATION MANAGEMENT 
+
 http://www.softwareqatest.com/qatweb1.html
 
 http://www.hcmc-stc.org/blog/lesson-learn-for-selenium	
@@ -7,7 +8,7 @@ http://java-source.net/open-source/testing-tools
 
 http://www.opensourcetesting.org/functional.php
 
-*******Phase I-Java****************
+###2.1 JAVA
 
 	Fitnesse
 
@@ -36,11 +37,13 @@ more:
 	http://spockframework.github.io/spock/docs/1.0/index.html	
 	
 	
-*********Phase II - Python**************
+### 2.2 PYTHON
 
         Robot
 	
-#2. Test policy
+#2. TEST MANAGEMENT
+
+##2.1 Test policy
 
 1)	Training about test approach and test process
 
