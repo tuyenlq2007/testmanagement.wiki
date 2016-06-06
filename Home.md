@@ -218,6 +218,8 @@ Considerations can include:
 
 •	Repeat test-cycle
 
+•	Maintain and update test plans, test cases, test environment, and testware through life cycle
+
 
 
 ###2.2.3). Define Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
