@@ -56,9 +56,12 @@ They also have been integrated into Continuous Integration tool (GIT, CruiseCont
 	
 #2. TEST MANAGEMENT
 
-Test management is the art of planning and directing a test assignment to success. Test management must be done in close cooperation with project management, sometimes by the same person, sometimes by different people.
+As the the ambassador of testing, the ... is the link between the test team and the development team and between the test team and higher management, all testing activities has been done in close cooperation with project manager, release managers, board of directors and the most important with users.
 
-The test manager is the link between the test team and the development team and between the test team and higher management. It is therefore essential that the test manager is the ambassador of testing and truly understands how testing contributes to the business goals.
+The ... has been doing the actions of planning and directing the test assignment to success. 
+
+
+
 
 ##2.1 Test policy
 
