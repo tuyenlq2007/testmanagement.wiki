@@ -49,7 +49,7 @@ Build up many test automation frameworks by Java, Python, Vb as integrated syste
 These automation systems are software development collaboration tools that enable customers, PMs, Analysts, testers, and programmers to learn what their software should do, and to automatically compare that to what it actually does.  
 Also enable PMs, Analysts review TestCases and Add or Update Testcases.  THAT INCREASES THE QUALITY. And the most important, Failed tests are researched immediately by PM, Analyst, DEV and Test teams without waiting for Bugs Report from Test Team.
 
-They also have been integrated into Continuous Integration tool (GIT, CruiseControl…). So Test team does not have to manually start or execute tests, which releases significant time resources.
+They also have been integrated into Continuous Integration tool (GIT, CruiseControl…) and All tests are auto-executed every night, So Test team does not have to manually start or execute tests, which releases significant time resources.
 
 
 
