@@ -65,6 +65,7 @@ Put forward the test planning process as to define the objectives of the testing
 
 To rein the planned activities staying in control by metrics and measurement and also making necessary corrections to the plan when it no longer reflects the reality..
 
+To train and to coach test team from ... to ... new test case design techniques for example: Specification-Based Techniques, Risk-Based Testing Techniques, Experience-Based Testing Techniques. And techniques for working with poor requirement to boot.
 
 ##2.1 Test policy
 
