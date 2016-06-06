@@ -341,24 +341,6 @@ software development tools - IDE's, libraries, external apps/services, compilers
 ###How do distributed multi-tier environments affect testing? 
  Most current software being tested involves multi-tier and distributed applications which can be highly complex due to the multiple dependencies among systems, services, data communications, hardware, and servers. Thus testing requirements can be extensive. When time is limited (as it usually is) a focus on integration and system testing can be considered. Additionally, load/stress/performance testing may be useful in determining distributed application limitations and capabilities and where the limitations are. There are commercial and open source tools to assist with such testing. (See the 'Tools' section for web resources with listings that include these kinds of test tools.) 
 
-
-###2.2.3). Define Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
-
-####Step 1. Spec-Based: Equipvelance Class and Boundary
-####Step 2. Risked-BasedFind the high intensive and high effect scenario
-####Step 3. UserStory-Based: **Find the user story with high intensive and high effect depending on history using of users: for example from production app, from history data , from production DB data, from history defect**
-####Step 4. Experienced-Based: high-priority testing
-
-+error guessing based on history defects
-
-+high intensive, high effect 
-
-+long-time, most complex, including many filters. Doing all steps, functions => decrease level
-
-+Real-time, concurrent actions in many machines or repeat actions
-
-+Overnight, overday
-
 ###What kinds of testing should be considered?
 
 black box testing - not based on any knowledge of internal design or code. Tests are based on requirements and functionality.
@@ -419,6 +401,118 @@ alpha testing - testing of an application when development is nearing completion
 beta testing - testing when development and testing are essentially completed and final bugs and problems need to be found before final release. Typically done by end-users or others, not by programmers or testers.
 
 mutation testing - a method for determining if a set of test data or test cases is useful, by deliberately introducing various code changes ('bugs') and retesting with the original test data/cases to determine if the 'bugs' are detected. Proper implementation requires large computational resources.
+
+###2.2.3). Define Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
+
+####Step 1. Spec-Based: Equipvelance Class and Boundary
+####Step 2. Risked-BasedFind the high intensive and high effect scenario
+####Step 3. UserStory-Based: **Find the user story with high intensive and high effect depending on history using of users: for example from production app, from history data , from production DB data, from history defect**
+####Step 4. Experienced-Based: high-priority testing
+
++error guessing based on history defects
+
++high intensive, high effect 
+
++long-time, most complex, including many filters. Doing all steps, functions => decrease level
+
++Real-time, concurrent actions in many machines or repeat actions
+
++Overnight, overday
+
+
+### What's a 'test plan'? 
+
+ A software project test plan is a document that describes the objectives, scope, approach, and focus of a software testing effort. The process of preparing a test plan is a useful way to think through the efforts needed to validate the acceptability of a software product. The completed document will help people outside the test group understand the 'why' and 'how' of product validation. It should be thorough enough to be useful but not so overly detailed that no one outside the test group will read it. The following are some of the items that might be included in a test plan, depending on the particular project: 
+
+•Title
+
+•Identification of software including version/release numbers
+
+•Revision history of document including authors, dates, approvals
+
+•Table of Contents
+
+•Purpose of document, intended audience
+
+•Objective of testing effort
+
+•Software product overview
+
+•Relevant related document list, such as requirements, design documents, other test plans, etc.
+
+•Relevant standards or legal requirements
+
+•Traceability requirements
+
+•Relevant naming conventions and identifier conventions
+
+•Overall software project organization and personnel/contact-info/responsibilities
+
+•Test organization and personnel/contact-info/responsibilities
+
+•Assumptions and dependencies
+
+•Project risk analysis
+
+•Testing priorities and focus
+
+•Scope and limitations of testing
+
+•Test outline - a decomposition of the test approach by test type, feature, functionality, process, system, module, etc. as applicable
+
+•Outline of data input equivalence classes, boundary value analysis, error classes
+
+•Test environment - hardware, operating systems, other required software, data configurations, interfaces to other systems
+
+•Test environment validity analysis - differences between the test and production systems and their impact on test validity.
+
+•Test environment setup and configuration issues
+
+•Software migration processes 
+
+•Software CM processes 
+
+•Test data setup requirements 
+
+•Database setup requirements
+
+•Outline of system-logging/error-logging/other capabilities, and tools such as screen capture software, that will be used to help describe and report bugs
+
+•Discussion of any specialized software or hardware tools that will be used by testers to help track the cause or source of bugs
+
+•Test automation - justification and overview
+
+•Test tools to be used, including versions, patches, etc.
+
+•Test script/test code maintenance processes and version control
+
+•Problem tracking and resolution - tools and processes
+
+•Project test metrics to be used
+
+•Reporting requirements and testing deliverables
+
+•Software entrance and exit criteria
+
+•Initial sanity testing period and criteria
+
+•Test suspension and restart criteria
+
+•Personnel allocation
+
+•Personnel pre-training needs
+
+•Test site/location
+
+•Outside test organizations to be utilized and their purpose, responsibilties, deliverables, contact persons, and coordination issues
+
+•Relevant proprietary, classified, security, and licensing issues.
+
+•Open issues
+
+•Appendix - glossary, acronyms, etc.
+
+
 
 ##2.3. Test Progress Monitoring and Control
 
