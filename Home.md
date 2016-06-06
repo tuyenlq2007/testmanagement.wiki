@@ -346,7 +346,7 @@ specifications are, the easier it is for the developers to produce a
 satisfactory product and the easier it is for testers to test it. This
 applies both for sequential, iterative, and agile development.
 
-####2.3.1.1. Quality Attributes for Test Analysts
+####2.3.1.1.1. Quality Attributes for Test Analysts
 
 breaks the functionality attribute into the following subattributes:
 
@@ -433,7 +433,7 @@ Detailed security could be concerning:
 
  Data privacy: Protection of data against unauthorized access
 
-####2.3.1.2. Quality Attributes for Technical (nonfunctional ) Test Analysts
+####2.3.1.1.2. Quality Attributes for Technical (nonfunctional ) Test Analysts
 
 standard for nonfunctional quality attributes
 
@@ -493,7 +493,7 @@ Data can be jeopardized in a number of ways, typically:
  Deleted (e.g., data)
 
 
-####2.3.1.3. Measurements about Reliability Testing
+###2.3.1.2. Measurements about Reliability Testing
 
 Maturity is the frequency of failures as a result of faults in the software.
 A product’s expected maturity is often expressed in terms of
@@ -524,15 +524,15 @@ deliver the software NOW!
 
 
 
-###2.3.2.  Measurements about progress
+###2.3.1.3.  Measurements about progress
 
-####2.3.2.1.    Of test planning and monitoring:
+####2.3.1.3.1.    Of test planning and monitoring:
 
 Tasks commenced
 
 Task completed
 
-####2.3.2.2.    Of test development:
+####2.3.1.3.2.    Of test development:
 
 Number of specified and approved test procedures
 
@@ -540,7 +540,7 @@ Tasks commenced
 
 Other tasks completed
 
-####2.3.2.3.    Of test execution and reporting:
+####2.3.1.3.3.    Of test execution and reporting:
 
 Number of executed test procedures (or initiated test
 procedures)
@@ -553,7 +553,7 @@ procedures)
 
 Other tasks completed
 
-####2.3.2.4.    Of test closure:
+####2.3.1.3.4.    Of test closure:
 
 Tasks completed
 
@@ -564,11 +564,11 @@ For each of these groups we can collect measurements for:
 
 Cost both from time spent and from direct cost, such as license fees
 
-###2.3.3.  Measurements about coverage:
+###2.3.1.4.  Measurements about coverage:
 
  Number of coverage elements covered by the executed test procedures code structures covered by the test
 
-####2.3.3.1.  Measurements about incidents:
+###2.3.1.5.  Measurements about incidents:
 
  Number of reported incidents
 
@@ -578,6 +578,6 @@ For each of these groups we can collect measurements for:
 
  Number of closed incident reports
 
-####2.3.3.2.  Measurements about confidence:
+###2.3.1.6.  Measurements about confidence:
 
  Subjective statements about confidence from different stakeholders
