@@ -1,3 +1,7 @@
+As the the ambassador of testing, the ... is the link between the test team and the development team and between the test team and higher management.
+
+
+
 What makes a good QA or Test manager? 
 
  A good QA, test, or QA/Test(combined) manager should: 
