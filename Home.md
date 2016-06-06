@@ -47,9 +47,9 @@ It allows to decrease testing period and to release human resources, increase te
 Build up many test automation frameworks by Java, Python, Vb as integrated system that sets the rules of automation of specific products. These systems integrate the function libraries, test data sources, object details and various reusable modules to simplify the automation effort for many approaches of testing: UI testing, Web UI testing, BackEnd Service testing, DB testing, Mobile Testing...
 
 These automation systems are software development collaboration tools that enable customers, PMs, Analysts, testers, and programmers to learn what their software should do, and to automatically compare that to what it actually does.  
-Also enable PMs, Analysts review TestCases and Add or Update Testcases.  THAT INCREASES THE QUALITY
-And they can be integrated into Continuous Integration tool (GIT, CruiseControl…). So Test team does not have to manually start or execute tests, which releases significant time resources, reduces execution time
-And further, Failed tests are researched immediately by PM, Analyst, DEV and Test teams without waiting for TestResults' Report.
+Also enable PMs, Analysts review TestCases and Add or Update Testcases.  THAT INCREASES THE QUALITY. And the most important, Failed tests are researched immediately by PM, Analyst, DEV and Test teams without waiting for TestResults' Report.
+
+They also have been integrated into Continuous Integration tool (GIT, CruiseControl…). So Test team does not have to manually start or execute tests, which releases significant time resources.
 
 
 
