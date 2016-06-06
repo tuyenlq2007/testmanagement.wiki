@@ -59,11 +59,11 @@ Uphold the abstract designs, assumptions, concepts and tools inside frameworks t
 	
 #2. TEST MANAGEMENT
 
-As the the ambassador of testing, the ... is the link between the test team and the development team and between the test team and higher management, all testing activities has been done in close cooperation with project manager, release managers, board of directors and the most important with users.
+As the the ambassador of testing, ... do the actions of planning and directing the test assignment to success and also ... is the link between the test team and the development team and between the test team and higher management. All testing activities has been done in close cooperation with project manager, release managers, board of directors and the most important with users.
 
-The ... is doing the actions of planning and directing the test assignment to success. 
+Put forward the test planning process as to define the objectives of the testing and choose the necessary test strategies among the possible approaches to the testing ex: Analytical—Using for example a risk analysis as the basis, or Consultative—Using technology guidance or domain experts, or Heuristic—Using exploratory techniques or Regression-averse—Using automation and reuse of scripts.
 
-
+To rein the planned activities staying in control by metrics and measurement and also making necessary corrections to the plan when it no longer reflects the reality..
 
 
 ##2.1 Test policy
