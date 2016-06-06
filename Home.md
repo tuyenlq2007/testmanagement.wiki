@@ -40,6 +40,14 @@ more:
 ### 1.2 PYTHON
 
         Robot
+
+Set up a critical test automation strategy for continuous delivery and continuous testing to control the regression testing execution and perform additional testing that would be difficult to do manually.
+It allows to decrease testing period and to release human resources, increase testing quality and detect defect early
+
+Build up many test automation frameworks by Java, Python, Vb as integrated system that sets the rules of automation of specific products. These systems integrate the function libraries, test data sources, object details and various reusable modules to simplify the automation effort for many approaches of testing: UI testing, Web UI testing, BackEnd Service testing, DB testing, Mobile Testing...
+
+
+
 	
 #2. TEST MANAGEMENT
 
