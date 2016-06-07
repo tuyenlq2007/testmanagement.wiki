@@ -864,3 +864,7 @@ For each of these groups we can collect measurements for:
 ###2.3.1.6.  Measurements about confidence:
 
  Subjective statements about confidence from different stakeholders
+
+###2.3.2. Evaluating Exit Criteria and Reporting
+
+https://github.com/tuyenlq2007/testmanagement/wiki/1.3.-Test-completion-criteria
