@@ -458,6 +458,8 @@ mutation testing - a method for determining if a set of test data or test cases 
 
 •Scope and limitations of testing
 
+•Out of Scope
+
 •Test outline - a decomposition of the test approach by test type, feature, functionality, process, system, module, etc. as applicable
 
 •Outline of data input equivalence classes, boundary value analysis, error classes
