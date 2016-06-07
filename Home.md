@@ -422,6 +422,8 @@ mutation testing - a method for determining if a set of test data or test cases 
 
 ##2.3. What's a 'test plan'? 
 
+https://github.com/tuyenlq2007/java/wiki/Level-Test-Plan
+
  A software project test plan is a document that describes the objectives, scope, approach, and focus of a software testing effort. The process of preparing a test plan is a useful way to think through the efforts needed to validate the acceptability of a software product. The completed document will help people outside the test group understand the 'why' and 'how' of product validation. It should be thorough enough to be useful but not so overly detailed that no one outside the test group will read it. The following are some of the items that might be included in a test plan, depending on the particular project: 
 
 •Title
