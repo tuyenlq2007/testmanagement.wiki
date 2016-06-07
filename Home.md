@@ -406,6 +406,8 @@ mutation testing - a method for determining if a set of test data or test cases 
 
 ###2.2.3). Define Test Technique: Experienced-Based, Risked-Based, UserStory-Based, Spec-Based Testing
 
+https://github.com/tuyenlq2007/testmanagement/wiki/4.-Test-Techniques:
+
 ####Step 1. Spec-Based: Equipvelance Class and Boundary
 ####Step 2. Risked-BasedFind the high intensive and high effect scenario
 ####Step 3. UserStory-Based: **Find the user story with high intensive and high effect depending on history using of users: for example from production app, from history data , from production DB data, from history defect**
@@ -518,9 +520,13 @@ https://github.com/tuyenlq2007/java/wiki/Level-Test-Plan
 
 •Appendix - glossary, acronyms, etc.
 
+####Test Estimation
 
+https://github.com/tuyenlq2007/testmanagement/wiki/2.-Test-Estimation
 
 ##2.3. Test Progress Monitoring and Control
+
+https://github.com/tuyenlq2007/testmanagement/wiki/3.-Test-Progress-Monitoring-and-Control
 
 Control Requirement/Change Requirement
 
@@ -597,6 +603,7 @@ Break down and Priority ALL functional and ALL non-functional: Priority the risk
  After 1 round testing , all teams will review testresults of that team
 
 **TestPlan and Estimation**
+
  Clarifying all cases to test 1scenario = 4 usecase, 1 usecase = 4 testcases.
 
  For Change Request, make sure Regression testcases cover all cases not affected by CR
