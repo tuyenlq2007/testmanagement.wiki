@@ -257,7 +257,9 @@ If this is a continuing problem, and the expectation that requirements can be pr
 
 
 
-###2.2.2) Define Test Approach
+###2.2.2) Define Test Approach (implemetation of test strategy)
+
+https://github.com/tuyenlq2007/testmanagement/wiki/1.2-TEST-STRATEGY
 
 •	Determine test approaches and methods – unit(review code), mockupdata , sql verify source-temp, sql verify target-GUI, automation.
 
