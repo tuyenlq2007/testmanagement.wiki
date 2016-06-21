@@ -424,7 +424,7 @@ https://github.com/tuyenlq2007/testmanagement/wiki/4.-Test-Techniques:
 +Overnight, overday
 
 
-##2.3. What's a 'test plan'? 
+##2.2.4 Define 'test plan'? 
 
 https://github.com/tuyenlq2007/java/wiki/Level-Test-Plan
 
@@ -520,7 +520,7 @@ https://github.com/tuyenlq2007/java/wiki/Level-Test-Plan
 
 •Appendix - glossary, acronyms, etc.
 
-####Test Estimation
+####2.2.4.1) Test Estimation
 
 https://github.com/tuyenlq2007/testmanagement/wiki/2.-Test-Estimation
 
