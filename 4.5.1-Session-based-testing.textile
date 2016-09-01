@@ -1,3 +1,21 @@
+Some random inspiring notes which may help you during the session.
+- Consider self-reference.
+- What are the boundaries?
+- Try something negative.
+- Testability first.
+- Who's your client?
+- What's the language?
+- Consider the opposite.
+- Unless...
+
+Test important tests first: Prioritize the most risky items first. You can’t test everything but you can always test as many as possible.
+Focus on most important risk first: This is of course risk-based testing.
+Avoid over scripting: This is the key to session based testing as well. We want the testers to think creatively and out of the box. You can’t be confined totally to just the script.
+Implied requirements: Testers usually test against explicit requirements and acceptance criteria. The key is to go beyond that and test implied requirements as well. We need to keep the end user in perspective in our view to complete this activity.
+Collaborate with dev teams: Quality is the responsibility of the whole team.
+Rapid feedback: There should be constant communication between the dev team and QA team. The testing should be designed to provide immediate feedback to the dev team.
+Review documentation: There should be peer and external reviews to ensure quality of documentation.
+
 #Example Session Sheet
 
 CHARTER
