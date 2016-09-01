@@ -1,0 +1,82 @@
+#Example Session Sheet
+
+CHARTER
+-----------------------------------------------
+Analyze MapMaker’s View menu functionality and report on
+areas of potential risk.
+#AREAS
+OS | Windows 2000
+Menu | View
+Strategy | Function Testing
+Strategy | Functional Analysis
+START
+-----------------------------------------------
+5/30/00 03:20 pm
+TESTER
+-----------------------------------------------
+Jonathan Bach
+TASK BREAKDOWN
+
+-----------------------------------------------
+
+#DURATION
+short
+#TEST DESIGN AND EXECUTION
+65
+#BUG INVESTIGATION AND REPORTING
+25
+#SESSION SETUP
+20
+#CHARTER VS. OPPORTUNITY
+100/0
+DATA FILES
+-----------------------------------------------
+#N/A
+TEST NOTES
+-----------------------------------------------
+
+I touched each of the menu items, below, but focused mostly
+on zooming behavior with various combinations of map
+elements displayed.
+View: Welcome Screen
+Navigator
+Locator Map
+Legend
+Map Elements
+Highway Levels
+Street Levels
+Airport Diagrams
+Zoom In
+Zoom Out
+Zoom Level
+(Levels 1-14)
+Previous View
+Risks:
+- Incorrect display of a map element.
+- Incorrect display due to interrupted repaint.
+- CD may be unreadable.
+- Old version of CD may used.
+- Some function of the product may not work at a certain
+zoom level.
+
+
+BUGS
+-----------------------------------------------
+#BUG 1321
+Zooming in makes you put in the CD 2 when you get to a
+certain level of granularity (the street names level) --
+even if CD 2 is already in the drive.
+#BUG 1331
+Zooming in quickly results in street names not being
+rendered.
+#BUG <not_entered>
+instability with slow CD speed or low video RAM. Still
+investigating.
+ISSUES
+-----------------------------------------------
+#ISSUE 1
+How do I know what details should show up at what zoom
+levels?
+#ISSUE 2
+I'm not sure how the locator map is supposed to work. How
+is the user supposed to interact with it?
