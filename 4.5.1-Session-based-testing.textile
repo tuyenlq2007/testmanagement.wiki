@@ -98,3 +98,9 @@ levels?
 #ISSUE 2
 I'm not sure how the locator map is supposed to work. How
 is the user supposed to interact with it?
+
+
+
+
+Another sample
+http://instil.co/img/blog-posts/sample-test-charter.png
