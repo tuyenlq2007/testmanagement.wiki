@@ -11,7 +11,10 @@ Create high level testcases / detail testcases
 2.	Onsite works with Client to review high-level testcases.
 3.	QAs start to detail approved high-level testcases in automation.
 4.	Onsite works with Client to review detail testcases
+5.	Test technique: exploratory testing
+
 Execution/Report
+
 1.	Onsite/Offshore do execution and report defects
 BOTTOM-UP
 1.	Onsite QA & Offshore QAs work on Requirement (or Meeting Minutes with Client) also test-input data.
