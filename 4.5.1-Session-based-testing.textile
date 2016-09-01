@@ -104,3 +104,4 @@ is the user supposed to interact with it?
 
 Another sample
 http://instil.co/img/blog-posts/sample-test-charter.png
+http://www.sast.se/q-moten/2007/stockholm/q3/2007_q3_claesson.pdf
