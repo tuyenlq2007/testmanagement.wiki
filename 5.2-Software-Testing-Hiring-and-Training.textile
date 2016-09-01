@@ -1,0 +1,66 @@
+Software Testing Hiring and Training
+ASPECTS OF SOFTWARE TESTING HIRING & TRAINING
+Testing is a very important part of the life cycle of any product from the initial idea, during development, and in deployment until the product is taken out of deployment and disposed of.
+Purpose of Our Software testing Hiring and Training Program is to find out ideal testers from fresher or juniors and train them to become professional automation testers.
+RUN HIRING PROGRAM
+Prepare Technical Interview Question List
+Purpose of question is to find out candidates having below abilities
+•	Diligence
+•	Attentiveness
+•	Ability to analyze
+•	Ability to action variations
+•	Ability to write documents clearly
+•	Personal responsibility
+•	Ability to make decision
+•	Ability to communicate with other project team members
+•	Ability to persistent pressure resistance
+•	Ability to master new technologies rapidly
+•	Ability to see in large and analyze details
+•	Ability to be an expert in several domains
+
+Hiring Process
+HR request for tester
+Position full name
+Responsibilities
+Basic Skills / Knowledge
+•	DBMS
+o	Oracle or something else
+o	Ability to develop complicated SQL queries
+•	Automated testing
+o	Tools
+•	Programming languages
+o	OOP, Java
+•	Software testing knowledge
+English level – Upper intermediate or Fluent
+Education/ Specialty
+Additional Info
+Technical Interview Activities
+Watch him in action
+•	How he/she answer questions in question list
+Analyze his/her project testing artifacts
+•	Giving some project testing artifacts and analyze the candidate
+
+Technical Interview Report
+RUN TRAINING PROGRAM
+Purpose of this program is to train candidates to become professional automation tester
+Duration: 40 working days
+Basic Training & Examination
+Duration: 20 working days
+Test Process – Practice tasks
+Analyze requirement – Practice tasks
+Test Design techniques – Practice tasks
+Bug tracking tools – Practice tasks
+Finding Defect and Report defect – Practice tasks
+Communication – Practice tasks
+DBMS – Practice tasks
+Programming languages – Practice tasks
+Advanced Training & Examination
+Duration: 15 working days
+Test Design Advanced – Practice tasks
+Testing in lack of Requirement – Practice tasks
+Using Our Automation test framework on testing activities – Practice tasks
+Peer working with Real Tester on Real Project & Feedback
+Duration: 10 working days
+Testing in real project
+Feedback from coacher and leader
+
