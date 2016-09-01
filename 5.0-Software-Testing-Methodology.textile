@@ -2,38 +2,35 @@ Software Testing Methodology
 ASPECTS OF SOFTWARE TESTING
 Testing is a very important part of the life cycle of any product from the initial idea, during development, and in deployment until the product is taken out of deployment and disposed of.
 Software testing is a trade-off between budget, time and quality. High quality means high budget and much time.
-The Key point of Software testing methodology is High Quality – Low Budget through upper 70% testing job is done by continuous automation testing.
+The Key point of Our Software testing methodology is High Quality – Low Budget through upper 70% testing job is done by continuous automation testing.
 DEVELOP AND RUN SOFTWARE TESTING
 Define Test Strategy
 The strategy outlines how the risks of defects in the product will be fought. It could be said to express the generic requirements for the test and automation methodology for each level of testing.
 
 Test strategy identifier
-1. Introduction/ Standards to use
-2. Product to be addressed
-3. Automation test strategy
-4. Levels of testing and their relationships
-•	System testing.
-•	System integration testing.
+1. Product to be addressed
+2. Automation test strategy
+3. Levels of testing and their relationships
 For each level, as appropriate
-4.1 Entry criteria
+3.1 Entry criteria
 	An entry criterion for the system test could be that the system requirements specification has passed the first review
-4.2 Exit criteria
+3.2 Exit criteria
 	How many test rounds are enough?
 Suggestion: 14 test rounds. It means, every testcases would be re-tested 14 times.
-4.3 Degree of independence
-4.4 Techniques to use
-4.5 Extent of reuse
-4.6 Environments
-4.7 Automation Approach
-4.8 Continuous automation testing architecture
-4.9 Measurements
-4.10 Confirmation and regression testing
-5. Incident management
-6. Configuration management of testware
-7. Test process improvement activities
+3.3 Degree of independence
+3.4 Techniques to use
+3.5 Extent of reuse
+3.6 Environments
+3.7 Automation Approach
+3.8 Continuous automation testing architecture
+3.9 Measurements
+3.10 Confirmation and regression testing
+4. Incident management
+5. Configuration management of testware
+6. Test process improvement activities
 Develop Test Planning and Control
 Test plan identifier
-1. Introduction (scope, risks, and objectives)
+1. Introduction (scope and objectives)
 2. Test item(s) (test object(s))
 3. Features to be tested
 4. Features not to be tested
@@ -48,7 +45,6 @@ Test plan identifier
 13. Responsibilities
 14. Staffing and training needs
 15. Schedule
-16. Risks and contingencies
 Analysis and Design
 The activities are:
 1. Analysis of Requirement documentation.
@@ -70,10 +66,40 @@ Evaluating and Report
 The activities are:
 1. Comparing actual measurements with estimates and planned values
 2. Reporting test results
-2.1 Daily Testing Execution Progress Report
+2.1 Daily Testing Status Report
 
  
-DESCRIPTION
+Description
+Levels of testing and their relationships
+•	System testing.
+•	Integration testing.
+•	Component/Unit testing
+ 
+Continuous Automation Testing
+The Continuous Automation Testing builds and scans source code, installs the successful build, runs an automation testing platform in the background, automatically executing the tests, send results and Daily Testing Status Report automatically.
+Objectives
+Increase confidence in software quality
+Earlier time to market
+Reduce cost of testing
+Consitent repeatable of testing
+Maximize number of testcases (by test data provider)
+Run test unattended
+Find bug from earlier build
+Find regression bug
+Run test more often
+Test more software
+Measure performance
+Test on different platform
+Daily Testing Status Report
+Daily Status Report brings a complete view of each day’s activities, accomplishments, or roadblocks. This level of reporting allows Project Managers and Upper Managers to gain immediate insight into the project progress and evaluate if additional resources need to be used, know if the deadline will be met, and quickly attack any problems as soon as they happen.
+Project name, sponsors, phase, and managers are identified at the top along with the date the report is being provided for. The report has multiple tabs to give both a high level, executive summary and detailed information into all areas of the project such as test case execution, defect analysis. Color-coded themes help to easily identify areas that are on target (green) or falling behind (red).  The goal of this report is for regarding project status, so PMs, Upper Managers can properly and adequately plan for impending releases and give additional stakeholders up to date information on projects that could affect the business.
+•	Highlight – A high level, color-coded snapshot of the day’s key accomplishments and progress along with an overall targeted completion % vs. the actual completion %
+•	Risks – Current and past risks such as development delays, additional scope, or priority changes
+•	Issues – All current issues that are negatively impacting test creation or execution cycles
+•	Test Case Execution Summary – Target % and number of test cases completed is shown with the actual % and number of test cases executed per day.
+•	Functional Coverage Breakdown –For each module/functional area, this summary displays start dates, target completion date, statistical test case execution, and the daily progress of test cases passed, failed, retested, or blocked. This also offers a complete picture of actual vs. targeted execution rates. The day’s specific execution details are on their own tab offering specifics into the day’s work.
+•	Defect Summary – Graphical representation of the number of defects reported for day and number of defects still outstanding. A Defect Analysis tab gives additional details for all defects such as status, root cause, detection date, defect age, target dates, and closed date.
+
 Automation Test Strategy
 It outlines the overall plan for automation testing to help ensure a higher test coverage, and increased test reliability with quality repetition. This clarification of process can be reused over multiple projects and contains complete information regarding the applications being used, testing phases, test environment, and roles and responsibilities of all participants.
 •	Automation Process – Test stages are identified: Requirements Analysis, Environment, Framework Preparation, Automation Testcases Preparation, Execution, and Defect Analysis with all corresponding participants, activities, and entry and exit criteria.
@@ -84,14 +110,15 @@ It outlines the overall plan for automation testing to help ensure a higher test
 •	Roles and Responsibilities – All team roles and their associated responsibilities are listed
 •	Test Environment – Plans for the test environment(s) needs for each stage and any associated infrastructure for tools are identified
 •	Dependencies – Any business, infrastructure, or tool related dependencies are identified and explained
-•	Risks – All identified risks and their associated mitigation strategies are listed
 
 Automation Approach
 Defines what is in scope and out of scope along with the activities and responsible person(s)
-Suggestion: Scope of automation is Functional Testing and Regression Testing
+Often the Scope of automation is Functional Testing and Regression Testing
+Regression Testing
+Regression testing is a black box testing technique that consists of re-executing those tests that are impacted by the code changes. These tests should be executed as often as possible throughout the software development life cycle.
 Automation Planning
 This document will outline and describe the testing approach and each of the tests related to the automation testing of the delivered product. It will outline each of the manual tests within the Manual Test Plan that can and will be automated.
-The tests will be related to the specific phase of the testing involved. For example, if the automation plan is for the System Testing Phase of the project, then it will map to each manual system test that has already been mapped to the related requirement in the system requirements document, or the system specification document.  Because of these simple connections to other tests, it will be easy to quickly see the range of coverage offered by the automation test plan and how it can ensure quality. It will also allow for easy identification of areas that will not be covered by the automation test plan and will have to be completed manually.
+The tests will be related to the specific Iteration of the testing involved. For example, it will map to each manual iteration test that has already been mapped to the related requirement in the system requirements document, or the system specification document.  Because of these simple connections to other tests, it will be easy to quickly see the range of coverage offered by the automation test plan and how it can ensure quality. It will also allow for easy identification of areas that will not be covered by the automation test plan and will have to be completed manually.
 Each test will contain clear entry and exit criteria, the user roles utilized during the tests, and any pre-conditions the test team will be responsible for setting up and validating prior to execution of the test plan. The automation test plan has clear standards for which information to include, and how to represent it. Some of the sections are as follows:
 •	Explanation of the automation coverage – Description of manual test cases, end-to-end flows,  business scenarios, validations which will be automated
 •	Concise list of what will be tested – List of each specific manual test that will be automated
@@ -105,72 +132,34 @@ Each test will contain clear entry and exit criteria, the user roles utilized du
 •	Data requirements for each test case – If any data is required for a test, it will be described with each test case so the requirements can be met prior to execution of the plan
 •	Team members roles and responsibilities – Each member of the team is listed here, with their specific role related to the automation test plan and contact information
 
-Continuous Automation Testing
-It can build and scans source code, install the successful build, runs an automation testing platform in the background, automatically executing the tests and send results automatically.
-Daily Testing Execution Progress Report
-Daily Status Report to give clients a complete view of each day’s activities, accomplishments, or roadblocks. This level of reporting allows project managers to gain immediate insight into the project progress and evaluate if additional resources need to be used, know if the deadline will be met, and quickly attack any problems as soon as they happen.
-Project name, sponsors, phase, and managers are identified at the top along with the date the report is being provided for. The report has multiple tabs to give both a high level, executive summary and detailed information into all areas of the project such as test case execution, defect analysis, test design (if applicable), and downtime. Color-coded themes help to easily identify areas that are on target (green) or falling behind (red).  The goal of this report is for regarding project status, so clients can properly and adequately plan for impending releases and give additional stakeholders up to date information on projects that could affect the business.
-•	Highlight – A high level, color-coded snapshot of the day’s key accomplishments and progress along with an overall targeted completion % vs. the actual completion %
-•	Risks – Current and past risks such as development delays, additional scope, or priority changes
-•	Issues – All current issues that are negatively impacting test creation or execution cycles
-•	Downtime – Quick summary of any downtime experienced and the reasons. Downtime also has its own detailed tab with all past downtime issues explained in an informative table that includes hours down, reason, resources affected, person hours lost, and days lost for each downtime instance.
-•	Test Case Execution Summary – Target % and number of test cases completed is shown with the actual % and number of test cases executed per day.
-•	Functional Coverage Breakdown –For each module/functional area, this summary displays start dates, target completion date, statistical test case execution, and the daily progress of test cases passed, failed, retested, or blocked. This also offers a complete picture of actual vs. targeted execution rates. The day’s specific execution details are on their own tab offering specifics into the day’s work.
-•	Defect Summary – Graphical representation of the number of defects reported for day and number of defects still outstanding. A Defect Analysis tab gives additional details for all defects such as status, root cause, detection date, defect age, target dates, and closed date.
-•	Test Design Summary – If test execution is in parallel with test design, this section provides a picture of the current test design preparation status with a number of manual and automated test cases created for the day.  A separate Test Design Tracker tab provides a table of details including scenario status, completion dates, review dates, sign off dates, reference documents, and any comments.
+Types of Automated Tests
+System testing
+WebUI testing
+Mobile Testing
+Desktop UI testing
+Integration testing
+DB testing
+BackEnd Service testing
+WebService testing
+API testing
+Component/ Unit testing
+System testing
+System Testing (ST) is a black box testing technique performed to evaluate the complete system the system's compliance against specified requirements. In System testing, the functionalities of the system are tested from an end-to-end perspective.
+WebUI testing
+Mobile Testing
+Desktop UI testing
+Integration testing
+The goals of integration testing are to find defects in the interfaces and invariants between interacting entities that interact in a system or a product. 
 
-Entry Criteria
-Entry criteria is the minimum eligibility or the minimum set of conditions that should be met in order to start the testing work . Entry criteria are documented and signed off   during the test planning phase and is included in the relevant test plans.
-Typical entry criteria may include the following:
-•	All test hardware platforms must have been successfully installed , configured, and functioning properly.
-•	All the necessary documentation, design, and requirements information should be available that will allow testers to operate the system and judge the correct behavior.
-•	All the standard software tools including the testing tools must have been successfully installed and functioning properly.
-•	All personnel involved in the testing effort must be trained in the tools to be used in the testing process.
-•	Proper test data is available.
-•	The test environment such as, lab, hardware, software, and system administration support should be ready.
-If any of the conditions specified in the Entry criteria ( that is already documented and signed off) cannot be met due to some reasons, an approval is needed from all the stakeholders that were involved during the signing off.
- 
-Exit Criteria
-Exit criteria is the minimum eligibility or the set of  conditions that should be met in order to close a particular project phase. Exit criteria are documented and signed off during the test planning phase and are included in the relevant test plans.
-Typical Exit criteria may include the following:
-•	All Test plans have been run.
-•	A certain level of requirements coverage has been achieved.
-•	No high priority or severe bugs are left outstanding.
-•	All high-risk areas have been fully tested, with only minor residual risks left outstanding.
-•	Cost – when the budget has been spent.
-•	The schedule has been achieved.
-Exit criteria should have been agreed as early as possible in the SDLC cycle; however, it may get subjected to controlled changes as the details of the project become more clear.
-Due to the increasing complexity and size of the project  that we see nowadays, the need for Entry and Exit criteria is mandatory for the success of any project.
-Product Risk
-The risks threatening the product are the testers’ main concern. This is where we can make a difference.
-Product risks are related to the final product. They are the risks of defects remaining in the product when it is delivered.
-Product risks may be originated in:
-Functional and nonfunctional requirements
-•	Missing requirements
-•	Ambiguous requirements
-•	Misunderstood requirements
-•	Requirements on which stakeholders do not agree
-More than 50% of all defects in products can be traced back to defects in the requirements.
-•	Design
-•	Not traceable to requirement
-•	Incorrect
-•	Incomplete (too superficial)
-•	Coding
-•	Testing
-•	Not traceable
-•	Inadequate
-Product risks may be related to different requirement types, such as functionality, safety, and security and political and technical factors.
-Examples of product risks are:
-•	A small, but important functionality has been overlooked in the requirements and is therefore not implemented
-•	A calculation of discounts is wrongly implemented, and the customer may lose a lot of money
-•	The instrument may reset to default values if it is dropped on the floor
-•	It is possible to print a report of confidential customer information through a loophole in the reporting facility
-•	The installation procedure is difficult to follow
-These risks are the main concern of the testers, since testing may mitigate the risks. The test strategy for a product should be based on the product risks that have been identified and analyzed.
-Regression Testing
-Regression testing is a black box testing technique that consists of re-executing those tests that are impacted by the code changes. These tests should be executed as often as possible throughout the software development life cycle.
+DB testing
+BackEnd Service testing
+WebService testing
+API testing
+Component testing/ Unit testing
+Unit Testing – Unit testing is testing directly at the most granular level. If given a method that takes two values and return a positive result. Does the method fails (crashes, throws an exeption, etc) if either of the values is null or invalid? Does it return valid results given a specific set of values? Does it fails if given an incorrect set of values?
+Component Level Testing – Similar to unit testing but with a higher level of integration. The big difference here is that the testing is done in the context of the application instead of just directly testing the method.
 Test techniques
-Risk-Based Testing
+System testing/ Integration testing:
 Spec-Based Testing
 •	Equivalence partitioning and boundary value analysis
 •	Decision tables
@@ -184,16 +173,41 @@ Experienced-Based Testing
 •	Checklist-based
 •	Exploratory testing
 •	Attacks
-Types of Automated Tests
 
-WebUI testing
-DB testing
-BackEnd Service testing
-WebService testing
-Mobile Testing
-Desktop UI testing
-System testing
-System Testing (ST) is a black box testing technique performed to evaluate the complete system the system's compliance against specified requirements. In System testing, the functionalities of the system are tested from an end-to-end perspective
-System Integration testing
-System Integration Testing(SIT) is a black box testing technique that evaluates the system's compliance against specified requirements. System Integration Testing is usually performed on subset of system while system testing is performed on a complete system and is preceded by the user acceptance test (UAT).
+Risk-Based Testing
+Component Testing/Unit Testing
+Structure-Based (White-box) Testing
+•	Statement testing
+•	Decision testing/branch testing
+•	Condition testing
+•	Multiple condition testing
+•	Condition determination testing
+•	Loop testing
+•	Path testing
 
+Dynamic Analysis (White-box)
+•	Performance analysis
+Functional (black-box) techniques
+
+Entry Criteria
+Entry criteria is the minimum eligibility or the minimum set of conditions that should be met in order to start the testing work. Entry criteria are documented and signed off   during the test planning phase and is included in the relevant test plans.
+Typical entry criteria may include the following:
+•	All test hardware platforms must have been successfully installed , configured, and functioning properly.
+•	All the necessary documentation, design, and requirements information should be available that will allow testers to operate the system and judge the correct behavior.
+•	All the standard software tools including the testing tools must have been successfully installed and functioning properly.
+•	All personnel involved in the testing effort must be trained in the tools to be used in the testing process.
+•	Proper test data is available.
+•	The test environment such as, lab, hardware, software, and system administration support should be ready.
+If any of the conditions specified in the Entry criteria ( that is already documented and signed off) cannot be met due to some reasons, an approval is needed from all the stakeholders that were involved during the signing off.
+ 
+Exit Criteria
+Exit criteria is the minimum eligibility or the set of conditions that should be met in order to close a particular project phase. Exit criteria are documented and signed off during the test planning phase and are included in the relevant test plans.
+Typical Exit criteria may include the following:
+•	All Test plans have been run.
+•	A certain level of requirements coverage has been achieved.
+•	No high priority or severe bugs are left outstanding.
+•	All high-risk areas have been fully tested, with only minor residual risks left outstanding.
+•	Cost – when the budget has been spent.
+•	The schedule has been achieved.
+Exit criteria should have been agreed as early as possible in the SDLC cycle; however, it may get subjected to controlled changes as the details of the project become more clear.
+Due to the increasing complexity and size of the project that we see nowadays, the need for Entry and Exit criteria is mandatory for the success of any project.
