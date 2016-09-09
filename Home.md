@@ -54,7 +54,12 @@ They also have been integrated into Continuous Integration tool (GIT, CruiseCont
 Uphold the abstract designs, assumptions, concepts and tools inside frameworks to overreach the low cost for maintenance. If there is change to any test case then only the test case file needs to be updated and the driver Script and startup script will remain the same. Ideally, there is no need to update the scripts in case of changes to the application.
 
 
+#Definition
 
+
+A requirement is typically a general statement, whereas a use case is typically a specific statement implied or derived from the requirement. A requirement may map to multiple use cases. A scenario might be a set of background assumptions that put a use case in context, or it might be grouping of use cases.
+
+Here is a contrived example. The requirement is to provide an API that converts a CSV file into a tab-separated file. A scenario might be, "John is a Java developer who deals with potentially large CSV files that are sometimes empty." A use case might be "If the input file is empty, the output file will also be empty" or "The API does not run out of memory while processing a 500Gb file".
 
 	
 #2. TEST MANAGEMENT
