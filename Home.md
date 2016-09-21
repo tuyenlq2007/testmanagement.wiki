@@ -1,3 +1,7 @@
+#0. Lesson learned
+
+Manager is consultant and coacher, leaders make decision in projects
+
 #1. TEST AUTOMATION MANAGEMENT 
 
 http://www.softwareqatest.com/qatweb1.html
