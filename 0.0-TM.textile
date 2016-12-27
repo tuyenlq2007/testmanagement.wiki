@@ -1,0 +1,358 @@
+Test strategy
+"A test strategy is an outline that describes the testing approach of the software development cycle. It is created to inform project managers, testers, and developers about some key issues of the testing process. This includes the testing objective, methods of testing new functions, total time and resources required for the project, and the testing environment.
+Test strategies describe how the product risks of the stakeholders are mitigated at the test-level, which types of testing are to be performed, and which entry and exit criteria apply. They are created based on development design documents. System design documents are primarily used and occasionally, conceptual design documents may be referred to. Design documents describe the functionality of the software to be enabled in the upcoming release. For every stage of development design, a corresponding test strategy should be created to test the new feature sets.
+"
+
+For example:
+
+
+1 Test Levels
+ three levels of testing: unit testing, integration testing, and system testing. 
+ In most software development organizations, the developers are responsible for unit testing. Individual testers or test teams are responsible for integration and system testing
+
+1.2 integration testing
+
+1.3 system testing => System Requirements
+"System testing of software or hardware is testing conducted on a complete, integrated system to evaluate the system's compliance with its specified requirements. System testing falls within the scope of black-box testing, and as such, should require no knowledge of the inner design of the code or logic. [1]
+As a rule, system testing takes, as its input, all of the "integrated" software components that have passed integration testing and also the software system itself integrated with any applicable hardware system(s). The purpose of integration testing is to detect any inconsistencies between the software units that are integrated together (called assemblages) or between any of the assemblages and the hardware. System testing is a more limited type of testing; it seeks to detect defects both within the "inter-assemblages" and also within the system as a whole.
+
+System testing is performed on the entire system in the context of a Functional Requirement Specification(s) (FRS) and/or a System Requirement Specification (SRS). "In software engineering functional requirements describe what software is supposed to do. System requirements describe what hardware/OS/middleware software should be run on."
+System testing tests not only the design, but also the behaviour and even the believed expectations of the customer. It is also intended to test up to and beyond the bounds defined in the software/hardware requirements specification(s
+"
+
+https://www4.uwm.edu/projects/req_mgmt/types.cfm
+Types of Requirements
+1.Business Requirements: Business requirements confirm the scope of the project and identify stakeholders. This level of requirements concerns the overall goals of a project. We can think of this as the purpose statement of the project. A good business requirements statement is structured in the form: "The purpose of the <project name> project is to <purpose> so that <quantifiable results>. An example of this in the higher education world could be: "The purpose of the Prospective Students CRM project is to procure and install a Customer Relationship Managemetn system so that 1) only one prospective student information interface is used by all schools, colleges, and divisions.; 2) data entry time will be reduced by at least 50%; 3) usage of paper contact cards will be reduced at least 50%; 4) at last 80% of outreach activities between UWM and prospective students will be captured. Note that all of the 'so that' clauses are clearly stated with a defining measure of the success of the project.
+2.User Requirements: User Requirements concern the user goals of the system. When defining user requirements, we first identify the user roles and goals. In the Customer Relationship Management system, a user goal may be to create a mailing to all applicants to a particular academic program (this is from the perspective of a University administrator). Another user goal could be a prospective student wanting to register to find out more information about the school, or to sign up for an activity.
+3.System Requirements: System requirements define functional and non-functional (or quality) requirements. Functional requirements specify the specific actions that are required to fulfill the user goals. For example, for an recruiterr to create a mailing, she must follow a number of steps, including loggin into the system, specifying her user name, entering a password, picking from a list of options, entering the text of the mailing, submitting it for approval, and a number of other tasks. Non-functional requirements also define the qualities around the system - ease of use, reliability, security, etc., rather than specific behaviors of a system. In general, functional requirements define what a system is supposed to do whereas non-functional requirements define how a system is supposed to be.
+
+1.3.A.>>> Functional Requirement
+functional requirements include:
+•Business Rules
+•Transaction corrections, adjustments and cancellations
+•Administrative functions
+•Authentication
+•Authorization levels
+•Audit Tracking
+•External Interfaces
+•Certification Requirements
+•Reporting Requirements
+•Historical Data
+•Legal or Regulatory Requirements
+
+1.3.A.0 Blackbox Testing
+
+>>> 1.3.0.Use case/Feature/User story testing
+Test cases based on use cases and are referred as scenarios
+-Usercases
+-+Parameterization
+-+Data driven [equivelence class+boundary technique]
+-+Error handling
+-+Start with correct testcase and correct data
+=> prepare test data also mockup data
+
+Test activities including
+-Test design including prepare testdata (test designer/automation tester)
+-Test execution (tester/ automation machine)
+
+
+
+>>> 1.3.0.User story testing
+a user story is a description consisting of one or more sentences in the everyday or business language of the end user or user of a system that captures what a user does or needs to do as part of his or her job function. User stories are used with agile software development methodologies as the basis for defining the functions a business system must provide, and to facilitate requirements management. It captures the "who", "what" and "why" of a requirement in a simple, concise way, often limited in detail by what can be hand-written on a small paper notecard.
+reference: http://www.scrumcrazy.com/Basic+Story+Testing+Styles
+>>> 1.3.0.Combining technique
+
+>>> 1.3.0.a Equivalence partitioning
+Define class, define number of every class
+>>> 1.3.0.b Boudary values
+>>> 1.3.0.c Error handling
+
+>>> 1.3.0.Decision table testing
+>>> 1.3.0.All-pairs testing
+All-pairs also known as pairwise testing is a testing approach taken for testing the software using combinatorial method. It's a method to test all the possible discrete combinations of the parameters involved.
+for example: 
+
+List Box - 0,1,2,3,4,5,6,7,8,9
+Check Box - Checked or Unchecked
+Radio Button - ON or OFF
+Text Box - Any Value between 1 and 100
+Exhaustive combination of the application is calculated.
+
+List Box = 10
+Check Box = 2
+Radio Button = 2
+Text Box = 100
+
+Total Number of Test Cases using Cartesian Method : 10*2*2*100 = 4000
+Total Number of Test Cases including Negative Cases will be > 4000
+
+=> reduce http://research.omicsgroup.org/index.php/All-pairs_testing#Example
+http://www.softwaretestinghelp.com/what-is-pairwise-testing/
+reference: https://msdn.microsoft.com/en-us/library/cc150619.aspx
+
+>>> 1.3.0.Cause–effect graph
+sample http://www.softwaretestingclass.com/what-is-cause-and-effect-graph-testing-technique/
+>>> 1.3.0.Error guessing
+>>> 1.3.0.State transition testing
+Check the most probable user action sequences
+for sample: http://www.softwaretestinghelp.com/state-transition-testing-technique-for-testing-complex-applications/
+>>> 1.3.0.Domain analysis
+
+
+
+
+1.3.A.1. Graphical user interface testing
+1.3.A.2. Exception handling
+1.3.A.. Sanity testing
+1.3.A.. Smoke testing
+1.3.A.. Exploratory testing
+1.3.A.. Ad hoc testing
+1.3.A.. Regression testing
+
+
+
+
+1.3.B.>>> Non Functional Requirement
+•Performance – for example Response Time, Throughput, Utilization, Static Volumetric
+•Scalability
+•Capacity
+•Availability
+•Reliability
+•Recoverability
+•Maintainability
+•Serviceability
+•Security
+•Regulatory
+•Manageability
+•Environmental
+•Data Integrity
+•Usability
+•Interoperability
+1.3.B.2. Usability testing
+1.3.. Compatibility testing
+1.3.. Volume testing
+1.3.B.8. Security testing
+
+Software vulnerabilities[edit]
+
+Common types of software flaws that lead to vulnerabilities include:
+>>Memory safety violations, such as:
+>>>>Buffer overflows and over-reads
+>>>>Dangling pointers
+
+>>Input validation errors, such as:
+>>>>Format string attacks
+>>>>SQL injection
+>>>>Code injection
+>>>>E-mail injection
+>>>>>>>>Directory traversal
+>>>>Cross-site scripting in web applications
+>>>>HTTP header injection
+>>>>>>Session_fixation
+		referebce https://en.wikipedia.org/wiki/Session_fixation
+>>>>HTTP response splitting
+
+>>Race conditions, such as:
+>>>>Time-of-check-to-time-of-use bugs
+>>>>Symlink races
+
+>>Privilege-confusion bugs, such as:
+>>>>Cross-site request forgery in web applications
+>>>>Clickjacking
+>>>>FTP bounce attack
+
+>>Privilege escalation
+>>User interface failures, such as: 
+>>>>Warning fatigue[31] or user conditioning.
+>>>>Blaming the Victim Prompting a user to make a security decision without giving the user enough information to answer it[32]
+>>>>Race Conditions[33][34]
+
+
+Some set of coding guidelines have been developed and a large number of static code analysers has been used to verify that the code follows the guidelines.
+
+
+
+
+1.3.. Scalability testing
+1.3.. Installation testing
+1.3.. Maintenance testing[clarification needed]
+1.3.. Recovery testing and failover testing.
+1.3.. Accessibility testing, including compliance with:
+1.3.... Americans with Disabilities Act of 1990
+1.3.... Section 508 Amendment to the Rehabilitation Act of 1973
+1.3.... Web Accessibility Initiative (WAI) of the World Wide Web Consortium (W3C)
+1.3.3. Software performance testing
+1.3.3.1. Load testing
+1.3.3.1.1 Setting performance goals
+It can demonstrate that the system meets performance criteria.
+It can compare two systems to find which performs better.
+It can measure which parts of the system or workload cause the system to perform badly.
+
+Performance specifications should ask the following questions, at a minimum:
+In detail, what is the performance test scope? What subsystems, interfaces, components, etc. are in and out of scope for this test?
+For the user interfaces (UIs) involved, how many concurrent users are expected for each (specify peak vs. nominal)?
+What does the target system (hardware) look like (specify all server and network appliance configurations)?
+What is the Application Workload Mix of each system component? (for example: 20% log-in, 40% search, 30% item select, 10% checkout).
+What is the System Workload Mix? [Multiple workloads may be simulated in a single performance test] (for example: 30% Workload A, 20% Workload B, 50% Workload C).
+What are the time requirements for any/all back-end batch processes (specify peak vs. nominal)?
+
+
+1.3.3.1.1.1. Concurrency/throughput[edit]
+If a system identifies end-users by some form of log-in procedure then a concurrency goal is highly desirable. By definition this is the largest number of concurrent system users that the system is expected to support at any given moment. The work-flow of a scripted transaction may impact true concurrency especially if the iterative part contains the log-in and log-out activity.
+If the system has no concept of end-users, then performance goal is likely to be based on a maximum throughput or transaction rate. A common example would be casual browsing of a web site such as Wikipedia.
+1.3.3.1.1.2. Server response time
+This refers to the time taken for one system node to respond to the request of another. A simple example would be a HTTP 'GET' request from browser client to web server.
+In terms of response time this is what all load testing tools actually measure. It may be relevant to set server response time goals between all nodes of the system.
+
+Response time (= Sample time = Load time = Elapsed time) is a difference between time when request was sent and time when response has been fully received.
+So Response time always >= latency
+
+Latency is a difference between time when request was sent and time when response has started to be received.
+ 
+1.3.3.1.1.3. network latency time
+start response to start receive
+1.3.3.1.1.4. redering time
+time in enduser displays "Response"
+
+1.3.3.1.2. Prerequisites for Performance Testing
+1.3.3.1.2.1 Test conditions[edit]
+In performance testing, it is often crucial for the test conditions to be similar to the expected actual use. However, in practice this is hard to arrange and not wholly possible, since production systems are subjected to unpredictable workloads. Test workloads may mimic occurrences in the production environment as far as possible, but only in the simplest systems can one exactly replicate this workload variability.
+Loosely-coupled architectural implementations (e.g.: SOA) have created additional complexities with performance testing. To truly replicate production-like states, enterprise services or assets that share a common infrastructure or platform require coordinated performance testing, with all consumers creating production-like transaction volumes and load on shared infrastructures or platforms. Because this activity is so complex and costly in money and time, some organizations now use tools to monitor and simulate production-like conditions (also referred as "noise") in their performance testing environments (PTE) to understand capacity and resource requirements and verify / validate quality attributes.
+1.3.3.1.2.1.2. Timing[edit]
+It is critical to the cost performance of a new system that performance test efforts begin at the inception of the development project and extend through to deployment. The later a performance defect is detected, the higher the cost of remediation. This is true in the case of functional testing, but even more so with performance testing, due to the end-to-end nature of its scope. It is crucial for a performance test team to be involved as early as possible, because it is time-consuming to acquire and prepare the testing environment and other key performance requisites.
+1.3.3.1.3. Tools
+1.3.3.1.4. Technology
+1.3.3.1.5. Methodology
+1.3.3.1.5.1 Performance testing web applications
+1.3.3.1.5.1.1. Identify the Test Environment
+1.3.3.1.5.1.2. Identify Performance Acceptance Criteria. Identify the response time, throughput, and resource-use goals and constraints. In general, response time is a user concern, throughput is a business concern, and resource use is a system concern. Additionally, identify project success criteria that may not be captured by those goals and constraints; for example, using performance tests to evaluate which combination of configuration settings will result in the most desirable performance characteristics.
+Decide whether to use internal or external resources to perform the tests, depending on inhouse expertise (or lack of it)
+Gather or elicit performance requirements (specifications) from users and/or business analysts
+
+>> Response time. For example, the product catalog must be displayed in less than 3 seconds. 
+>> Throughput(Throughput is calculated as requests/unit of time). For example, the system must support 100 transactions per second. 
+>> Resource utilization. A frequently overlooked aspect is the amount of resources your application is consuming, in terms of processor, memory, disk input output (I/O), and network I/O. 
+>> Maximum user load. This test objective determines how many users can run on a specific hardware configuration. 
+>> Business related metrics. This objective is mapped to business volume at normal and peak values; for example, the number of orders or Help desk calls handled at a given time. 
+
+
+1.3.3.1.5.1.3. Plan and Design Tests. Identify key scenarios, determine variability among representative users and how to simulate that variability, define test data, and establish metrics to be collected. Consolidate this information into one or more models of system usage to be implemented, executed, and analyzed.
+Develop a high-level plan (or project charter), including requirements, resources, timelines and milestones
+Develop a detailed performance test plan (including detailed scenarios and test cases, workloads, environment info, etc.)
+Choose test tool(s)
+Specify test data needed and charter effort (often overlooked, but vital to carrying out a valid performance test)
+1.3.3.1.5.1.4. Configure the Test Environment. Prepare the test environment, tools, and resources necessary to execute each strategy, as features and components become available for test. Ensure that the test environment is instrumented for resource monitoring as necessary.
+Install and configure injectors/controller
+Configure the test environment (ideally identical hardware to the production platform), router configuration, quiet network (we don’t want results upset by other users), deployment of server instrumentation, database test sets developed, etc.
+1.3.3.1.5.1.5. Implement the Test Design. Develop the performance tests in accordance with the test design.
+Develop proof-of-concept scripts for each application/component under test, using chosen test tools and strategies
+Develop detailed performance test project plan, including all dependencies and associated timelines
+1.3.3.1.5.1.6. Execute the Test. Run and monitor your tests. Validate the tests, test data, and results collection. Execute validated tests for analysis while monitoring the test and the test environment.
+Dry run the tests - before actually executing the load test with predefined users, a dry run is carried out in order to check the correctness of the script
+Execute tests – probably repeatedly (iteratively) in order to see whether any unaccounted-for factor might affect the results
+1.3.3.1.5.1.7. Analyze Results, Tune, and Retest. Analyse, Consolidate and share results data. Make a tuning change and retest. Compare the results of both tests. Each improvement made will return smaller improvement than the previous improvement. When do you stop? When you reach a CPU bottleneck, the choices then are either improve the code or add more CPU.
+Analyze the results - either pass/fail, or investigation of critical path and recommendation of corrective action
+1.3.3.2. Stress testing
+1.3.3.3. Soak testing
+1.3.3.3. Spike testing
+1.3.3.3. Configuration testing
+1.3.3.3. Isolation testing
+
+Reference: https://perftestingguide.codeplex.com/
+Definition:
+>>>Number of Threads (users): 100
+>>>Ramp-up Period (in seconds): 10
+>>>The ramp-up in the Thread Group is the time JMeter should take to start the total number of threads. In your situation this means that every 0.1 second a new thread starts giving 100 running threads after 10 seconds. These 100 threads perform your test iterations back-to-back, so after the ramp-up 100 threads run continously for the duration of the test.
+>>>Thread = simulated user.
+>>>So thread group = users.
+>>>Throughput is calculated as requests/unit of time
+
+ 
+
+1.3.C.Mobile Applicationtesting
+1.3.C.1. Key Challenges for Mobile Application Testing[edit]
+
+1. Must be Downloadable: Should be Downloadable from Particular Store: Application should be on
+
+2. Diversity in Mobile Platforms/OSes: There are different mobile operating systems in the market. The major ones are Android, iOS, Symbian, Windows Phone, and BlackBerry (RIM). Each operating system has its own limitations. Testing a single application across multiple devices running on the same platform and every platform poses a unique challenge for testers.
+
+3. Device Availability: Access to the right set of devices when there is an ever-growing list of devices and operating system versions is a constant mobile application testing challenge. Access to devices can become even more challenging if testers are spread across different locations.
+
+4. Mobile network operators: There are over 400 mobile network operators in the world;[4] out of which some are CDMA, some GSM, whereas others use less common network standards like FOMA, and TD-SCDMA. Each network operator uses a different kind network infrastructure and this limits the flow of information.
+
+5. Scripting: The variety of devices makes executing a test script (scripting) a key challenge. As devices differ in keystrokes, input methods, menu structure and display properties single script does not function on every device.
+
+6. Choosing how to test: There are two main ways of testing mobile applications: testing on real devices or testing on emulators. Unfortunately, neither method is flawless.[5] Emulators often miss issues that can only be caught by testing on real devices, but because of the multitude of different devices in the market, real devices can be expensive to purchase and time-consuming to use for testing.[6][7]
+
+7. Compatibility: It is necessary to test the Compatibility: Suppose an Application can work on the high resolution and it doesn't work on the fewer lower resolution.
+
+8. Should be able to Pick up the Phone: It is necessary to check: While executing the app Application should be able to pick up call.
+
+9. Variety of Mobile Devices: Mobile devices differ in screen input methods (QWERTY, touch, normal) with different hardware capabilities.
+
+1.3.C.2.Types of Mobile Application Testing[edit]
+
+1.3.C.2.1. Functional Testing: Functional testing ensures that the application is working as per the requirements. Most of the test conducted for this is driven by the user interface and call flow
+
+
+1.3.C.2.2. Laboratory Testing: Laboratory testing, usually carried out by network carriers, is done by simulating the complete wireless network. This test is performed to find out any glitches when a mobile application uses voice and/or data connection to perform some functions.
+
+1.3.C.2.3. Performance Testing: This testing process is undertaken to check the performance and behavior of the application under certain conditions such as low battery, bad network coverage, low available memory, simultaneous access to application’s server by several users and other conditions. Performance of an application can be affected from two sides:application’s server side and client’s side. Performance testing is carried out to check both.
+
+1.3.C.2.4. Memory Leakage Testing: Memory leakage happens when a computer program or application is unable to manage the memory it is allocated resulting in poor performance of the application and the overall slowdown of the system. As mobile devices have significant constraints of available memory, memory leakage testing is crucial for the proper functioning of an application
+
+1.3.C.2.5. Interrupt Testing: An application while functioning may face several interruptions like incoming calls or network coverage outage and recovery. The different types of interruptions are:
+Incoming and Outgoing SMS and MMS
+Incoming and Outgoing calls
+Incoming Notifications
+Battery Removal
+Cable Insertion and Removal for data transfer
+Network outage and recovery
+Media Player on/off
+Device Power cycle
+
+An application should be able to handle these interruptions by going into a suspended state and resuming afterwards.
+
+1.3.C.2.6. Usability testing: Usability testing is carried out to verify if the application is achieving its goals and getting a favorable response from users. This is important as the usability of an application is its key to commercial success (it is nothing but user friendliness).[8] Another important part of usability testing is to make sure that the user experience is uniform across all devices.[9] This section of testing hopes to address the key challenges of the variety of mobile devices and the diversity in mobile platforms/OS, which is also called device fragmentation. One key portion of this type of usability testing is to be sure that there are no major errors in the functionality, placement, or sizing of the user interface on different devices.,[10]
+
+1.3.C.2.7. Installation testing: Certain mobile applications come pre-installed on the device whereas others have to be installed from the store. Installation testing verifies that the installation process goes smoothly without the user having to face any difficulty. This testing process covers installation, updating and uninstalling of an application
+
+1.3.C.2.8. Certification Testing: To get a certificate of compliance, each mobile device needs to be tested against the guidelines set by different mobile platforms.
+
+The Certified Mobile Application Tester (CMAT) certification exam is offered by the Global Association for Quality Management (GAQM) via Pearson Vue Testing Center worldwide to benefit the Mobile Application Testing Community.
+
+1.3.C.2.9. Security Testing: To check for vulnerabilities to hacking, authentication and authorization policies, data security, session management and other security standards.
+
+1.3.C.2.10. Location Testing: Connectivity changes with network and location, but you can't mimic those fluctuating conditions in a lab. Only in Country non automated testers can perform comprehensive usability and functionality testing.
+
+1.3.C.2.11. Outdated Software Testing:ost: Not everyone regularly updates their operating system. Some Android users might not even have access to the newest version. Professional Testers can test outdated software.
+
+1.3.C.2.12: Load Testing: When many users all attempt to download, load, and use your app or game simultaneously, slow load times or crashes can occur causing many customers to abandon your app, game, or website. In-country human testing done manually is the most effective way to test load.[11]
+
+1.3.C.2.13: Black box Testing: This type of testing doesn't include the internally coading logic of the application. Tester tests the application with functionality without peering with internally structure of the application. This method of test can be applied virtually to every level of software testing: unit, integration, system and acceptance.
+
+
+2. Roles and Responsibilities
+3. Environment Requirements
+4. Testing Tools
+5. Risks and Mitigation
+
+6. Test Schedule
++Manual not included automation
+	functional testing : 121.5 man-hours/scenario or sub-feature
+	not included non-functional testing
++Automation: with support by automation effort will be reduced from 30%-70%
+	
+7. Regression test approach
+Automation team is private team and support multi-projects
+
+8. Test Groups
+9. Test Priorities
+Regression or New Fuctional more prioprity
+What function is more prioprity depending on User or User logs
+on UAT or User trying using product, monitor the log and find what function is high intense using
+
+10. Test Status Collections and Reporting
+11. Test Records Maintenance
+12. Requirements traceability matrix
+13. Test Summary
