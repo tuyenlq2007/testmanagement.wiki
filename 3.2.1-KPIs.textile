@@ -13,5 +13,6 @@ Following is an example of KPI’s for a software release:
 •No Very High or High priority defects remain open.
 •All medium priority defects have been examined by development to ensure they are not a symptom of a more severe issue.
 
+https://bigbaldmobile.com/2014/04/24/qa-and-kpis-what-really-matters/
 
 http://resultspositive.com/12-key-performance-indicators-for-qa-test-managers/
