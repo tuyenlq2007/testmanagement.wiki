@@ -17,14 +17,16 @@ Following is an example of KPI’s for a software release:
 •Defect Trend
 ••Defects by Severity: 20% critical, 30% major
 ••Defect Leakage: 5%
-••Defect Density:
-••Defect By Build
-••Defect By Time
+••Defect Density: The higher bug density, the poorer the Quality 
+http://www.softwaretestinghelp.com/defect-density/
+••Defect Density By Build: high in first build and low in later build also severity
+••Defect Density By Time: high in first time and low in later also severity
 ••0% defects on the top ten priority functionalities.
 ••Less than 5% degradation in performance.
 ••No Very High or High priority defects remain open.
 ••All medium priority defects have been examined by development to ensure they are not a symptom of a more severe issue.
 ••Prediction of Software Failures Based on Systematic Testing
+https://users.ece.cmu.edu/~koopman/des_s99/sw_reliability/
 
 
 SUP.1 – Quality Assurance
