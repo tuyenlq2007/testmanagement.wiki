@@ -1,34 +1,61 @@
-`
-d0) +eng
-+ngondro 1p/ngay
-+chod
-+en qa youtube
---------
-d1)ng1 --
-d2)ng3 --
-d3)ng4 --
-d4)ng2 --
-d5)chod --
---------
-d1) Test strategy/quiz --
-practice --
-d2) How to test? --
-d3) Mesurement/KPIs --x
-d4)Test process/Agile --
-d5)Mobile/Security --
--------
-d1) core/concurrency --
-d2) algorithm --
-d3) patern --
-d4) sql advanced --
-d5) parallel --
---------------
-d1)cbo --
-d2)ta --
-d3)cfa/ne --
-d4)phg/scx --* 
+d0)
++eng
 
-`
++ngondro 1p/ngay
+
++chod
+
++en qa youtube
+
+--------
+
+d1)ng1 --
+
+d2)ng3 --
+
+d3)ng4 --
+
+d4)ng2 --
+
+d5)chod --
+
+--------
+
+d1) Test strategy/quiz --
+
+practice --
+
+d2) How to test? --
+
+d3) Mesurement/KPIs --x
+
+d4)Test process/Agile --
+
+d5)Mobile/Security --
+
+-------
+
+d1) core/concurrency --
+
+d2) algorithm --
+
+d3) patern --
+
+d4) sql advanced --
+
+d5) parallel --
+
+--------------
+
+d1)cbo --
+
+d2)ta --
+
+d3)cfa/ne --
+
+d4)phg/scx --
+
+
 
 #0. Lesson learned
 
