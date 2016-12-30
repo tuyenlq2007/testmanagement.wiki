@@ -13,6 +13,44 @@ Following is an example of KPI’s for a software release:
 •No Very High or High priority defects remain open.
 •All medium priority defects have been examined by development to ensure they are not a symptom of a more severe issue.
 
+SUP.1 – Quality Assurance
+
+KPIs
+•Number of found errors in validation cycle
+•Number of major bugs in customer releases
+
+Goals / Incentives
+•Focus on fault prevention rather than fault detection
+
+ENG.7 – Software Integration Test
+
+KPIs
+•Degree of automated integration tests > 90%
+
+Goals / Incentives:
+•Perform integration tests for each iteration
+•Faster analysis after module update
+
+ENG.9 – System Integration Test
+
+KPIs
+•Full test coverage early one
+•Extensive amount of test cases
+
+Goals / Incentives
+•Create a stable specification and high quality very fast
+•Ensure coordination and cooperation of different disciplines
+
+ENG.8/ENG.10 – Software Testing / System Testing
+
+KPIs
+•Degree of automated tests > 80%
+•Test case developed in parallel to features
+
+Goals / Incentives:
+•Allow test cycles for each iteration
+•Support finding of faults early on
+
 https://bigbaldmobile.com/2014/04/24/qa-and-kpis-what-really-matters/
 
 http://resultspositive.com/12-key-performance-indicators-for-qa-test-managers/
