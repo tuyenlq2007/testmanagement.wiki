@@ -1,5 +1,14 @@
 http://searchsoftwarequality.techtarget.com/blog/Software-Quality-Insights/Metrics-for-measuring-quality
 
+•Test Coverage
+
+•Designed Coverage
+
+•Executed Coverage
+
+•Defect Identification
+
+
 Following is an example of KPI’s for a software release:
 •0% defects on the top ten priority functionalities.
 •Less than 5% degradation in performance.
