@@ -21,6 +21,8 @@ Following is an example of KPI’s for a software release:
 http://www.softwaretestinghelp.com/defect-density/
 ••Defect Density By Build: high in first build and low in later build also severity
 ••Defect Density By Time: high in first time and low in later also severity
+••Defect Density KLOC: 0.5<= good < 0.7
+https://amitjhs.wordpress.com/2016/07/08/defect-density-an-effective-software-quality-metric/
 ••0% defects on the top ten priority functionalities.
 ••Less than 5% degradation in performance.
 ••No Very High or High priority defects remain open.
