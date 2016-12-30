@@ -1,3 +1,4 @@
+`
 d0) +eng
 +ngondro 1p/ngay
 +chod
@@ -27,6 +28,7 @@ d2)ta --
 d3)cfa/ne --
 d4)phg/scx --* 
 
+`
 
 #0. Lesson learned
 
