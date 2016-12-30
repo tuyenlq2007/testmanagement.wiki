@@ -1,26 +1,31 @@
 http://searchsoftwarequality.techtarget.com/blog/Software-Quality-Insights/Metrics-for-measuring-quality
+Following is an example of KPI’s for a software release:
 
 •Test Coverage
 
 •Designed Coverage
 
 •Executed Coverage
+••Over 90% of tests on new features have passed.
+••Over 95% of all unit tests have passed.
+••Over 95% of all regression tests have passed.
+••Over 95% of all quality standard tests have passed.
+••All new features have been tested.
+••All new “hard” software requirements were met.
+••All quality standards were met or mitigations were agreed on with quality standard owners.
 
-•Defect Identification
+•Defect Trend
+••Defects by Severity: 20% critical, 30% major
+••Defect Leakage: 5%
+••Defect Density:
+••Defect By Build
+••Defect By Time
+••0% defects on the top ten priority functionalities.
+••Less than 5% degradation in performance.
+••No Very High or High priority defects remain open.
+••All medium priority defects have been examined by development to ensure they are not a symptom of a more severe issue.
+••Prediction of Software Failures Based on Systematic Testing
 
-
-Following is an example of KPI’s for a software release:
-•0% defects on the top ten priority functionalities.
-•Less than 5% degradation in performance.
-•All new features have been tested.
-•All new “hard” software requirements were met.
-•All quality standards were met or mitigations were agreed on with quality standard owners.
-•Over 90% of tests on new features have passed.
-•Over 95% of all unit tests have passed.
-•Over 95% of all regression tests have passed.
-•Over 95% of all quality standard tests have passed.
-•No Very High or High priority defects remain open.
-•All medium priority defects have been examined by development to ensure they are not a symptom of a more severe issue.
 
 SUP.1 – Quality Assurance
 
