@@ -15,7 +15,9 @@
  • 80% of low and medium severity faults fixed
 6. Unit test Procedure
 7. Integration Testing Procedure
+
  7.1.2 Integration Testing Preparation activities
+
  7.1.2.1 Requirements review by test designers
 
  The first step of Integration testing preparation is requirements review by lexus test designers.
@@ -59,6 +61,7 @@
 
  Both test environments, lexus in-house and B-lexus shared environments shall be prepared and ready for Integration testing.
  Test environments preparation includes installation of hardware and software needed as well as populating test data bases with test data prepared for testing.
+
  See details in the 7c_Integration_Test_Environment.doc (DMS# 156-07-619) and the 7s_Test_Data_Specifications.doc documents
  
  • Knowledge transfer to testers
@@ -69,7 +72,9 @@
  The following activities need to be performed in order to prepare configuration testing:
 
  • End user platforms preparation (part of Integration test environment preparation)
+
  Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the CEDRS_P261S_Developers_Principles.doc (DMS# 156-07-178). 
+
  See specifications of multiplatform PCs in the 7c_engineer_Integration_Test_Environment.doc (DMS# 156-07-619).
 
  • Configuration test cases 
@@ -85,13 +90,17 @@
  The following types of testing are to be conducted in lexus in-house environment:
 
  • Functional testing
+
  • Configuration testing
+
  • Regression testing
 
  The following types of testing are to be conducted in B-lexus shared environment:
 
  • Functional testing
+
  • Configuration testing (if any defects are found)
+
  • Regression testing
  
  7.1.4 Test case summary enumeration
