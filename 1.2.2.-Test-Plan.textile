@@ -17,26 +17,36 @@
 7. Integration Testing Procedure
  7.1.2 Integration Testing Preparation activities
  7.1.2.1 Requirements review by test designers
+
  The first step of Integration testing preparation is requirements review by lexus test designers.
+
  The goal of the activity is to make sure that all test designers have clear understanding of requirements (functional and non-functional) in application areas they are responsible for.
+
  The review is complete when all requirements documents have responsible test designers’ signatures in revision history table.
  
  7.1.2.2 Functional Testing preparation
+
  The following activities need to be performed in order to prepare functional testing:
  
  • Knowledge transfer to test designers
+
  Knowledge on business and system requirements shall be transferred from lexus analysts to test designers. 
  
  • Test Design
+
  The subject of this phase is creation of Test Cases (7g-s) and Test Data Specifications (7s) document, and populating test pages of a Requirements trace (P900S) document.
  
  • lexus internal review of test design
+
  After 7g-s and 7s are complete, lexus analysts shall conduct an internal review of test documentation.
  The goal is to make sure that test cases and test data specified are correct and do not conflict with requirements.
  
  • Test Data preparation
+
  Based on 7s_Test_Data_Specification lexus test designers or testers prepare test data to be used during Integration testing phase.
+
  Before Test Data Preparation activity starts lexus shall request test data (or at least examples of test data) from B. B shall provide lexus with sanitized data in time.
+
  lexus shall use as much test data obtained from B as possible. If test data obtained is not sufficient to cover all test cases (test conditions), lexus shall mock up their own data and notify B about risks of test data sufficiency.
  Test Data preparation activity can continue if B accepts the risks caused by deficiency of test data provided.
  
