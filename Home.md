@@ -1,25 +1,43 @@
 1)en
 https://archive.org/search.php?query=ESLpod
+
 https://archive.org/details/ESLpod781
+
 	http://tratu.soha.vn/dict/en_vn/Lay_off
+
 https://secure3.eslpod.com/podcast/esl-podcast-781
 
 2)security testing
+
 theory 
 	D:\Knowledge\sys\book\1st. Threats_Countermeasures.pdf
+
 	https://en.wikipedia.org/wiki/Application_security
+
 	https://en.wikipedia.org/wiki/Security_testing
+
 framework
+
 	https://www.owasp.org/index.php/The_OWASP_Testing_Framework
+
 tool
+
 	https://en.wikipedia.org/wiki/Category:Security_testing_tools
+
 	https://www.owasp.org/index.php/Main_Page
+
 	https://www.veracode.com/
+
 		https://mobilesecuritywiki.com/
+
 3)en ytube: test manangement
-profile (..q&a/llearned)
+
+profile (..q&a/llearned/htlong)
+
 4)en ytube: spk
+
 5)run
+
 6)htri
 
 
