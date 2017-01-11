@@ -1,65 +1,66 @@
-d0)
-+eng
+1)en
+https://archive.org/search.php?query=ESLpod
+https://archive.org/details/ESLpod781
+	http://tratu.soha.vn/dict/en_vn/Lay_off
+https://secure3.eslpod.com/podcast/esl-podcast-781
 
-+ngondro 1p/ngay
-
-+chod
-
-+en qa youtube
-
---------
-
-d1)ng1 --
-
-d2)ng3 --
-
-d3)ng4 --
-
-d4)ng2 --
-
-d5)chod --
-
---------
-
-d1) Test strategy/quiz --
-
-practice --
-
-d2) How to test? --
-
-d3) Mesurement/KPIs --x
-
-d4)Test process/Agile --
-
-d5)Mobile/Security --
-
--------
-
-d1) core/concurrency --
-
-d2) algorithm --
-
-d3) patern --
-
-d4) sql advanced --
-
-d5) parallel --
-
---------------
-
-d1)cbo --
-
-d2)ta --
-
-d3)cfa/ne --
-
-d4)phg/scx --
+2)security testing
+theory 
+	D:\Knowledge\sys\book\1st. Threats_Countermeasures.pdf
+	https://en.wikipedia.org/wiki/Application_security
+	https://en.wikipedia.org/wiki/Security_testing
+framework
+	https://www.owasp.org/index.php/The_OWASP_Testing_Framework
+tool
+	https://en.wikipedia.org/wiki/Category:Security_testing_tools
+	https://www.owasp.org/index.php/Main_Page
+	https://www.veracode.com/
+		https://mobilesecuritywiki.com/
+3)en ytube: test manangement
+profile (..q&a/llearned)
+4)en ytube: spk
+5)run
+6)htri
 
 
 
 #0. Lesson learned
 
 Manager is consultant and coacher, leaders make decision in projects
+
+#Get User logging to major functional needs to be tested.
+
+#The automated testing tool drove the testing effort.
+Often, when a new tool is used for the first time on a testing program, more time is spent on automating test scripts than on actual testing. Test engineers may be eager to automate elaborate scripts, but may lose sight of the real goal, which is to test the application.
+
+Keep in mind that automating test scripts is part of the testing effort, but doesn't replace the testing effort. Not everything can or should be automated. It's important to evaluate which tests lend themselves to automation. For example, only automate tests that are run many times, 
+
+###Daily CheckOut run on production: very important
+
+such as "smoke" (build verification) tests, regression tests, and mundane tests (tests that include many simple and repetitive steps). Also, automate tests that would be impossible (or prohibitively expensive) to perform manually, such as simulating 1,000 multiple-user accesses.
+
+###Regression high priority than new function
+
+###Get user log for understand user story and high priority function
+
+###Daily status meeting for review resources performance
+Review tester knowledge about requirement
+Move if not matching the expected
+
+###Divide and Rotate resources
+TestDesign
+Tester
+Automation Tester
+
+###In Scope matrix and not in scope
+Function
+Non-function
+Related software or component: need to regression test
+Regression Testing in ATG as comparison with Production
+
+###Software reliability
+Defect metric/density fall down by time, by build
+Meet Expected failures: expected defects/testing effort, expected defects/percentage testcases coverage
 
 #1. TEST AUTOMATION MANAGEMENT 
 
