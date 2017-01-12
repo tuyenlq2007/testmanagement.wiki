@@ -156,6 +156,121 @@ To train and to coach test team from ... to ... new test case design techniques 
 
 ##2.1 Test policy
 
+The test policy holds the organization’s philosophy toward software testing.
+
+
+The test strategy is
+based on the policy. It
+can have the scope of an
+organizational unit or a
+program (one or more
+similar projects). It contains
+the generic requirements
+for the test for the
+defined scope.
+
+
+A master test plan is for a particular project. It makes the strategy operational
+and defines the test levels to be performed and the testing within those
+levels.
+
+
+A level test plan is for a particular test level in a particular project. It provides
+the details for performing testing within a level.
+
+The test policy must include:
+
+1. Definition of testing
+
+The definition of testing is a brief statement formulating the overall purpose
+of the test in the organization.
+
+“Activity to provide information about the quality of the products”
+“A tool box for minimization of the product risks”
+
+2. Test Policy:The testing process to use
+
+The testing process is an overview of the activities to be performed
+
+ex: “Development and execution of a test plan in accordance with departmental
+procedures and user requirements found on the intranet”
+
+3. Test Policy: Evaluation of testing
+
+The evaluation of testing is the measurement to be made in order for the quality
+of the testing to be determined.
+
+ex: 
+
+“The number of failures reported by the field is measured every three
+months.”
+
+“The cost of the fault correction done after release is measured.”
+
+ref: 
+
+  http://istqbexamcertification.com/what-is-the-cost-of-defects-in-software-testing/
+
+  https://www.isixsigma.com/industries/software-it/defect-prevention-reducing-costs-and-enhancing-quality/
+  
+“The customer satisfaction is measured once a year by means of a questionnaire
+sent out to 200 selected customers.”
+
+4. Test Policy: Quality targets
+
+The quality targets to be achieved should be expressed so that the measurements
+can be used to see if we reach the goals.
+
+Examples are:
+
+“No more than one high severity fault per 1,000 lines of delivered code to
+be found in the first six months of operation.”
+
+“The overall effectiveness of the test must be over 98% after the first three
+months in production.”
+
+“The customers must not be reporting more than three severity 1 failures
+during the first year of use.”
+
+“The system must not have a breakdown lasting longer than 15 minutes
+during the first six months in production.”
+
+
+5. Test Policy: Approach to test process improvement
+
+The organizational approach to test process improvement is the process to be
+used for learning from experiences. This would often be the same as the organization's
+general approach to software process improvement, but there might
+be a specific policy for the testing process improvement.
+
+example:
+
+"lessonlearned"
+
+“A postproject workshop where all the observations during the test process are
+collected shall be held within the first month after turnover to production.”
+
+“Failure reports shall be analyzed to determine any trends in the faults
+found in system test.”
+
+“The root cause shall be found for every severity 1 and 2 fault found during
+testing, and improvement actions shall be determined.”
+
+
+
+
+
+The test policy applies to all testing. The policy must cover all test targets.
+
+This means that there must be a policy for:
+
+ Testing new products
+
+ Change-related testing
+
+ Maintenance testing
+
+
 1)	Training about test approach and test process
 
 2)	Review job -> fail -> re-KT -> fail -> move to smaller project
