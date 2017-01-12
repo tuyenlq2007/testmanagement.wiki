@@ -34,7 +34,7 @@ tool
 
 profile (..q&a/llearned/htlong)
 
-4)en ytube: spk
+4)en ytube: voa speak
 
 5)run
 
@@ -280,6 +280,9 @@ This means that there must be a policy for:
 4)	Test process model
 
 TEST Policy example
+
+
+http://rbcs-us.com/site/assets/files/1386/sample-test-policy.pdf
 
 OneNotes
 
