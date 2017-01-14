@@ -245,7 +245,7 @@ extra
  Both test environments, lexus in-house and B-lexus shared environments shall be prepared and ready for Integration testing.
  Test environments preparation includes installation of hardware and software needed as well as populating test data bases with test data prepared for testing.
 
- See details in the 7c_Integration_Test_Environment.doc (DMS# 156-07-619) and the 7s_Test_Data_Specifications.doc documents
+ See details in the 7c_Integration_Test_Environment.doc  and the 7s_Test_Data_Specifications.doc documents
  
  • Knowledge transfer to testers
  Knowledge on business and system requirements shall be transferred to testers ahead of time along with testing techniques and other details.
@@ -256,9 +256,9 @@ extra
 
  • End user platforms preparation (part of Integration test environment preparation)
 
- Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the SEDRS_P261S_Developers_Principles.doc (DMS# 156-07-178). 
+ Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the SEDRS_P261S_Developers_Principles.doc 
 
- See specifications of multiplatform PCs in the 7c_engineer_Integration_Test_Environment.doc (DMS# 156-07-619).
+ See specifications of multiplatform PCs in the 7c_engineer_Integration_Test_Environment.doc 
 
  • Configuration test cases 
 
@@ -288,7 +288,7 @@ extra
  
  7.1.4 Test case summary enumeration
 
- Please refer to the 4s_engineer_Test_Groups.doc (DMS# 156-07-119) for details about test groups and test cases they consist of.
+ Please refer to the 4s_engineer_Test_Groups.doc for details about test groups and test cases they consist of.
 
  7.1.4.1 Test Groups: see P_Test_Groups.doc
 
@@ -333,7 +333,7 @@ extra
  • Test Environment preparation
  Both test environments, lexus in-house and B-lexus shared environments shall be prepared and ready for Integration testing.
  Test environments preparation includes installation of hardware and software needed as well as populating test data bases with test data prepared for testing.
- See details in the 7c_Integration_Test_Environment.doc (DMS# 156-07-619) and the 7s_Test_Data_Specifications.doc documents
+ See details in the 7c_Integration_Test_Environment.doc  and the 7s_Test_Data_Specifications.doc documents
  • Knowledge transfer to testers
  Knowledge on business and system requirements shall be transferred to testers ahead of time along with testing techniques and other details.
 8.2.3.2 Performance Testing Execution and Verification activities
@@ -348,7 +348,7 @@ Testing on the System level shall be executed in B-lexus shared test environment
  • Stress testing
  • Volume testing
 8.2.3.3 Performance Test case summary enumeration
-	Please refer to the 4s_engineer_Test_Groups.doc (DMS# 156-07-119) for details about test groups and test cases they consist of.
+	Please refer to the 4s_engineer_Test_Groups.doc for details about test groups and test cases they consist of.
  8.1.4.1 Test Groups: see P_Test_Groups.doc
  8.1.4.2 Test Cases: see P_Test_Case.doc
  8.1.4.3 Test Summary and Completion: see P_Test_Summary.doc
