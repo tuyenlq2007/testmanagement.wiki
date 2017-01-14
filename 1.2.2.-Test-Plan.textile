@@ -1,9 +1,192 @@
 1. Purpose
-2. Scope
-	Unit test
-	Integration Testing
-	System testing
-	Customer acceptance testing
+1.1	CONTEXT
+The purpose of the Integration Test Plan is to provide the approach for the Integration testing of the ... project. The Integration test plan is developed in accordance with the Test Strategy described in the Construction_and_Test_Strategy
+1.2	TEST STRUCTURE
+In accordance with Construction_and_Test_Strategy.doc testing will be executed on the following levels:
+•	Unit testing
+•	Integration testing
+•	Customer Acceptance testing
+Unit testing is responsibility of ... developers’ team.
+Customer Acceptance testing is to be done by B and B customers and is responsibility of ... people.
+So Unit and Customer Acceptance levels of testing are out of scope of the document.
+The document describes testing on Integration level.
+
+The following test types will be used during Integration testing:
+•	Functional Testing
+•	Compatibility Testing
+•	Regression Testing
+
+See Construction_and_Test_Strategy.doc for description of each test type.
+The following test groups are to be prepared and executed during Integration testing:
+•	...
+•	...
+•	Security and Transaction Logging
+•	...
+•	Reports
+•	...
+•	Request Management
+
+The following integration groups are to be prepared and executed during Integration testing:
+•	System Integration
+•	User Interface Verification
+
+See ...Test_Groups.doc for details about test groups and test cases they consist of.
+
+Comments: The list above only contains test groups that are going to be executed according to Project6.17.0 scope.
+See full list of test groups in Project_Test_Groups.doc. 
+
+2.	TEST GROUP SEQUENCING
+2.1	ORDER OF EXECUTION OF TEST GROUPS AND LEVELS OF TESTING
+Unit, Integration, and Customer Acceptance testing shall be executed in the following order:
+1.	Unit testing
+2.	Integration testing
+3.	Customer acceptance testing
+Integration test entry criteria should be fulfilled before Integration Test can commence.
+If any of the criteria has not been achieved, the Integration Test may commence if Company Project Manager and Customer Project Manager are in full agreement that the risk is manageable and a decision is documented in an appropriate issue log.
+(e.g. Project Status Report and Project_Risk_Log).
+
+Integration Test Entry Criteria (Test Readiness) are as follows:
+•	All developed code must be unit tested. Unit testing will be completed by the development team.
+•	All Test Cases for Integration testing must be signed off by Company Project Manager and Company Test Manager, reviewed and approved by Customer.
+•	Build validation procedure (smoke test) shall be specified and signed off by the Company CM and Company Test Lead.
+•	Test data shall be prepared by Company test team and approved by both Company and Customer analysts and loaded into database.
+•	All test hardware and environment must be in place, and free for Integration testing use.
+•	Testers are available and knowledge is transferred from Company analysts and test designers to testers.
+Integration Test Completion Criteria are as follows:
+•	All defects found during Integration testing are reviewed and their severities are agreed upon between Company Test Lead and Customer test analysts (and/or subject matter experts).
+•	All not closed issues are registered in both Company and Customer defects tracking systems and are not show-stoppers for Customer Acceptance testing.
+•	An Integration testing summary report shall be prepared by Company Test Lead and reviewed by Customer QA Manager (Test Manager) at the Delivery Review meeting.   Decision is to be made to accept the code for Customer Acceptance Test at this meeting.  
+
+2.2	CONSTRAINTS AND ASSUMPTIONS  
+2.2.1	Test environment specific constraints
+1.	Stub simulator is to be used during Integration testing in Company in-house environment, so some of defects related to interaction between the Engineer system and real Stub service can be found in Customer-Company shared environment only
+2.	SPDS simulator is to be used during Integration testing in Company in-house environment, so some of defects related to interaction between the Engineer system and real SPDS System can be found in Customer-Company shared environment only
+3.	Company has no access rights to simulate failure situations described in Project_System_Failure_Message.doc in Customer-Company shared environment. Thus all test cases related with verification of system failure messages will be executed in Company in-house environment only. 
+4.	TDO simulator is to be used during Integration testing in Company in-house environment, so some of defects related to interaction between the Engineer system and real TDO System can be found in Customer-Company shared environment.  
+5.	Company doesn’t run performance testing in current release. This is a Customer responsibility.
+6.	Company doesn’t run Security testing in current release because it doesn’t have specific tool (scanner). This is a Customer responsibility.
+
+2.2.2	Test Data specific constraints
+As Company uses mocked up (fake) test data for some areas for in-house testing and testing in Customer Shared environment, some of data-specific defects (if any) may not be found during Integration testing.
+For details see Section 1.3 Test Data Mapping of Project_Test_Data_Specifications.doc
+
+2.2.3	Assumptions and Risks
+The scope of project is considered fixed. However, it is possible that it can be enlarged as a result of decision made by business stakeholders. Project plans and schedule should be adjusted in accordance with such changes, and should be agreed upon between Company project management and business stakeholders.
+
+2.2.4	Participants
+The following persons are participants of Integration testing from Company side:
+•	Test Manager – name;
+•	Test Leads –  name
+•	Test Designers’ Lead – name;
+•	Test Designers:
+o	name,
+o	name
+o	name
+o	name
+o	name
+•	Testers:
+o	name
+o	name
+o	name
+o	name
+o	name
+o	name
+o	name
+o	name
+o	name
+•	Performance Engineer - No
+•	Automation  Engineer:  
+o	name
+
+2.3	PARTITIONING OF STEPS TO FOLLOW
+2.3.2	Integration Testing Preparation activities
+2.3.2.1	Requirements review by test designers
+The first step of Integration testing preparation is requirements review by Company test designers.
+The goal of the activity is to make sure that all test designers have clear understanding of requirements (functional and non-functional) in application areas they are responsible for.
+The review is complete when all requirements documents have responsible test designers’ signatures in revision history table.
+2.3.2.2	Functional Testing preparation
+The following activities need to be performed in order to prepare functional testing:
+•	Knowledge transfer to test designers
+Knowledge on business and system requirements shall be transferred from Company analysts to test designers. 
+•	Test Design
+The subject of this phase is creation of Test Cases ( and Test Data Specifications document, and populating test pages of a Requirements trace document.
+•	Company internal review of test design
+After ... and ... are complete, Company analysts shall conduct an internal review of test documentation.
+The goal is to make sure that test cases and test data specified are correct and do not conflict with requirements.
+•	Test Data preparation
+Based on Project_Test_Data_Specification Company test designers or testers prepare test data to be used during Integration testing phase.
+Before Test Data Preparation activity starts Company shall request test data (or at least examples of test data) from Customer. Customer shall provide Company with sanitized data in time.
+Company shall use as much test data obtained from Customer as possible. If test data obtained is not sufficient to cover all test cases (test conditions), Company shall mock up their own data and notify Customer about risks of test data sufficiency.
+Test Data preparation activity can continue if Customer accepts the risks caused by deficiency of test data provided.
+•	External review of test design
+After internal review of test design, a cycle of Customer review of test documentation starts.
+Ahead of time Company Test Lead shall send to Customer Test Manager (QA Manager) a test documentation delivery schedule, where all test documents are listed along with estimated delivery date. 
+•	Test Environment preparation
+Both test environments, Company in-house and Customer-Company shared environments shall be prepared and ready for Integration testing.
+Test environments preparation includes installation of hardware and software needed as well as populating test data bases with test data prepared for testing.
+See details in the Project_Integration_Test_Environment.doc  and the Project_Test_Data_Specifications.doc documents
+•	Knowledge transfer to testers
+Knowledge on business and system requirements shall be transferred to testers ahead of time along with testing techniques and other details.
+2.3.2.2	Configuration testing preparation
+The following activities need to be performed in order to prepare configuration testing:
+•	End user platforms preparation (part of Integration test environment preparation)
+Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the Project_Developers_Principles.doc . 
+See specifications of multiplatform PCs in the Project_Engineer_Integration_Test_Environment.doc 
+•	Configuration test cases 
+Test cases and test data that shall be used on different end-user platforms shall be selected from a set of existing functional test cases and test data.
+2.3.2.3	Help-system testing
+•	General approach
+
+Project_Nav Help system is responsibility of three parties:
+•	Project team – Company team who provides Help’s content;
+•	SEDRS Project team – SEDRS team who validates and approves the Help content;
+•	CUI team – Company team who makes the Help file itself as a part of the CUI package.
+The following flow is agreed between all three parties:
+a)	Project team creates the Help content file – Project_Engineer_Help_section_of_CUI_Help_Page.doc ;
+b)	Project team validates the Project to be consistent with the Project_Nav software; 
+c)	Project team send the Project documents to SEDRS for review and approval;
+d)	SEDRS team reviews and approves the Project;
+e)	Project team passes the Project to the CUI team as an input (requirements) for future Help file.
+f)	CUI team creates a help file and test it. Scope of such testing includes:
+•	Verification that the Help pages’ contents correspond to Project's pages;
+•	Verification that the Help menu’s items bring up correct help topics;
+g)	CUI team provides a CUI-package containing well-tested help file to Project team for integration testing;
+h)	Scope of the Help system integration testing made by the Project team includes:
+•	Verification that correct help pages are called from Project_Nav application’s screens;
+
+2.3.3	Integration Testing Execution and Verification activities
+Testing on the Integration level shall be executed in Customer-Company shared test environments.
+In order to remove possible show-stoppers as early as possible, at least one round of Integration testing to be executed in Company in-house test environment.
+The following types of testing are to be conducted in Company in-house environment:
+•	Functional testing
+•	Configuration testing
+•	Regression testing
+The following types of testing are to be conducted in Customer-Company shared environment:
+•	Functional testing
+•	Configuration testing (if any defects are found)
+•	Regression testing
+2.3.4	Test case summary enumeration
+Please refer to the Project_Engineer_Test_Groups.doc for details about test groups and test cases they consist of.
+2.3.5	Estimated duration, Planned end and start dates
+See SEDRS Share Point portal/Documents /Project Management/Schedules/Project_Nav Schedule/Project  (from Company 2010_03_05).mpp for detailed information about start and finish of all test activities in the Engineer R7.0 project.
+4.	APPENDIX A. DEFECTS CLASSIFICATION
+The following table shows defects classification based on requirements priorities:
+		Requirement non-compliance level
+Requirement priority		Absence of required function	Workaround	Usability problems	Suggestion
+	High	CRITICAL	MAJOR	MAJOR	AVERAGE
+	Medium	MAJOR	MAJOR	AVERAGE	MINOR
+	Low	AVERAGE	MINOR	MINOR	MINOR
+Comments: 
+Absence of required function: not implemented; incorrect implementation that impedes functionality; timeouts; data loss, etc.  user is prevented from doing his job
+Workaround: some minor functions are not available, or some functions may be not implemented optimally, but user is still able to perform his duties
+Usability problems: extra steps, response time problems, no default value, non-consistent user interface, vague error messages or notifications, annoyances, etc.
+Suggestion: nice-to-have features, spelling, somewhat limited help, etc.
+
+-------------------------------------
+extra
+-------------------------------------
+
+
 3. System Description
 4. Not in Scope
 5. Acceptance Criteria
@@ -73,7 +256,7 @@
 
  • End user platforms preparation (part of Integration test environment preparation)
 
- Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the CEDRS_P261S_Developers_Principles.doc (DMS# 156-07-178). 
+ Multiplatform Test Workstations shall be configured in order to cover all end-user platforms specified in the Section 1.4.1 Supported Platforms of the SEDRS_P261S_Developers_Principles.doc (DMS# 156-07-178). 
 
  See specifications of multiplatform PCs in the 7c_engineer_Integration_Test_Environment.doc (DMS# 156-07-619).
 
@@ -117,7 +300,7 @@
  
  7.1.5 Estimated duration, Planned end and start dates
 
- See CEDRS Share Point portal/Documents /Project Management/Schedules/bill_jav Schedule/bill jav R7.0 (from lexus 2010_03_05).mpp for detailed information about start and finish of all test activities in the engineer R7.0 project.
+ See SEDRS Share Point portal/Documents /Project Management/Schedules/bill_jav Schedule/bill jav R7.0 (from lexus 2010_03_05).mpp for detailed information about start and finish of all test activities in the engineer R7.0 project.
 
  7.1.5.1 Test Estimation: P_Test_Estimation.doc
 
