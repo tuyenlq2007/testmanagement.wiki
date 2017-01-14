@@ -1,0 +1,50 @@
+Project–Test Summary Report
+1.	REPORT
+1.1	SCOPE
+Enumeration of the test groups or test group test domains being the subject of a report.
+The following test groups were executed in scope of Integration testing:
+•	...
+•	...
+•	...
+•	...
+•	Reports
+•	Request Management
+•	Security and Transaction Logging
+•	...
+•	User Interface Verification
+
+All test groups covered the following list of enhancements and defects:
+•	CEDCQ00003986 - 	...
+•	CEDCQ00004822 - 	...
+•	CEDCQ00008727 - Bad performance caused by unnecessary using of UPPERCASE function
+•	CEDCQ00008728 – Bad performance of the query 
+•	CEDCQ00008729 – Bad performance of the query 
+
+1.2	GLOBAL RECOMMENDATION
+The key recommended measure following the evaluation of the collection of results of this group: as is acceptance, conditional acceptance, acceptance tolerating minor and documented errors; refusal and reasons.
+Summary of requests for change, requests for additional tests, or any other necessary measures.
+1.2.1	Testing Constraints
+.....
+1.2.1.2	Test Data specific constraints
+....
+1.2.1.3	Testing Tools constraints
+Company doesn’t test Security defects found using specific tool (scanner) because Company team doesn't have such tool.
+1.2.2	Recommendation
+As far as there are no show-stoppers and opened defects Company suggests to begin CAT. 
+During CAT Company recommends to give high attention to the areas, on which Company testing constraint can affect.
+2.	TEST CASE RESULTS: FEATURE 1
+(one section per test group or test domain)
+2.1	RESULTS
+Log of actual results, variances with expected results, and corrective actions. Supporting documentation, including relevant screen captures, database queries, reports, and descriptions of unresolved errors.
+
+Test Domain	Test case	Result	Comments
+TESTCASE-001-...	Passed	
+TESTCASE-002-...	Passed	
+2.2	DECISIONS
+Based on the results of the group or test domain: go on with the tests, change requests, correction, additional tests, component integration.
+As far as defects
+•	CEDCQ00008718: ...
+•	CEDCQ00008719: ...
+ are not show-stoppers for Customer CAT activities, Company suggests: 
+•     begin CAT of this functionality 
+•     Fix these defects during CAT.
