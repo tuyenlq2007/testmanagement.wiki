@@ -145,4 +145,27 @@ External systems are not available at Company network	Some systems like (WSSO, B
 
 
 
+
+
+
 For Internal Use
+Customer has expectations for development speed that developers cannot meet.	
+Project lacks an effective top-management sponsorship on customer's side.
+	The business process is regulated by several agencies
+Sabotage by management/technical personnel (usually on customers side) results in delays or poor quality and require rework.
+	Customer team will provide Company with test scripts and testing results of all previous releases.
+	Caterpillar will provide existing set of DCES documentation to Company analysts before project starts.
+	Customer will support development and test of data migration procedures and will provide information about possible data corrections and ways how data inconsistency problems can be solved.
+	Customer’s staff will operate with two systems simultaneously within System Implementation phase at least 3 days per a week
+	Company will provide Customer with Oracle procedural API before the end of the Development and Test stage (see Project Schedule document ETOMS-005-01~01-(Development Schedule).mpp). Customer staff will use this API to realize the integration of ETOMS with the other Customer systems
+	Customer staff will work at least 3 days per a week with new system during the Implementation phase. Customer will provide Company with the results of the operational testing on the day of the testing.
+	Project CCB meetings are not occurred.
+Project plans are abandoned under pressure, resulting in chaotic, inefficient I development.	
+Overly complicated design requires unnecessary and unproductive implementation overhead.	
+Poor design leads to redesign and reimplementation.	
+Inaccurate progress tracking results in not knowing the project is behind schedule until late in the project.	
+Low motivation reduces productivity.	
+Not enough personnel are available for the project.
+	Force Majeure circumstances (for example, accident or decease) and if absence of on-site representative.
+Team members do not fit into the project and consequently do not provide the level of performance needed.
+	Customer team members, who will participate in Knowledge transfer process, have required skills and experience.
