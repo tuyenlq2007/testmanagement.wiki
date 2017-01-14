@@ -8,7 +8,7 @@ Objectives of the design and construction activities taking into account the sys
 •	The objectives of the release project’s design and construction activities should support the criteria of the system Stakeholders.  The following Macroscope v4.5 requirement group deliverables provide a method and templates to enable projects to identify the Owner Requirements and the User and Developer objectives and the Quality Criteria to evaluate the objectives are met:
 •	P140S - Owner Requirements
 •	P240S - User Principles
-•	P261S - Developer Principles (The XSS# can de found in the Engineer project Document Plan for a particular release)
+•	Project- Developer Principles (The XSS# can de found in the Engineer project Document Plan for a particular release)
 •	The above deliverables are in compliance with ISO 9126  Information technology -Software product quality.
 •	Judicious use of the Quality Model  and its quality characteristics will provide the project measurable criteria as well as identification of constraints from the two views; User & Developer.  
 1.2	DESCRIPTION OF APPROACH
@@ -29,9 +29,9 @@ o	The developer organization may be supported by Customer Ad Hoc Testing in eith
 •	Regression testing – To be done by contractor and onsite development teams.
 •	Acceptance (a.k.a. CAT or Customer Acceptance Testing) – To be done by the QA Team and stakeholder at Onsite 
 o	CAT testing may be supported by Customer Ad Hoc Testing in environments as identified by the Customer Project team.
-o	Testing will take place in the IUT (Integrated Unit Testing Environment) For details see S & S Domain Wide P405S Test Strategy 787 Support and Services Domain DMS 262-06-255 
-o	Testing will take place in the IFT (Integrated Functional Testing Environment) For details see S & S Domain Wide P405S Test Strategy 787 Support and Services Domain DMS 262-06-255
-o	Testing will take place in the IPST (Integrated Process Testing Environment) For details see S & S Domain Wide P405S Test Strategy 787 Support and Services Domain DMS 262-06-255
+o	Testing will take place in the IUT (Integrated Unit Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255 
+o	Testing will take place in the IFT (Integrated Functional Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255
+o	Testing will take place in the IPST (Integrated Process Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255
 Defect Recording, Tracking, and Management for Integration Testing remains with the organization assigned the activity of testing.  In other words, the developer organization is responsible for bug tracking.
 Content Verification remains with the organization assigned the activity of testing.  In other words, the developer organization is responsible for content verification.
 2.1	TEST TYPES 
@@ -43,7 +43,7 @@ Test design can utilize many different test types.  The following is a partial l
 •	Performance testing is to ensure that the System meets its performance requirements. (Reference Wikipedia website at http://en.wikipedia.org/wiki/Performance_testing)
 •	Regression testing is to ensure that code changes (bug fixes or CR implementation) do not impact already tested functional areas of the System. Scope of regression testing is to be determined during every test round.(Reference Wikipedia website at http://en.wikipedia.org/wiki/Regression_testing)
 2.2	DEFECTS CLASSIFICATION
-For more information see the LESRS Common Change Management and ClearQuest Process DMS 156-07-408.
+For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
 2.3	TEST APPROACH: UNIT TESTING
 The first instance of testing comes at the Unit test level. Unit testing is required to verify how an individual piece of the software (“unit”, or module) complies with its design specification.
 Unit testing is performed as part of the Software Product development process and are responsibilities of the programmers. 
@@ -70,7 +70,7 @@ Unit Testing Entry Criteria should be:
 •	Pre-conditions, Input data, and expected results for a verification has been prepared
 Unit Test Completion Criteria should be:
 •	All unit tests pass or a defect/bug report is opened.
-Any issue found during the tests that cannot be solved for the next delivery to QA and that would prevent further functional or integration tests should be communicated to project management via the Change Management Process. For more information see the LESRS Common Change Management and ClearQuest Process DMS 156-07-408.
+Any issue found during the tests that cannot be solved for the next delivery to QA and that would prevent further functional or integration tests should be communicated to project management via the Change Management Process. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
 
 2.4	TEST APPROACH: INTEGRATION TESTING
 In Integration Testing we see that the Engineer Project works module by module and also as a whole. Integration Testing should ensure that each function of the system works as expected and that any errors (bugs) are noted and analyzed.
@@ -89,7 +89,7 @@ The following test types maybe conducted in regards to scope of Integration test
 •	Installation testing
 
 2.4.3	Description of Approach
-Each UI-specific feature/functional area that is to be implemented or changed will be tested on all primary and alternating platforms (for details see P261S   Developer Principles (Non-Functional Requirements) for each Engineer project) by selecting alternate test cases from the functional area group and executing on appropriate testing platforms to test different combinations of test cases and target platforms.
+Each UI-specific feature/functional area that is to be implemented or changed will be tested on all primary and alternating platforms (for details see Project  Developer Principles (Non-Functional Requirements) for each Engineer project) by selecting alternate test cases from the functional area group and executing on appropriate testing platforms to test different combinations of test cases and target platforms.
 Integration testing includes the following activities:
 •	Test Design (Test Cases and Test Data preparation)
 •	Identify test cases
@@ -111,10 +111,10 @@ Integration testing includes the following activities:
 •	Record Defects
 •	Assign severity & Priority
 •	Report defects to development team
-•	All documentation deliverable are submitted into DMS.
+•	All documentation deliverable are submitted into XSS#.
 Test Design is based on requirements that are passed and Customer reviews are signed off.  The following requirements and associated quality criteria are in scope of Integration testing;
 •	All P490S that are defined within each Engineer project Document Plan User Interface and other design requirements (screen look & fill, overall UI consistency, GUI standards et. al.) 
-•	Performance characteristics defined the in P261S Developer Principles (Non-Functional Requirements) for each Engineer project. 
+•	Performance characteristics defined the in ProjectDeveloper Principles (Non-Functional Requirements) for each Engineer project. 
 •	Test cases for Integration testing are to be prepared by the organization assigned in the project Document Plan and are to be reviewed prior to submission for release to Customer.
 Test cases for Integration Testing are to be prepared by the organization assigned in the project Document Plan and are to be reviewed by Customer.
 UI-specific features will be tested on a set of end-user platforms in accordance with platforms priorities.
@@ -123,7 +123,7 @@ See Project Test Plan (Integration) for each Engineer project to get the details
 Integration testing entry criteria shall be fulfilled before Integration Testing can commence. In the event that any criterion has not been achieved, the Integration Testing may commence only when Customer approves.
 Integration Testing Entry Criteria shall be:
 •	All developed code related to scope of Integration testing must be unit tested. Unit testing shall be completed by the development team (programmers).
-•	Test cases for Integration testing along with Integration testing completion criteria is released in to DMS.
+•	Test cases for Integration testing along with Integration testing completion criteria is released in to XSS#.
 •	Test data for Integration testing will be prepared by the subcontractor test team and reviewed by analysts and developers.
 •	All test hardware and environment must be in place, and free for Integration test use. (See BOM P740C Test Environment XSS# 156-07-619).
 Integration Test Completion Criteria shall be specified in each Project Test Plan (Integration) before Integration Testing commences and achieved before the software can be recommended for Acceptance Testing. 
@@ -135,7 +135,7 @@ Acceptance testing (a.k.a. CAT) is to demonstrate to the customer that the integ
 2.5.2	Test Types
 Customers exercise the Engineer System on their own with use of self-maintained materials for their business needs.
 2.5.3	Description of Approach
-Engineer Acceptance Testing shall support the activities as defined in the S & S Domain Wide P405S Test Strategy 787 Support and Services Domain DMS 262-06-255 within the constraints of the published schedule.
+Engineer Acceptance Testing shall support the activities as defined in the S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255 within the constraints of the published schedule.
 Acceptance Testing shall be conducted in accordance with the Project Acceptance Test Plan (The XSS# can de found in the Engineer project Document Plan for a particular release)
 Activities associated with Acceptance Testing are:
 •	Test Planning (The XSS# can de found in the Engineer project Document Plan for a particular release)
@@ -174,7 +174,7 @@ Acceptance Test Exit Criteria shall be:
 The following critical success factors are identified:
 •	An adequate number of skilled test analysts.
 •	Mature test tools.
-•	Well-implemented change request and problem management. For more information see the LESRS Common Change Management and ClearQuest Process DMS 156-07-408.
+•	Well-implemented change request and problem management. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
 •	Test environments to be ready on time (including test data to be used).
 •	Test environments have support level agreements.
 •	Customer test environment should be as close to production one as possible. Customer to use business oriented test data during AT phase.
@@ -219,7 +219,7 @@ All functional areas are to be divided into three priority groups: High, Medium,
 •	How critical from business perspective an area is
 •	How difficult the functional area implementation is
 Actual coverage of the requirements by test cases and test data will be analyzed during the design and construction phase of the project. The goal is to cover all the requirements by test artifacts.
-A formal procedure for changing requirements through change requests will be used. For more information see the LESRS Common Change Management and ClearQuest Process DMS 156-07-408.  Requirements changes will be reflected in the appropriate requirements mapping, design and test documents. Mapping between changed requirements, architectures, design and test cases see in the document Project Requirements Trace (The XSS# can be found in the Engineer project Document Plan for a particular release)
+A formal procedure for changing requirements through change requests will be used. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.  Requirements changes will be reflected in the appropriate requirements mapping, design and test documents. Mapping between changed requirements, architectures, design and test cases see in the document Project Requirements Trace (The XSS# can be found in the Engineer project Document Plan for a particular release)
 
 
 5.	DEFECTS MANAGEMENT APPROACH (NOT IN A TEMPLATE)
