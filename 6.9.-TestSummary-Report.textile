@@ -1,1 +1,436 @@
-a
+Project Construction and Test Strategy
+1.	DESIGN AND CONSTRUCTION STRATEGY
+The goal of proper organization is to minimize the project risks and optimize the cost and schedule on the whole. This goal is obtained through division of the main delivery into several drops and depend on priorities.
+Any interaction of different components within Engineer system construction must be taken into account as early as possible.
+1.1	OBJECTIVES
+Objectives of the design and construction activities taking into account the system objectives and constraints.
+•	For details of the scope of the Engineer project see Clear Quest for all CR’s assigned to active release.
+•	The objectives of the release project’s design and construction activities should support the criteria of the system Stakeholders.  The following Macroscope v4.5 requirement group deliverables provide a method and templates to enable projects to identify the Owner Requirements and the User and Developer objectives and the Quality Criteria to evaluate the objectives are met:
+•	P140S - Owner Requirements
+•	P240S - User Principles
+•	Project- Developer Principles (The XSS# can de found in the Engineer project Document Plan for a particular release)
+•	The above deliverables are in compliance with ISO 9126  Information technology -Software product quality.
+•	Judicious use of the Quality Model  and its quality characteristics will provide the project measurable criteria as well as identification of constraints from the two views; User & Developer.  
+1.2	DESCRIPTION OF APPROACH
+1.2.1	Engineer Release Sequencing
+The Release and Subrelease approach for.  
+•	LESRS Release Management Plan (XSS#:  156-05-242) 
+•	LESRS Application Versioning Schema (XSS#:  156-05-212)
+1.2.2	Verification & Validation Approach
+Quality supports activities on two dimensions: Requirements Management and Testing, also known as Verification and Validation.
+For details see the Macroscope web site at: http://macroscope45.web.Customer.com/DMRPEn/html/En_P_2878_99_34_DEL.html
+
+2.	TEST STRATEGY
+This test strategy is defined to provide the best organization of testing process within Engineer system construction in order to ensure high quality of the product.
+The strategy distinguishes four test levels of testing:
+•	Unit testing – To be done by the development team of the contractor in the contractor’s domain.
+•	Integration testing – To be done by the development team in the shared environment.
+o	The developer organization may be supported by Customer Ad Hoc Testing in either the subcontractor defined Integration Test environment, or other environments as identified by the Customer Project team.
+•	Regression testing – To be done by contractor and onsite development teams.
+•	Acceptance (a.k.a. CAT or Customer Acceptance Testing) – To be done by the QA Team and stakeholder at Onsite 
+o	CAT testing may be supported by Customer Ad Hoc Testing in environments as identified by the Customer Project team.
+o	Testing will take place in the IUT (Integrated Unit Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255 
+o	Testing will take place in the IFT (Integrated Functional Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255
+o	Testing will take place in the IPST (Integrated Process Testing Environment) For details see S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255
+Defect Recording, Tracking, and Management for Integration Testing remains with the organization assigned the activity of testing.  In other words, the developer organization is responsible for bug tracking.
+Content Verification remains with the organization assigned the activity of testing.  In other words, the developer organization is responsible for content verification.
+2.1	TEST TYPES 
+Test design can utilize many different test types.  The following is a partial list of examples that have been applied to Engineer in the past.  The list is not exhaustive nor is it intended to be.  
+•	Build Verification is to ensure that the application deployment and configuration process is specified correctly in Installation Instruction document(s). Installation testing is responsibility of the party/company responsible for providing the installation of the deliverables. (Reference Wikipedia website at http://en.wikipedia.org/wiki/Installation_testing)
+•	Functional testing is to verify that the System works in accordance with its functional requirements. The scope of requirements to be tested depends on level of testing. Bug verification is part of the functional testing process.
+•	Ad Hoc Testing - Ad hoc testing is synonymous with exploratory testing, which is simultaneous learning, test design and test execution. The main advantages of this approach is that more time is spent testing and less time is expended in preparation. Important bugs are found fast, and it is a more intellectually stimulating activity than "scripted" testing. In this view, when executing ad hoc tests, the tester discovers what needs to be tested, understands the system using heuristic methods and other skills, creates notes to determine what needs to be tested, and tests what is currently testable while pushing forward additional testing activities as required or revealed by the system under test. Documentation is created after the tests have been run describing what was tested and what still needs to be tested. Testing is driven by the needs of the system under test, not some document that will be changing repeatedly in the future.  (Reference Wikipedia website at http://en.wikipedia.org/wiki/Ad_hoc_testing)
+•	Compatibility (configuration) testing is a cross-platform testing performed to ensure that the application behaves as expected under various environment conditions on different hardware and/or software configurations. (Reference Wikipedia website at http://en.wikipedia.org/wiki/Compatibility_testing)
+•	Performance testing is to ensure that the System meets its performance requirements. (Reference Wikipedia website at http://en.wikipedia.org/wiki/Performance_testing)
+•	Regression testing is to ensure that code changes (bug fixes or CR implementation) do not impact already tested functional areas of the System. Scope of regression testing is to be determined during every test round.(Reference Wikipedia website at http://en.wikipedia.org/wiki/Regression_testing)
+2.2	DEFECTS CLASSIFICATION
+For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
+2.3	TEST APPROACH: UNIT TESTING
+The first instance of testing comes at the Unit test level. Unit testing is required to verify how an individual piece of the software (“unit”, or module) complies with its design specification.
+Unit testing is performed as part of the Software Product development process and are responsibilities of the programmers. 
+The data used to "test" shall be the data used to develop.
+The data set shall be the same from development through Integration and Acceptance Testing.
+
+Unit tests verify the components of the system against the developer architecture and specifications for that component.
+2.3.1	Objectives
+Following are the Objectives of Unit Testing:
+•	To meet the entrance criteria of Integration Testing. 
+•	Be able to detect and remove defects at a much less cost compared to other later stages of testing.
+•	Be able to test parts of a project with out waiting for the other parts to be available.
+•	Achieve parallelism in testing by being able to test and fix problems simultaneously by many engineers.
+•	Simplify debugging by limiting to a small unit the possible code areas in which to search for bugs.
+•	Avoid lengthy compile-build-debug cycles when debugging difficult problems.
+2.3.2	Test Types
+Functional test will be performed at this level to verify the operability of each tested unit.
+Test types will be specified by the contracted developers.
+2.3.3	Description of Approach
+Unit testing is performed as part of the Software Product Development Process and is the responsibility of the development team (programmers).
+2.3.4	Criteria for Beginning and Completion of the Tests
+Unit Testing Entry Criteria should be:
+•	Coding is completed.
+•	Pre-conditions, Input data, and expected results for a verification has been prepared
+Unit Test Completion Criteria should be:
+•	All unit tests pass or a defect/bug report is opened.
+Any issue found during the tests that cannot be solved for the next delivery to QA and that would prevent further functional or integration tests should be communicated to project management via the Change Management Process. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
+
+2.4	TEST APPROACH: INTEGRATION TESTING
+In Integration Testing we see that the Engineer Project works module by module and also as a whole. Integration Testing should ensure that each function of the system works as expected and that any errors (bugs) are noted and analyzed.
+2.4.1	Objectives
+Objectives of Integration testing are:
+•	To meet the entrance criteria for Acceptance Testing.
+•	Integration testing test interaction between components at the earliest points and at the conclusion of unit test, and continues until the entire system is tested (System Testing).
+•	To identify and remove any system defects for entrance into Acceptance.
+2.4.2	Test Types
+The following test types maybe conducted in regards to scope of Integration testing specific for any target release. 
+•	Functional testing
+•	Compatibility (configuration) testing
+•	Ad Hoc testing
+•	Regression testing
+•	Performance testing
+•	Installation testing
+
+2.4.3	Description of Approach
+Each UI-specific feature/functional area that is to be implemented or changed will be tested on all primary and alternating platforms (for details see Project  Developer Principles (Non-Functional Requirements) for each Engineer project) by selecting alternate test cases from the functional area group and executing on appropriate testing platforms to test different combinations of test cases and target platforms.
+Integration testing includes the following activities:
+•	Test Design (Test Cases and Test Data preparation)
+•	Identify test cases
+•	Design test cases
+•	Review test cases
+•	Review for coverage of functionality and approval of test cases
+•	Traceability with requirement
+•	Identification of test data
+•	Preparation of test data
+•	Validation of test data
+•	Expected results
+•	Test Environment preparation
+•	Test Execution 
+•	Execution of steps as per test cases
+•	Identification and recording of defects
+•	Reporting issues
+•	Regression Testing
+•	Defect reporting and fixing 
+•	Record Defects
+•	Assign severity & Priority
+•	Report defects to development team
+•	All documentation deliverable are submitted into XSS#.
+Test Design is based on requirements that are passed and Customer reviews are signed off.  The following requirements and associated quality criteria are in scope of Integration testing;
+•	All P490S that are defined within each Engineer project Document Plan User Interface and other design requirements (screen look & fill, overall UI consistency, GUI standards et. al.) 
+•	Performance characteristics defined the in ProjectDeveloper Principles (Non-Functional Requirements) for each Engineer project. 
+•	Test cases for Integration testing are to be prepared by the organization assigned in the project Document Plan and are to be reviewed prior to submission for release to Customer.
+Test cases for Integration Testing are to be prepared by the organization assigned in the project Document Plan and are to be reviewed by Customer.
+UI-specific features will be tested on a set of end-user platforms in accordance with platforms priorities.
+See Project Test Plan (Integration) for each Engineer project to get the details of the scope of testing.
+2.4.4	Criteria for Beginning and Completion of the Tests
+Integration testing entry criteria shall be fulfilled before Integration Testing can commence. In the event that any criterion has not been achieved, the Integration Testing may commence only when Customer approves.
+Integration Testing Entry Criteria shall be:
+•	All developed code related to scope of Integration testing must be unit tested. Unit testing shall be completed by the development team (programmers).
+•	Test cases for Integration testing along with Integration testing completion criteria is released in to XSS#.
+•	Test data for Integration testing will be prepared by the subcontractor test team and reviewed by analysts and developers.
+•	All test hardware and environment must be in place, and free for Integration test use. (See BOM P740C Test Environment XSS# 156-07-619).
+Integration Test Completion Criteria shall be specified in each Project Test Plan (Integration) before Integration Testing commences and achieved before the software can be recommended for Acceptance Testing. 
+Integration Test Completion Criteria should be:
+Defects that block preparation or execution of Acceptance testing either are resolved and verified or dispositioned by Customer. (see section 5.3 Defects Classification).
+2.5	TEST APPROACH: ACCEPTANCE TESTING (AT)
+2.5.1	Objectives
+Acceptance testing (a.k.a. CAT) is to demonstrate to the customer that the integrated software product fulfills the requirements.
+2.5.2	Test Types
+Customers exercise the Engineer System on their own with use of self-maintained materials for their business needs.
+2.5.3	Description of Approach
+Engineer Acceptance Testing shall support the activities as defined in the S & S Domain Wide Project Test Strategy 787 Support and Services Domain XSS# 262-06-255 within the constraints of the published schedule.
+Acceptance Testing shall be conducted in accordance with the Project Acceptance Test Plan (The XSS# can de found in the Engineer project Document Plan for a particular release)
+Activities associated with Acceptance Testing are:
+•	Test Planning (The XSS# can de found in the Engineer project Document Plan for a particular release)
+o	Project - Customer Acceptance Test Plan
+o	Project – Acceptance Test Environment 
+•	Test Design (Test Cases and Test Data preparation)
+•	Identify test cases
+•	Design test cases
+•	Expected results
+•	Review test cases
+•	Review for coverage of functionality and approval of test cases
+•	Traceability with requirement (Project Requirements Trace & P905S Requirements Audit)
+•	Identification of test data (Project, Project, Project)
+•	Preparation of test data
+•	Validation of test data
+•	Test Execution 
+•	Execution of steps as per test cases
+•	Identification and recording of defects (ClearQuest)
+•	Reporting Defects & Issues
+•	Disposition Defects & Issues (Change Management Process)
+•	Test Results (P770S Test Report - Acceptance)
+2.5.4	Criteria for Beginning and Completion of the Tests
+Acceptance test entry criteria shall be fulfilled before Acceptance testing can commence. In the event that any criterion has not been achieved, the Acceptance Test may commence if Project Manager and System Manager decide to proceed.
+Acceptance Test Entry Criteria shall be:
+•	Defects found during Component or System test levels must be resolved or dispositioned.
+•	All developed code must be system tested (including Regression Testing). 
+•	Project Acceptance Test Plan (The XSS# can de found in the Engineer project Document Plan for a particular release) including acceptance test completion criteria must be agreed upon between all stakeholders.
+•	Test data for acceptance testing must be prepared or acquired.
+•	All test hardware and environments must be in place, and free for Acceptance test use.
+Acceptance Test Exit Criteria must be specified in Project Acceptance Test Plan document (The XSS# can de found in the Engineer project Document Plan for a particular release).  Acceptance Testing commences and should be achieved before the release can be recommended for promotion to production. 
+Acceptance Test Exit Criteria shall be:
+•	All the critical, serious, and average defects found in the system are resolved and verified. 
+•	The list of defects to be deferred is agreed upon between all stakeholders.
+3.	TEST MANAGEMENT
+3.1	CRITICAL SUCCESS FACTORS
+The following critical success factors are identified:
+•	An adequate number of skilled test analysts.
+•	Mature test tools.
+•	Well-implemented change request and problem management. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.
+•	Test environments to be ready on time (including test data to be used).
+•	Test environments have support level agreements.
+•	Customer test environment should be as close to production one as possible. Customer to use business oriented test data during AT phase.
+•	Integration testing was completely executed in a shared environment in order to minimize environment specific issues;
+•	Customer operations to support the contractor’s integration testing in a shared environment
+3.2	ROLES AND RESPONSIBILITIES 
+Customer
+Test Manager is responsible for the following:
+1.	Developing the project test strategy
+2.	Planning, organizing, monitoring and managing overall testing activities, including test design, test preparation, test execution
+3.	Assigning tasks to test engineers
+Test Lead is responsible for the following:
+1.	Keeping track on defects in ClearQuest
+2.	Evaluating test coverage, test results and test effectiveness
+3.	Producing test reports to TM and PM
+Test Designer is responsible for the following:
+1.	Assessing the system requirements for testability
+2.	Specifying test cases, test procedures and test data
+3.	Selecting appropriate test techniques
+4.	Monitoring coverage of requirements by test case and test data
+5.	Participating in the testing
+Tester is responsible for the following:
+1.	Test execution
+2.	Analyzing and logging detected defects
+3.	Defects verification
+Subcontractor
+Unit Testing
+Integration Testing
+1.	Execution
+2.	Results
+3.	Reporting
+4.	REQUIREMENTS MANAGEMENT APPROACH 
+The requirements management approach is intended to support achievement of the following objectives (from testing standpoint):
+•	Evolutionary, incremental, disciplined and manageable process of requirements elicitation and changing;
+•	Maintaining version control of requirements
+•	Maintaining the dependencies between requirements, traceability from  CRs to requirement documents; mapping to design components; mapping to test design. See Project Requirements Trace (The XSS# can de found in the Engineer project Document Plan for a particular release) Evaluation of proposed requirements changes in regard to their impact on testing process, project resources and schedule
+4.1	APPROACH DESCRIPTION
+All gathered requirements would be classified and prioritized according to their importance to business, complexity and frequency of use. 
+All functional areas are to be divided into three priority groups: High, Medium, or Low. Certain priority is assigned for functional area after analyzing the following criteria:
+•	How many users use a functional area;
+•	How frequently a functional area is used by users inside one user group 
+•	How critical from business perspective an area is
+•	How difficult the functional area implementation is
+Actual coverage of the requirements by test cases and test data will be analyzed during the design and construction phase of the project. The goal is to cover all the requirements by test artifacts.
+A formal procedure for changing requirements through change requests will be used. For more information see the LESRS Common Change Management and ClearQuest Process XSS# 156-07-408.  Requirements changes will be reflected in the appropriate requirements mapping, design and test documents. Mapping between changed requirements, architectures, design and test cases see in the document Project Requirements Trace (The XSS# can be found in the Engineer project Document Plan for a particular release)
+
+
+5.	DEFECTS MANAGEMENT APPROACH (NOT IN A TEMPLATE)
+5.1	OBJECTIVES
+The defect management approach is intended to:
+•	Support testing and bug fixing (ensure that no issues found are lost or missed)
+•	Manage development and testing efforts related to bug fixing and verification
+•	Report product maturity on regular basis
+5.2	APPROACH DESCRIPTION
+Any defect found has the following lifecycle:
+•	identification
+•	reporting and prioritization
+•	fixing
+•	verification
+Any issue found by the contractors’ team during integration testing is submitted in the contractor’s ClearQuest system. 
+Test status meetings are arranged on regular basis. The goals of the meetings are:
+•	To report general progress of testing process against the plan.
+•	What Test Groups/Cases are planned for testing. (Since the last meeting)
+•	To discuss and prioritize newly found defects with Customer management.
+•	To keep track on statuses of defects that have to be fixed
+Defect reports are sent to Customer by the contractor no later than one hour ahead of a start of a test status meeting. Reports contain information on:
+•	Defects that are newly found from a previous meeting
+•	Not resolved defects
+•	Defects that the contractor has questions to Customer about or need any help from Customer side
+•	Defects summary (by states)
+During a test status meeting newly found defects are discussed. The goal of such discussions is to make sure that all defects have correct severity level. A severity of a defect can be adjusted (increased or decreased) based upon what impact to end-user the defect has.
+Contractor’s CQ is used to keep tracking on defects found during integration testing, while Customer CQ is used to register and manage defects on Acceptance testing and Production phases of the SDLC.
+When testing is performed by both sides – Customer and Contractor – different ClearQuest system are used: Customer testers submit issues into Customer CQ, while the contractor submits defects into their CQ schema. A synchronization process between Customer and contractors ClearQuests should be established on a daily basis. Goals of synchronization are:
+•	For the contractor and Customer to know about defects found by each other as soon as possible.
+•	For those defects that are submitted in both Customer and the contractors CQs, to have the same information in both schemas.
+In the end of Customer Acceptance Testing phase the contractor copies all postponed defects into Customer CQ in order to have full information in Customer CQ about defects remained in the application to be rolled into production.
+5.3	DEFECTS CLASSIFICATION 
+For more information see the LESRS Common Change Management and ClearQuest Process
+
+
+
+
+
+
+
+
+
+
+
+
+
+Technology
+Potential Risk description
+	Historical Risk/Assumption Description
+Dependency on a technology that is still under development lengthens the schedule.	
+Customer insists on technical or process decisions (e.g. new technology) that may delay the schedule execution.
+	It is assumed that minimal working prototype will be used to review user interface concepts and verify integration between core system technologies (Oracle, Internet Information Server, Web-browser, reporting tools).
+	Using of P+ document templates can require more time than usually used at Company for comparable documents
+Customer-supplied components have poor quality, resulting in extra testing, design, and integration work and in extra customer-relationship management.
+	Issues running external components provided by Jeppesen
+Data model or API specification specified by the customer differs from what one that exists in reality. (Company has to deal with)
+	Data received from external systems will conform to agreed specifications and do not require any “cleaning” or correction.
+	External interfaces implementation is not supported by external system owners.
+	Environment-specific system behavior. Errors found in Customer environment are not repeated in Company environment.
+Customer-mandated support tools and environments are incompatible, have poor performance, or have inadequate functionality, resulting in reduced productivity.
+	All Team size estimations were based on the assumption that on-site and off-site team has Remote Access to AIDS (Production and Test environments, Release area) from Maintainer offices and hotel. If Remote Access is not available, then size of the on-site support team is to be increased.
+	On-site team has appropriate access to facilities and documents that they need for performing project activities with appropriate resolution of security and import/export compliance issues. 
+	Customer will be not able to run legacy and a new systems simultaneously
+Use of unfamiliar technology/methodology results in extra training time and in rework.
+	We assume that approach specified in section 1.3.3 will be used for Data Migration.
+Requirements for interfacing with other systems, other complex systems, or other systems that are not under the team's control result in unforeseen design, implementation, and testing.
+	Independent update of third-party runtime environment and Common Graphics Libraries may cause version conflicts
+	Unavailability of third-party products, documentation and support
+Requirement to operate under multiple operating systems/Internet browsers takes longer to satisfy than expected.
+	Code modification will have side effects on the other platforms
+Some areas of application is vaguely specified. Applicable to code (poorly commnted) or to design documents, results in  spending more time to learn, update, support, estimate than expected. Vaguely specified areas of the product are more time-consuming than expected. Applies to legacy design documents.
+	Some areas of application is vaguely specified. Applicable to code (poorly commnted) or to design documents, results in  spending more time to learn, update, support, estimate than expected.
+	Customer (Caterpillar and Zeppelin) will make every effort to provide contact persons for interviews.
+	Requirements elaboration assumes that all necessary information will be gathered during interviews, system demonstrations, document reviews. Digging into DCES source code by Company team may be needed in exceptional cases only.
+	The contact persons for interviews on Customer (Caterpillar and Zeppelin) side are appropriately selected.
+	The description of the existing DCES database (data files) is available for Company before project start
+	Not complete or unambigious description of mathematical algorithms
+	Non-availability of some technical details
+	Legacy system (Pegasus) source codes are not documented well
+Performance/Availability requirements may not be satisfied with current technology.	
+    Product is implemented in a low-level language (e.g., assembler), and productiv­ity is lower than expected.
+Development tools/environment/data (customer is responsible for) are not in place/provided by the desired time.	
+    Company has access to DCES test environment - by installing a separate copy of the system with test data in Company.
+	Acceptance environment set up is delayed.
+	Production environment set up is delayed.
+Because of security restrictions on sample data, design, construction (any phase) may take longer than it was estimated.	
+    The rPIP system will have access to Customer Directory to retrieve limited scope of data required for the rPIP authorization procedure: Name, Organization, and BEMSID. 
+	Export compliance and security restrictions prevent or delay the preparation and delivery of testing data to Company. 
+
+	
+	
+	
+	
+Schedule
+Any assumption made during coming up with schedule/design is borken.
+	Project workload estimation was prepared based on the documents listed in section 1.1 References. A change in the list of system use cases agreed upon on Project Initiation and Requirements Definition phase may cause changes in Project Management Plan, Project Schedule, and the workload estimation
+Schedule is based on the use of specific team members, but those team members may become unavailable.Applicable for both Company and cunstomer staff.	
+Effort is greater than estimated (per line of code, function point, module, etc.).  Product is larger than estimated (in lines of code, function points, or percentage of previous project's size).
+	Correction activities will be performed only for High Priority Production PRs and High and Normal priority Test PRs during the period of Subrelease implementation.
+	Update of the User documentation will not be performed.
+Hiring takes longer than expected.	
+Task prerequisites (e.g. training, completion of other projects, acquisition of work permit) cannot be completed on time.
+	All source code, KS documents and content are to be stored on Customer servers and premises and maintained remotely from Company Moscow location. Accounts and authentication properties for BROKER remote access by off-site team are to be created for all Company BROKER team members.
+	Customer’s permanent BROKER team is to consist of a Project Manager and System Architect. After the project gets into the stable mode, these two responsibilities maybe taken care of by one Customer person. Two more Customer developers will participate in the project until the end of May. If restrictions for foreign nationals accessing test and production environment are not going to be resoled by the time they leave, a part-time Promotion Specialist has to be provided by Customer.
+	Online access to Customer recourses is not permitted for foreign nationals.
+	On-site team has no access to AIDS from Customer offices (during working hours) and living premises (during non-working hours). Off-site team does not have the same on-line access via dedicated line (IPSec / /Metaframe / Telnet / FTP).
+	Issues with obtaining U.S. visas for Company personnel
+	Some products (GIS, DBMS) are not available for use at Company
+	Delays in obtaining visas follow delay in scheduled on-site visits of Company specialists.
+Schedule is optimistic, "best case" (rather than realistic, "expected case").
+	Continuous staying of on-site representatives for Maintenance Service will  exceed 6 months.
+
+	
+Requirements
+Customer adds new or updates existing requirements after they should be freezed.
+	Emerging impacting SRs, if they exceed a Release’s budget, will be postponed to next release(s) or result in changes in project team, schedule or cost.
+	New requirements raised on Implementation.
+	Significant changes in the requirements occur after their approval.
+Requirements provided by customer are not detailed enougth and/or partially outdated and/or incomplete. Investigation reveals additional complexity and expand the scope of the project. (May be applicabe for both for legacy and new requirements.)
+	The scope of release 1 will be within the list of features identified for Release (please see section 1.3 Project Scope) and corresponding Use Cases defined in High Level Requirements document
+	Non-impacting system changes/corrections will be performed only after CR/SR is analyzed by both Customer CCB and Company engineers and assigned to release.
+	A few business functionality rules aren't described yet
+	Requirements provided for legacy functionality does not completely describe entire legacy functionality.
+Customer will not accept the software as delivered even though it meets all specifications.	
+
+
+
+Dependency on Customer
+Customer one of it's subcontractor does not deliver components, deliverables or taks project is dependant on when it was agreed (scheduled).
+	Supplier Portal security subsystem (named as SPAA) and REDARS linking mechanism will be developed in due time prior to the beginning of a Development phase.
+	Some external systems aren’t completed yet
+	Customer will provide an existing set of the PIP documentation to Company as soon as this proposal is accepted.
+	1)      All necessary XML DTDs of the resulting manuals will be developed by Company in cooperation with PIP and eMOD specialists.
+	It is supposed that Customer will provide development team with information on API, data formats and data validation checks for interfaces with the following systems: FASTR, CEEDS, DisCo!, DDMS, LSMS, WIRS, ACT.
+	Company development team will be provided with sample data.
+	Customer will provide Company with the set of templates for documentation development, an instruction on using the Customer templates, and examples of User, Installation, and Training documentation prepared in the templates.
+Customer or subcontractor provided deliverables (e.g. components, classes) are low quality or non-functional.
+	Errors in third-party products
+	Incomplete functionality of third-party products
+	Insufficient productivity of third-party products
+Contract personnel or permanent eployees involved in the project leave before project is complete (On customer side)	
+Customer review/decision/answer cycles for plans, prototypes, specifications or requirements clarification questions (or anything else) are slower than expected.
+	Project CCB meetings will be performed on periodical basis.
+	Code Distribution Process activities and responsibilities are mutually agreed and approved before the first Subrelease Cut-off date.
+	During the project, Company will need some activities and deliverables from Customer eSCM team (for example the Acceptance Test Plan). These activities will be performed and completed in accordance with mutually agreed Project Schedule.
+	Company will send draft deliverables to Customer during project execution. Customer will review the draft deliverables and provide comments when necessary.
+	BROKER Customer’s delay in project deliverables approval.
+	Customer delays approval of project deliverables developed by Maintainer.	
+	Delay in approval of project documents
+	Customer will not respond in time with answers and/or review of documents	
+	BROKER Customers are also responsible for drafting SRs and CRs, along with Problem Statements and Requirements documents. If Customer focal’s technical expertise is not sufficient for filling out these requests, Company may provide assistance with the matter.
+	BROKER Customers are fully responsible for the content of corresponding knowledge system, i.e. the ClearCase collections and “Dreamweaver” flat-file sites. 
+	Customer Change Board for evaluating SRs should include or constantly interact with Company on-site expert.
+	"The same Customer's (name..name) team will participate in Requirements Analysis, Quality checks and Acceptance. This team will include the following persons:
+name..name
+name..name
+name..name
+	End-user representatives will take part in non-formal evaluation of system during project execution.
+	Customer’s experts will be unavailable for interviews during Requirements release, during the week planned for prototype demonstration according to project Schedule, during Implementation release. 
+	Customer will provide the PIP team members with on-site interviews according to mutually agreed schedule.
+	Any additional information required for project activities will be an action item with a negotiated completion date. That completion date should be determined within two working days.
+	Company will send drafts of deliverables to Customer during project execution for review and approval. Customer will review the drafts and provide appropriate comments, if any, according to mutually agreed Development Schedule.
+	eMOD and other external systems representatives are not available to resolve questions appearing when external interfaces are developed.
+	Review and approval of project deliverables is delayed.
+Customer interference into development process, resulting in slower progress than planned.	
+Customer Personnel need extra time to learn unfamiliar software tools or environment..
+	Company will perform system demonstration for dedicated team of key users / subject matter experts. Training of the entire user community will be performed by Customer.
+Required personal from customer side qualified to work on the project are not available for the project tasks.
+	Customer subject matter experts will be available for interviews during Requirements release. (Company assumes that main subject matter experts will be available 100% of time 3 days a week).
+	Customer subject matter experts will be available during the week planned for prototype demonstration according to project Schedule.
+	Customer subject matter experts will be available for system acceptance and production testing during Implementation release. (Company assumes 100% 5-day-week availability of subject matter experts assigned to system acceptance and testing excluding days required for system installation.)
+	Key Customer specialists may be unavailable during project phases
+	Customer will provide sufficient resources to support on-site activities of the Company team.
+	During the project execution, Company will need some activities and deliverables from the PIP, the WIRS and the MOD teams. These activities will be performed and completed in accordance with mutually agreed Development Schedule.
+	The PIP users will take part in non-formal evaluation of the system during the project execution.
+	The PIP team will provide required consultations concerning implementation of ATA standards into the manuals.
+	Key Customer specialists may be unavailable (on vacation, training, sick leave, out for company business) during project phases.
+	The PIP management will establish direct interface with eMOD and other external systems representatives to resolve questions appearing when interfaces to the external systems are developed.
+	If required, the PIP management will negotiate with the WIRS management all organizational issues concerning establishing interface from PIP to WIRS allowing “on-demand” manual production. 
+	Customer does not have required human resources to work in the rPIP system during the Implementation phase. 
+	Key Customer specialists are unavailable (being on vacation, training, or traveling) during the project phases.
+	Customer does not have necessary resources to provide the working environment for on-site application developers on the Implementation Phase.
+Facilities are available but inadequate (e.g., no phones, network wiring, furniture, office supplies, etc.).
+	Upon arrival of Company team members onsite Customer provides all hardware, desks and phones for them, along with permanent badges to allow access to the applicable facilities.
+	Customer will provide sufficient resources to support on-site activities of the Company team during development phases (see Section 4. Project Phases and Workload and detailed project plan for the Company on-site tasks).
+	Customer will provide the production environment
+	Customer will provide the operational environment including required software and hardware to supply the Acceptance Test and Implementation project phases according to the project plan.
+	All on-site equipment installation activities including hardware, software and network infrastructure preparation and their configuration are the Customer responsibility. The only exception is installation and configuration of the rPIP application, which is Company responsibility.
+	During on-site works all Company personnel will be provided with PC workstations with network access to a test version of the rPIP system, printers and necessary file.
+External systems are not available at Company network	Some systems like (WSSO, BLUES) require emulation on Company side
+
+
+
+For Internal Use
+Customer has expectations for development speed that developers cannot meet.	
+Project lacks an effective top-management sponsorship on customer's side.
+	The business process is regulated by several agencies
+Sabotage by management/technical personnel (usually on customers side) results in delays or poor quality and require rework.
+	Customer team will provide Company with test scripts and testing results of all previous releases.
+	Caterpillar will provide existing set of DCES documentation to Company analysts before project starts.
+	Customer will support development and test of data migration procedures and will provide information about possible data corrections and ways how data inconsistency problems can be solved.
+	Customer’s staff will operate with two systems simultaneously within System Implementation phase at least 3 days per a week
+	Company will provide Customer with Oracle procedural API before the end of the Development and Test stage (see Project Schedule document ETOMS-005-01~01-(Development Schedule).mpp). Customer staff will use this API to realize the integration of ETOMS with the other Customer systems
+	Customer staff will work at least 3 days per a week with new system during the Implementation phase. Customer will provide Company with the results of the operational testing on the day of the testing.
+	Project CCB meetings are not occurred.
+Project plans are abandoned under pressure, resulting in chaotic, inefficient I development.	
+Overly complicated design requires unnecessary and unproductive implementation overhead.	
+Poor design leads to redesign and reimplementation.	
+Inaccurate progress tracking results in not knowing the project is behind schedule until late in the project.	
+Low motivation reduces productivity.	
+Not enough personnel are available for the project.
+	Force Majeure circumstances (for example, accident or decease) and if absence of on-site representative.
+Team members do not fit into the project and consequently do not provide the level of performance needed.
+	Customer team members, who will participate in Knowledge transfer process, have required skills and experience.
