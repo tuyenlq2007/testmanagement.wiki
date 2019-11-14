@@ -16,7 +16,9 @@ Why we lost defects?
 
 +regression is the most important
 
-Considerations can include: whereas a use case is typically a specific statement implied or derived from the requirement. 
+Considerations can include: 
+
+whereas a use case is typically a specific statement implied or derived from the requirement. 
 
 •Which functionality is most important to the project's intended purpose?
 
