@@ -1,3 +1,15 @@
+Why we lost defects?
++test cases from historical defects, external jira.
++create data at boundaries.
++verify related fields and related functions.
++explore remain process of functions
++invalid data
++multiple data
++regression is the most important
+
+
+
+
 1)en
 https://archive.org/search.php?query=ESLpod
 
@@ -332,7 +344,7 @@ For agile projects, which may be more amenable to changing requirements, detaile
 
  Use risk analysis, along with discussion with project stakeholders, to determine where testing should be focused.
  Since it's rarely possible to test every possible aspect of an application, every possible combination of events, every dependency, or everything that could go wrong, risk analysis is appropriate to most software development projects. This requires judgement skills, common sense, and experience. (If warranted, formal methods are also available.) Considerations can include: 
-
+whereas a use case is typically a specific statement implied or derived from the requirement.
 •Which functionality is most important to the project's intended purpose?
 
 •Which functionality is most visible to the user?
