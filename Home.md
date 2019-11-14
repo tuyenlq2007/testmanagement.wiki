@@ -10,6 +10,8 @@ Why we lost defects?
 
 +invalid data
 
++alternative flow
+
 +multiple data
 
 +regression is the most important
