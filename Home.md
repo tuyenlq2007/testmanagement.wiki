@@ -1,12 +1,78 @@
 Why we lost defects?
+
 +test cases from historical defects, external jira.
+
 +create data at boundaries.
+
 +verify related fields and related functions.
+
 +explore remain process of functions
+
 +invalid data
+
 +multiple data
+
 +regression is the most important
 
+Considerations can include: whereas a use case is typically a specific statement implied or derived from the requirement. 
+
+•Which functionality is most important to the project's intended purpose?
+
+•Which functionality is most visible to the user?
+
+•Which functionality has the largest safety impact?
+
+•Which functionality has the largest financial impact on users?
+
+•Which aspects of the application are most important to the customer?
+
+•Which aspects of the application can be tested early in the development cycle?
+
+•Which parts of the code are most complex, and thus most subject to errors?
+
+•Which parts of the application were developed in rush or panic mode?
+
+•Which aspects of similar/related previous projects caused problems?
+
+•Which aspects of similar/related previous projects had large maintenance expenses?
+
+•Which parts of the requirements and design are unclear or poorly thought out?
+
+•What do the developers think are the highest-risk aspects of the application?
+
+•What kinds of problems would cause the worst publicity?
+
+•What kinds of problems would cause the most customer service complaints?
+
+•What kinds of tests could easily cover multiple functionalities?
+
+•Which tests will have the best high-risk-coverage to time-required ratio?
+
+•	Complex: anything disproportionately large, intricate, or convoluted.
+
+•	New: anything that has no history in the product.
+
+•	Changed: anything that has been tampered with or "improved".
+
+•	Upstream Dependency: anything whose failure will cause cascading failure in the rest of the system.
+
+•	Downstream Dependency: anything that is especially sensitive to failures in the rest of the system.
+
+•	Critical: anything whose failure could cause substantial damage.
+
+•	Precise: anything that must meet its requirements exactly.
+
+•	Popular: anything that will be used a lot.
+
+•	Strategic: anything that has special importance to your business, such as a feature that sets you apart from the competition.
+
+•	Third-party: anything used in the product, but developed outside the project.
+
+•	Distributed: anything spread out in time or space, yet who elements must work together.
+
+•	Buggy: anything known to have a lot of problems.
+
+•	Recent failure: anything with a recent history of failure.
 
 
 
